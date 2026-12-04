@@ -234,11 +234,11 @@ export const culturalKnowledgeEntities: GgfEntity[] = [
       emoji: '🧘',
       slug: 'consciousness-and-inner-development',
       outline: {
-        version: 'v2.5',
-        updated: '2026-04-02',
+        version: 'v2.5.2',
+        updated: '2026-12-04',
         maturity: 'adversarial',
         standfirst:
-          'The proposition that institutions behave the way the people inside them are able to think, and that this is trainable. It is also the framework with the most obvious failure mode: any programme that develops consciousness can become a programme that ranks it. MOS §6.2 forbids any GGF body from recording a developmental stage for anyone.'
+          'The proposition that institutions behave the way the people inside them are able to think, and that this capacity can be developed. It is also the framework with perhaps the most obvious failure mode: any programme that develops consciousness can become a programme that ranks it. Revision 2.5.2 removes developmental gatekeeping and aligns with MOS §6.2: no institutional assignment or storage of developmental stages, with voluntary inquiry and legitimate safety and competence requirements kept distinct.'
       }
     }
   },

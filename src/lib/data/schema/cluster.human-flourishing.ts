@@ -325,11 +325,11 @@ export const humanFlourishingEntities: GgfEntity[] = [
       slug: 'hearthlight-protocol',
       group: 'humanSocialSystems',
       outline: {
-        version: 'v2.1',
-        updated: '2026-08-03',
+        version: 'v2.1.2',
+        updated: '2026-12-04',
         maturity: 'adversarial',
         standfirst:
-          'Childhood flourishing treated as a rights question rather than a welfare one, with children\'s own councils rather than consultation exercises. The Chamber of the Guardian gives a child standing in proceedings that concern them, and Child & Family Weavers are compensated care roles rather than volunteers. Its own header still says v2.0 while the version field says 2.1.'
+          'The proposition that institutions behave the way the people inside them are able to think, and that this capacity can be developed. It is also the framework with perhaps the most obvious failure mode: any programme that develops consciousness can become a programme that ranks it. Revision 2.5.2 removes developmental gatekeeping and aligns with MOS §6.2: no institutional assignment or storage of developmental stages, with voluntary inquiry and legitimate safety and competence requirements kept distinct.'
       }
     }
   },
