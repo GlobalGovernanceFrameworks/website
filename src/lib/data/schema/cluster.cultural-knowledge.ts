@@ -78,7 +78,7 @@ export const culturalKnowledgeEntities: GgfEntity[] = [
       emoji: '💻',
       slug: 'digital-commons',
       outline: {
-        version: 'v3.0.2',
+        version: 'v3.0.3',
         updated: '2026-12-08',
         maturity: 'adversarial',
         standfirst:

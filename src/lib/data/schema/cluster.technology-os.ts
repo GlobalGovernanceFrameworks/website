@@ -113,7 +113,7 @@ export const technologyOSEntities: GgfEntity[] = [
         // pinned because the entity moved to tier 1 while the outline still
         // lives under tier-2/ in the repo — verify and unpin once aligned
         dir: 'tier-2/fractal-intelligence-accord',
-        version: 'v6.1',
+        version: 'v6.1.1',
         updated: '2026-12-08',
         maturity: 'adversarial',
         standfirst:
