@@ -115,10 +115,11 @@ export const ecologicalEntities: GgfEntity[] = [
       slug: 'climate-and-energy-governance',
       group: 'planetaryHealthResilience',
       outline: {
-        version: 'v2.2.1',
-        updated: '2026-11-23',
+        version: 'v2.2.2',
+        updated: '2026-12-08',
         maturity: 'adversarial',
-        standfirst: 'Energy was the only essential service in the corpus without household protections. Version 2.2 added them: an essential-energy minimum, protection against disconnection for inability to pay, an incidence check before carbon prices or subsidy removal raise bills, and a rule that protective instruments for price shocks and shortages are authorized before a shock rather than improvised during one. It created no global entitlement, regulator or price-setting power. Version 2.2.1 applies the lessons of a three-country shock study: the minimum is a protection objective rather than a volume guarantee in a shortage, households on bottled gas get a refill at a protected price instead of a disconnection rule, households whose energy is paid through rent must be reached by name, and readiness is judged link by link from authority to payment rather than by whether a law exists.'
+        standfirst:
+          'A climate and energy framework built around the pull of regenerative trade, community energy sovereignty and a just transition that protects workers and households. Its central test is not only whether energy becomes cleaner, but whether people retain warmth, light and essential power through the transition and through market shocks. Version 2.2.2 distinguishes community ownership as a preferred pathway from the outcomes it is meant to achieve, recognizing effective existing and alternative arrangements without changing trade-zone membership conditions.'
       }
     }
   },
@@ -226,11 +227,11 @@ export const ecologicalEntities: GgfEntity[] = [
       slug: 'water-and-sanitation-governance',
       group: 'planetaryHealthResilience',
       outline: {
-        version: 'v5.2.2',
-        updated: '2026-08-02',
+        version: 'v5.2.3',
+        updated: '2026-12-08',
         maturity: 'adversarial',
         standfirst:
-          'Watersheds do not respect borders, which makes water the clearest case for governing by ecological boundary rather than administrative one. Version 5.2.2 treats water as commons and sanitation as a universal entitlement, while bounding hydrological authority carefully — upstream power over water is among the oldest forms of leverage there is.'
+          'Watersheds do not respect borders, making water a compelling case for coordination across ecological rather than merely administrative boundaries. The framework treats water as a commons and sanitation as a universal entitlement, while carefully bounding hydrological authority — upstream control over water is among the oldest forms of leverage there is. Version 5.2.3 clarifies that existing institutions can adopt individual mechanisms and cooperate across boundaries without replacing functioning governance arrangements or adopting the framework as a whole.'
       }
     }
   },

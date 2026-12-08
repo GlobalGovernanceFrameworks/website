@@ -344,8 +344,8 @@ export const governanceOSEntities: GgfEntity[] = [
       emoji: '🕸️',
       slug: 'polycentric-governance-architecture',
       outline: {
-        version: 'v0.6.2',
-        updated: '2026-08-07',
+        version: 'v0.6.3',
+        updated: '2026-12-08',
         maturity: 'adversarial',
         standfirst:
           'Polycentric governance as horizontal separation of powers: territorial institutions, shared-resource authorities, economic systems, Indigenous peoples, and other legitimate centers retain distinct authority that coordination cannot absorb. The framework constrains capture without creating a higher sovereign — indicators trigger scrutiny rather than judgment, coordination does not manufacture jurisdiction, and one institution cannot dissolve, penalize, or govern another merely through a dashboard threshold. Indigenous authority is recognized through peoples’ own processes rather than constituted through a universal GGF council or representation quota.'

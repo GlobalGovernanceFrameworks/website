@@ -28,11 +28,11 @@ export const socialEquityEntities: GgfEntity[] = [
       slug: 'social-fabric-protocol',
       group: 'humanSocialSystems',
       outline: {
-        version: 'v1.0',
-        updated: '2026-08-03',
+        version: 'v1.1',
+        updated: '2026-12-08',
         maturity: 'adversarial',
         standfirst:
-          'Phase Zero: the social groundwork that has to exist before AUBI, Meta-Governance or anything else can land. Trust, repaired collective trauma, and enough cohesion that a community can hold a disagreement without fracturing. Version 1.0 is modular and context-aware by design, because the same weaving process has to work in a stable town and a crisis zone, and a framework that only works in the easy case is not infrastructure.'
+          'A framework for cultivating the relational foundations of regenerative communities without making social participation an obligation. It emphasizes organic cohesion: shared gardens, repair cafés, tool libraries and other useful activities through which connection can emerge naturally. Community Weavers, Third Places and reciprocal practices form an adaptable repertoire rather than a prescribed institutional pathway. Version 1.1 reconciles implementation with the freedom to connect or withdraw, replacing metric-driven progression and funding gates with contextual support, meaningful inclusion and voluntary learning.'
       }
     }
   },

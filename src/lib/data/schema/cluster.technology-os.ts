@@ -113,11 +113,11 @@ export const technologyOSEntities: GgfEntity[] = [
         // pinned because the entity moved to tier 1 while the outline still
         // lives under tier-2/ in the repo — verify and unpin once aligned
         dir: 'tier-2/fractal-intelligence-accord',
-        version: 'v6.0',
-        updated: '2026-08-03',
+        version: 'v6.1',
+        updated: '2026-12-08',
         maturity: 'adversarial',
         standfirst:
-          'An AGI framework whose stated purpose is not to govern AGI but to protect the conditions for human meaning — which it argues requires texture: diversity in food, shelter, learning and livelihood that industrial monoculture erodes in the name of efficiency. Every mechanism, from Reality Rent to the Autonomy Rule, is meant to increase the variety of human experience rather than reduce it. Version 6.0 is marked final and locked, and includes its own red-team chapter of acknowledged failure modes.'
+          'An AGI framework grounded in the idea that human meaning requires texture: diversity in food, shelter, learning, culture and livelihood. It seeks to prevent monopolistic control of cognitive infrastructure through federated compute stewardship, protected contextual knowledge, shared safety mechanisms and locally adaptable intelligence. Version 6.1 strengthens knowledge sovereignty, institutional accountability and the freedom not to participate in AI at all. Its economic mechanisms remain open to experimentation, and its transition pathways accommodate diverse institutional arrangements rather than prescribing a single global architecture.'
       }
     }
   },

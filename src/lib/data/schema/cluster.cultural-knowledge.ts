@@ -78,11 +78,11 @@ export const culturalKnowledgeEntities: GgfEntity[] = [
       emoji: '💻',
       slug: 'digital-commons',
       outline: {
-        version: 'v3.0.1',
-        updated: '2026-08-08',
+        version: 'v3.0.2',
+        updated: '2026-12-08',
         maturity: 'adversarial',
         standfirst:
-          'The distinction this framework is built on: data is a category with rights attached, knowledge is what a community does with it. Version 3.0 gave away most of its old territory — mesh networks, cybersecurity hardening, AI strategy and resilience infrastructure all moved to the Conduit Protocol and Aurora, dropping it from Tier 1 to Tier 3. What remains is knowledge versioning, epistemic governance, and governed forgetting: the unfashionable proposition that a commons which cannot retire anything eventually cannot be read.'
+          'A knowledge commons framework concerned not merely with preserving information but with how communities create, contest, evolve, retire and transmit meaning across cultural and generational boundaries. It distinguishes Heritage from Living Knowledge, makes forking easier than merging, and proposes Weave Forums through which incompatible knowledge traditions can coexist without forced synthesis. Version 3.0.2 strengthens knowledge sovereignty, protected non-transfer and the distinction between epistemic authority and governing authority. The commons is conceived as a living inheritance, sustained through care rather than accumulation alone.'
       }
     }
   },
