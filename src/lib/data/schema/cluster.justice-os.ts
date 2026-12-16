@@ -69,11 +69,11 @@ export const justiceOSEntities: GgfEntity[] = [
       slug: 'peace-and-conflict-resolution',
       group: 'socialFabricJustice',
       outline: {
-        version: 'v1.8.1',
-        updated: '2026-08-01',
+        version: 'v1.9',
+        updated: '2026-12-16',
         maturity: 'adversarial',
         standfirst:
-          'Peacebuilding offered rather than imposed: every mechanism here is voluntary, and the framework says eighteen separate times what it may not do. Version 1.8.1 pins its sources by SHA-256 and records that no absent annex, institution, legal power or empirical result was silently supplied — an unusual discipline for a document of this kind, and a useful one when the subject is who may use force.'
+          'Peacebuilding offered rather than imposed — and peace understood as something that must continually renew itself. Version 1.9 extends voluntary prevention, mediation and reconciliation toward regenerative peace: protecting people, expanding meaningful alternatives, repairing harm and transforming the conditions through which violence reproduces itself. Reduced violence, reduced use of force and reduced dependence on coercion are treated as distinct ambitions. No new coercive authority is created.'
       }
     }
   },

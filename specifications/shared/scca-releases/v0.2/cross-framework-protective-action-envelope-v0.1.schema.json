@@ -1,0 +1,1622 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://globalgovernanceframeworks.org/schemas/cfpae/0.1",
+  "title": "Cross-Framework Protective Action Envelope v0.1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "envelope_id",
+    "protective_action_cluster_id",
+    "envelope_version",
+    "status",
+    "created_at",
+    "updated_at",
+    "authority_effect",
+    "non_authority_statement",
+    "registrar",
+    "steward",
+    "framework_engagements",
+    "action_routes",
+    "responsibilities",
+    "handoffs",
+    "record_bundle",
+    "custody_items",
+    "affected_person_interfaces",
+    "safeguard_profiles",
+    "review_clocks",
+    "public_information",
+    "closure",
+    "correction_history",
+    "compatibility"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "CFPAE/0.1"
+    },
+    "envelope_id": {
+      "type": "string",
+      "minLength": 8,
+      "maxLength": 200
+    },
+    "protective_action_cluster_id": {
+      "type": "string",
+      "minLength": 8,
+      "maxLength": 200
+    },
+    "envelope_version": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "status": {
+      "enum": [
+        "draft",
+        "active",
+        "handoff_pending",
+        "partially_active",
+        "suspended",
+        "operationally_complete",
+        "authority_return_pending",
+        "remedy_pending",
+        "data_disposition_pending",
+        "closed",
+        "superseded",
+        "archived"
+      ]
+    },
+    "created_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "updated_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "authority_effect": {
+      "const": "none"
+    },
+    "non_authority_statement": {
+      "const": "This Envelope coordinates identity, routing, acknowledgement, custody, review, remedy, and closure. It does not establish facts, dangerousness, guilt, emergency, jurisdiction, legal standing, authority, command, investigation, compulsory process, custody, force, sanctions, removal, adjudication, or security-use permission."
+    },
+    "topology": {
+      "$ref": "#/$defs/topology"
+    },
+    "local_identifiers": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/localIdentifier"
+      },
+      "default": []
+    },
+    "registrar": {
+      "$ref": "#/$defs/actor"
+    },
+    "steward": {
+      "$ref": "#/$defs/steward"
+    },
+    "framework_engagements": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "$ref": "#/$defs/frameworkEngagement"
+      }
+    },
+    "action_routes": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "$ref": "#/$defs/actionRoute"
+      }
+    },
+    "responsibilities": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "$ref": "#/$defs/responsibility"
+      }
+    },
+    "handoffs": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/handoff"
+      }
+    },
+    "record_bundle": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "$ref": "#/$defs/recordRef"
+      }
+    },
+    "custody_items": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/custodyItem"
+      }
+    },
+    "affected_person_interfaces": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/affectedPersonInterface"
+      }
+    },
+    "safeguard_profiles": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/safeguardProfile"
+      }
+    },
+    "command_and_control_map": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/commandRole"
+      },
+      "default": []
+    },
+    "review_clocks": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/reviewClock"
+      }
+    },
+    "public_information": {
+      "$ref": "#/$defs/publicInformation"
+    },
+    "emergency_links": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/emergencyLink"
+      },
+      "default": []
+    },
+    "reversion_links": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/reversionLink"
+      },
+      "default": []
+    },
+    "closure": {
+      "$ref": "#/$defs/closure"
+    },
+    "correction_history": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/correction"
+      }
+    },
+    "compatibility": {
+      "$ref": "#/$defs/compatibility"
+    },
+    "integrity": {
+      "$ref": "#/$defs/integrity"
+    },
+    "extensions": {
+      "type": "object",
+      "additionalProperties": true
+    }
+  },
+  "$defs": {
+    "actor": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "actor_id",
+        "name",
+        "function",
+        "authority_effect"
+      ],
+      "properties": {
+        "actor_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "name": {
+          "type": "string",
+          "minLength": 1
+        },
+        "function": {
+          "type": "string",
+          "minLength": 1
+        },
+        "organization": {
+          "type": "string"
+        },
+        "jurisdiction": {
+          "type": "string"
+        },
+        "contact_route": {
+          "type": "string"
+        },
+        "authority_effect": {
+          "const": "none"
+        }
+      }
+    },
+    "steward": {
+      "allOf": [
+        {
+          "$ref": "#/$defs/actor"
+        }
+      ],
+      "description": "Administrative steward only; never competent authority or commander."
+    },
+    "topology": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "parent_ids": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "uniqueItems": true
+        },
+        "child_ids": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "uniqueItems": true
+        },
+        "merged_from_ids": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "uniqueItems": true
+        },
+        "split_from_id": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "related_ids": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "uniqueItems": true
+        },
+        "possible_duplicate_ids": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "uniqueItems": true
+        },
+        "cdee_cluster_event_ids": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "uniqueItems": true
+        }
+      }
+    },
+    "localIdentifier": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "issuing_system",
+        "identifier_type",
+        "identifier",
+        "authority_effect"
+      ],
+      "properties": {
+        "issuing_system": {
+          "type": "string"
+        },
+        "identifier_type": {
+          "type": "string"
+        },
+        "identifier": {
+          "type": "string"
+        },
+        "protected": {
+          "type": "boolean",
+          "default": false
+        },
+        "authority_effect": {
+          "const": "none"
+        }
+      }
+    },
+    "frameworkEngagement": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "engagement_id",
+        "framework_id",
+        "framework_version",
+        "source_sha256",
+        "state",
+        "function",
+        "compatibility_status",
+        "authority_effect"
+      ],
+      "properties": {
+        "engagement_id": {
+          "type": "string"
+        },
+        "framework_id": {
+          "type": "string"
+        },
+        "framework_version": {
+          "type": "string"
+        },
+        "source_sha256": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "state": {
+          "enum": [
+            "notified",
+            "assessing",
+            "active",
+            "supporting",
+            "suspended",
+            "declined",
+            "terminated",
+            "event_specific_not_applicable"
+          ]
+        },
+        "function": {
+          "type": "string"
+        },
+        "local_identifier": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "responsible_function": {
+          "type": "string"
+        },
+        "basis": {
+          "type": "string"
+        },
+        "accepted_record_ids": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^SCPA-(0[1-9]|[1-3][0-9]|4[0-4])$"
+          },
+          "uniqueItems": true
+        },
+        "protected_restrictions": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "review_owner": {
+          "type": "string"
+        },
+        "closure_owner": {
+          "type": "string"
+        },
+        "compatibility_status": {
+          "enum": [
+            "exact",
+            "tested_compatible",
+            "unresolved",
+            "incompatible"
+          ]
+        },
+        "authority_effect": {
+          "const": "none"
+        }
+      }
+    },
+    "authorityRef": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "authority_id",
+        "name",
+        "status",
+        "legal_source",
+        "jurisdiction",
+        "is_envelope_or_steward"
+      ],
+      "properties": {
+        "authority_id": {
+          "type": "string"
+        },
+        "name": {
+          "type": "string"
+        },
+        "status": {
+          "enum": [
+            "not_required_non_coercive",
+            "missing",
+            "contested",
+            "pending",
+            "valid",
+            "expired",
+            "terminated",
+            "rejected"
+          ]
+        },
+        "legal_source": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "jurisdiction": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "is_envelope_or_steward": {
+          "type": "boolean"
+        }
+      }
+    },
+    "actionRoute": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "route_id",
+        "action_class",
+        "exact_act",
+        "state",
+        "framework_function",
+        "authority",
+        "jurisdiction_status",
+        "affected_refs",
+        "required_scpa_records",
+        "record_instances",
+        "dependencies",
+        "prohibited_transitions",
+        "access_class",
+        "notice_status",
+        "challenge_route",
+        "review_clock_ids",
+        "expiry",
+        "termination_trigger",
+        "remedy_requirements",
+        "data_disposition_requirements",
+        "closure_state",
+        "authority_effect"
+      ],
+      "properties": {
+        "route_id": {
+          "type": "string"
+        },
+        "action_class": {
+          "enum": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "cross-cutting"
+          ]
+        },
+        "exact_act": {
+          "type": "string"
+        },
+        "state": {
+          "enum": [
+            "proposed",
+            "awaiting_authority",
+            "authorized",
+            "active",
+            "suspended",
+            "rejected",
+            "terminated",
+            "remedial",
+            "closed"
+          ]
+        },
+        "framework_function": {
+          "type": "string"
+        },
+        "authority": {
+          "$ref": "#/$defs/authorityRef"
+        },
+        "jurisdiction_status": {
+          "enum": [
+            "not_required_non_coercive",
+            "unassigned",
+            "contested",
+            "limited",
+            "concurrent",
+            "valid",
+            "expired",
+            "terminated"
+          ]
+        },
+        "affected_refs": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "required_scpa_records": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^SCPA-(0[1-9]|[1-3][0-9]|4[0-4])$"
+          },
+          "uniqueItems": true
+        },
+        "record_instances": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "uniqueItems": true
+        },
+        "dependencies": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "prohibited_transitions": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "access_class": {
+          "enum": [
+            "SCPA-PUBLIC",
+            "SCPA-AFFECTED",
+            "SCPA-REVIEW",
+            "SCPA-OPERATIONAL",
+            "SCPA-PROTECTED"
+          ]
+        },
+        "notice_status": {
+          "type": "string"
+        },
+        "challenge_route": {
+          "type": "string"
+        },
+        "review_clock_ids": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "uniqueItems": true
+        },
+        "expiry": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "format": "date-time"
+        },
+        "termination_trigger": {
+          "type": "string"
+        },
+        "remedy_requirements": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "data_disposition_requirements": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "closure_state": {
+          "enum": [
+            "open",
+            "termination_pending",
+            "remedy_pending",
+            "disposition_pending",
+            "closed",
+            "transferred",
+            "unresolved_non_authority_custody"
+          ]
+        },
+        "authority_effect": {
+          "const": "none"
+        }
+      }
+    },
+    "responsibility": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "responsibility_id",
+        "function",
+        "body",
+        "state",
+        "scope",
+        "basis",
+        "retained_duties",
+        "review_clock_ids",
+        "closure_condition",
+        "command_effect"
+      ],
+      "properties": {
+        "responsibility_id": {
+          "type": "string"
+        },
+        "function": {
+          "type": "string"
+        },
+        "body": {
+          "type": "string"
+        },
+        "state": {
+          "enum": [
+            "unassigned",
+            "offered",
+            "assessing",
+            "partially_accepted",
+            "accepted",
+            "concurrent",
+            "declined",
+            "suspended",
+            "returned",
+            "closed"
+          ]
+        },
+        "scope": {
+          "type": "string"
+        },
+        "basis": {
+          "type": "string"
+        },
+        "retained_duties": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "review_clock_ids": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "closure_condition": {
+          "type": "string"
+        },
+        "command_effect": {
+          "const": "none"
+        }
+      }
+    },
+    "handoff": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "handoff_id",
+        "state",
+        "sender_function",
+        "recipient_function",
+        "offered_function",
+        "requested_outcome",
+        "record_ids",
+        "material_refs",
+        "legal_basis",
+        "purpose",
+        "minimum_necessary_rationale",
+        "access_classes",
+        "protected_restrictions",
+        "notice_status",
+        "deadline",
+        "acknowledged_at",
+        "accepted_scope",
+        "rejected_or_deficient_scope",
+        "retained_sender_duties",
+        "recipient_duties",
+        "custody_change",
+        "review_clock_ids",
+        "termination_condition",
+        "closure_condition",
+        "remedy_route",
+        "authority_effect"
+      ],
+      "properties": {
+        "handoff_id": {
+          "type": "string"
+        },
+        "state": {
+          "enum": [
+            "offered",
+            "received_not_assessed",
+            "deficient",
+            "partially_accepted",
+            "accepted",
+            "concurrent_responsibility",
+            "rejected",
+            "withdrawn",
+            "returned",
+            "closed"
+          ]
+        },
+        "sender_function": {
+          "type": "string"
+        },
+        "recipient_function": {
+          "type": "string"
+        },
+        "offered_function": {
+          "type": "string"
+        },
+        "requested_outcome": {
+          "type": "string"
+        },
+        "record_ids": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^SCPA-(0[1-9]|[1-3][0-9]|4[0-4])$"
+          }
+        },
+        "material_refs": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "legal_basis": {
+          "type": "string"
+        },
+        "purpose": {
+          "type": "string"
+        },
+        "minimum_necessary_rationale": {
+          "type": "string"
+        },
+        "access_classes": {
+          "type": "array",
+          "items": {
+            "enum": [
+              "SCPA-PUBLIC",
+              "SCPA-AFFECTED",
+              "SCPA-REVIEW",
+              "SCPA-OPERATIONAL",
+              "SCPA-PROTECTED"
+            ]
+          }
+        },
+        "protected_restrictions": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "notice_status": {
+          "type": "string"
+        },
+        "deadline": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "format": "date-time"
+        },
+        "acknowledged_at": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "format": "date-time"
+        },
+        "accepted_scope": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "rejected_or_deficient_scope": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "retained_sender_duties": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "recipient_duties": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "custody_change": {
+          "type": "string"
+        },
+        "review_clock_ids": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "termination_condition": {
+          "type": "string"
+        },
+        "closure_condition": {
+          "type": "string"
+        },
+        "remedy_route": {
+          "type": "string"
+        },
+        "authority_effect": {
+          "const": "none"
+        }
+      }
+    },
+    "recordRef": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "canonical_id",
+        "record_instance_id",
+        "domain_specialization",
+        "inheritance_relationship",
+        "source_framework",
+        "source_version",
+        "status",
+        "authority_status",
+        "jurisdiction_status",
+        "route_ids",
+        "access_class",
+        "validity",
+        "protected_restrictions",
+        "review_link",
+        "challenge_link",
+        "closure_dependencies",
+        "authority_effect"
+      ],
+      "properties": {
+        "canonical_id": {
+          "type": "string",
+          "pattern": "^SCPA-(0[1-9]|[1-3][0-9]|4[0-4])$"
+        },
+        "record_instance_id": {
+          "type": "string"
+        },
+        "domain_specialization": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "inheritance_relationship": {
+          "enum": [
+            "implements",
+            "extends",
+            "splits",
+            "contains",
+            "imports",
+            "not_applicable"
+          ]
+        },
+        "source_framework": {
+          "type": "string"
+        },
+        "source_version": {
+          "type": "string"
+        },
+        "status": {
+          "type": "string"
+        },
+        "authority_status": {
+          "type": "string"
+        },
+        "jurisdiction_status": {
+          "type": "string"
+        },
+        "route_ids": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "access_class": {
+          "enum": [
+            "SCPA-PUBLIC",
+            "SCPA-AFFECTED",
+            "SCPA-REVIEW",
+            "SCPA-OPERATIONAL",
+            "SCPA-PROTECTED"
+          ]
+        },
+        "validity": {
+          "type": "string"
+        },
+        "protected_restrictions": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "review_link": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "challenge_link": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "closure_dependencies": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "authority_effect": {
+          "const": "none"
+        }
+      }
+    },
+    "custodyItem": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "item_id",
+        "item_type",
+        "owner",
+        "possessor",
+        "custodian",
+        "controller",
+        "source_basis",
+        "purpose",
+        "permitted_uses",
+        "access_class",
+        "authorized_access",
+        "onward_transfer_restrictions",
+        "integrity_status",
+        "correction_status",
+        "disposition_rule",
+        "return_or_destruction_destination",
+        "misuse_remedy",
+        "authority_effect"
+      ],
+      "properties": {
+        "item_id": {
+          "type": "string"
+        },
+        "item_type": {
+          "type": "string"
+        },
+        "owner": {
+          "type": "string"
+        },
+        "possessor": {
+          "type": "string"
+        },
+        "custodian": {
+          "type": "string"
+        },
+        "controller": {
+          "type": "string"
+        },
+        "key_holder": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "source_basis": {
+          "type": "string"
+        },
+        "purpose": {
+          "type": "string"
+        },
+        "permitted_uses": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "access_class": {
+          "enum": [
+            "SCPA-PUBLIC",
+            "SCPA-AFFECTED",
+            "SCPA-REVIEW",
+            "SCPA-OPERATIONAL",
+            "SCPA-PROTECTED"
+          ]
+        },
+        "authorized_access": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "onward_transfer_restrictions": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "integrity_status": {
+          "type": "string"
+        },
+        "correction_status": {
+          "type": "string"
+        },
+        "disposition_rule": {
+          "type": "string"
+        },
+        "return_or_destruction_destination": {
+          "type": "string"
+        },
+        "misuse_remedy": {
+          "type": "string"
+        },
+        "authority_effect": {
+          "const": "none"
+        }
+      }
+    },
+    "affectedPersonInterface": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "person_ref",
+        "capacity_and_representation",
+        "notice_status",
+        "support_roles",
+        "challenge_routes",
+        "service_continuity",
+        "safety_restrictions",
+        "access_and_correction",
+        "remedy_routes",
+        "route_outcomes"
+      ],
+      "properties": {
+        "person_ref": {
+          "type": "string"
+        },
+        "capacity_and_representation": {
+          "type": "string"
+        },
+        "notice_status": {
+          "type": "string"
+        },
+        "support_roles": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "challenge_routes": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "service_continuity": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "safety_restrictions": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "access_and_correction": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "remedy_routes": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "route_outcomes": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "safeguardProfile": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "profile_id",
+        "applies_to",
+        "safeguards",
+        "stronger_rule",
+        "review_owner"
+      ],
+      "properties": {
+        "profile_id": {
+          "type": "string"
+        },
+        "applies_to": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "safeguards": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "stronger_rule": {
+          "type": "string"
+        },
+        "review_owner": {
+          "type": "string"
+        }
+      }
+    },
+    "commandRole": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "role_type",
+        "holder",
+        "scope",
+        "authority_source",
+        "excluded_powers",
+        "stop_work_route"
+      ],
+      "properties": {
+        "role_type": {
+          "enum": [
+            "host_mission_authority",
+            "operational_direction",
+            "technical_safety_command",
+            "professional_authority",
+            "custody_authority",
+            "force_authority",
+            "weapons_authority",
+            "data_cyber_administration",
+            "owner_custodian",
+            "worker_stop_work",
+            "aegis_conversion_integrity",
+            "independent_review_claims"
+          ]
+        },
+        "holder": {
+          "type": "string"
+        },
+        "scope": {
+          "type": "string"
+        },
+        "authority_source": {
+          "type": "string"
+        },
+        "excluded_powers": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "stop_work_route": {
+          "type": "string"
+        }
+      }
+    },
+    "reviewClock": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "clock_id",
+        "subject",
+        "review_authority",
+        "due_at",
+        "expiry_at",
+        "independent_from_clock_ids",
+        "on_miss",
+        "status"
+      ],
+      "properties": {
+        "clock_id": {
+          "type": "string"
+        },
+        "subject": {
+          "type": "string"
+        },
+        "review_authority": {
+          "type": "string"
+        },
+        "due_at": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "format": "date-time"
+        },
+        "expiry_at": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "format": "date-time"
+        },
+        "independent_from_clock_ids": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "on_miss": {
+          "type": "string"
+        },
+        "status": {
+          "enum": [
+            "scheduled",
+            "due",
+            "completed",
+            "missed_action_paused",
+            "expired",
+            "terminated",
+            "not_applicable"
+          ]
+        }
+      }
+    },
+    "publicInformation": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "coordinator",
+        "correction_owner",
+        "public_summary",
+        "protected_omissions",
+        "fact_status_labels",
+        "last_updated",
+        "authority_effect"
+      ],
+      "properties": {
+        "coordinator": {
+          "type": "string"
+        },
+        "correction_owner": {
+          "type": "string"
+        },
+        "public_summary": {
+          "type": "string"
+        },
+        "protected_omissions": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "fact_status_labels": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "last_updated": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "authority_effect": {
+          "const": "none"
+        }
+      }
+    },
+    "emergencyLink": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "cdee_cluster_event_id",
+        "cdee_envelope_id",
+        "ecrc_record_ids",
+        "relationship",
+        "authority_merge",
+        "clock_merge"
+      ],
+      "properties": {
+        "cdee_cluster_event_id": {
+          "type": "string"
+        },
+        "cdee_envelope_id": {
+          "type": "string"
+        },
+        "ecrc_record_ids": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^ECRC-(0[1-9]|[1-2][0-9]|3[0-3])$"
+          }
+        },
+        "relationship": {
+          "type": "string"
+        },
+        "authority_merge": {
+          "const": false
+        },
+        "clock_merge": {
+          "const": false
+        }
+      }
+    },
+    "reversionLink": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "scpa44_record_instance_id",
+        "capability_ref",
+        "requested_use",
+        "smallest_separable_unit",
+        "civilian_status",
+        "security_authority_status",
+        "reversion_state",
+        "authorization_effect"
+      ],
+      "properties": {
+        "scpa44_record_instance_id": {
+          "type": "string"
+        },
+        "capability_ref": {
+          "type": "string"
+        },
+        "requested_use": {
+          "type": "string"
+        },
+        "smallest_separable_unit": {
+          "type": "string"
+        },
+        "civilian_status": {
+          "enum": [
+            "civilian_converted",
+            "civilian_assistance_limited",
+            "security_request_under_review",
+            "civilian_status_suspended",
+            "reverted_security_status",
+            "requalification_pending",
+            "civilian_status_restored",
+            "permanently_decommissioned"
+          ]
+        },
+        "security_authority_status": {
+          "enum": [
+            "missing",
+            "pending",
+            "valid",
+            "rejected",
+            "expired",
+            "terminated"
+          ]
+        },
+        "reversion_state": {
+          "type": "string"
+        },
+        "authorization_effect": {
+          "const": "none"
+        }
+      }
+    },
+    "closure": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "routes_resolved",
+        "handoffs_resolved",
+        "powers_and_credentials_terminated",
+        "custody_and_property_resolved",
+        "affected_person_duties_resolved",
+        "correction_and_remedy_resolved",
+        "worker_duties_resolved",
+        "data_disposition_resolved",
+        "unresolved_risk_without_residual_power",
+        "verified_by",
+        "verified_at",
+        "closure_status"
+      ],
+      "properties": {
+        "routes_resolved": {
+          "type": "boolean"
+        },
+        "handoffs_resolved": {
+          "type": "boolean"
+        },
+        "powers_and_credentials_terminated": {
+          "type": "boolean"
+        },
+        "custody_and_property_resolved": {
+          "type": "boolean"
+        },
+        "affected_person_duties_resolved": {
+          "type": "boolean"
+        },
+        "correction_and_remedy_resolved": {
+          "type": "boolean"
+        },
+        "worker_duties_resolved": {
+          "type": "boolean"
+        },
+        "data_disposition_resolved": {
+          "type": "boolean"
+        },
+        "unresolved_risk_without_residual_power": {
+          "type": "boolean"
+        },
+        "verified_by": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "verified_at": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "format": "date-time"
+        },
+        "closure_status": {
+          "enum": [
+            "open",
+            "operationally_complete",
+            "authority_return_pending",
+            "remedy_pending",
+            "data_disposition_pending",
+            "closed"
+          ]
+        }
+      }
+    },
+    "correction": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "correction_id",
+        "timestamp",
+        "actor",
+        "reason",
+        "affected_elements",
+        "required_response",
+        "propagation_status"
+      ],
+      "properties": {
+        "correction_id": {
+          "type": "string"
+        },
+        "timestamp": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "actor": {
+          "type": "string"
+        },
+        "reason": {
+          "type": "string"
+        },
+        "affected_elements": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "required_response": {
+          "type": "string"
+        },
+        "propagation_status": {
+          "type": "string"
+        }
+      }
+    },
+    "compatibility": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "cfpae_version",
+        "scpa_version",
+        "scpa_ric_version",
+        "framework_pins",
+        "unresolved_substitutions",
+        "fail_closed"
+      ],
+      "properties": {
+        "cfpae_version": {
+          "const": "CFPAE/0.1"
+        },
+        "scpa_version": {
+          "const": "SCPA/0.1"
+        },
+        "scpa_ric_version": {
+          "const": "SCPA-RIC/0.1"
+        },
+        "framework_pins": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/frameworkPin"
+          }
+        },
+        "unresolved_substitutions": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "fail_closed": {
+          "const": true
+        }
+      }
+    },
+    "frameworkPin": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "framework_id",
+        "version",
+        "sha256",
+        "compatibility_status"
+      ],
+      "properties": {
+        "framework_id": {
+          "type": "string"
+        },
+        "version": {
+          "type": "string"
+        },
+        "sha256": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "compatibility_status": {
+          "enum": [
+            "exact",
+            "tested_compatible",
+            "unresolved",
+            "incompatible"
+          ]
+        }
+      }
+    },
+    "integrity": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "digest_algorithm",
+        "digest",
+        "history_preserved",
+        "proves_truth_or_authority"
+      ],
+      "properties": {
+        "digest_algorithm": {
+          "const": "SHA-256"
+        },
+        "digest": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "history_preserved": {
+          "type": "boolean"
+        },
+        "proves_truth_or_authority": {
+          "const": false
+        }
+      }
+    }
+  }
+}

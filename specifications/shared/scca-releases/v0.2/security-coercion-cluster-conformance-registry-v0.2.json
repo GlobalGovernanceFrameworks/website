@@ -1,0 +1,1894 @@
+{
+  "registry_id": "SCCA-REG/0.2",
+  "release_set": "SCCA/0.2",
+  "date": "2026-12-16",
+  "authority_effect": "none",
+  "decision": "document_interface_release_candidate_pending_adoption",
+  "frameworks": [
+    {
+      "name": "Shield",
+      "version": "2.0.1",
+      "file": "shield-protocol-v2.0.1.md",
+      "sha256": "ff5dd3641b7e386b0fe377fb378c0455d120db99fe20f35381d5a53a9f00a37d",
+      "lines": 1683,
+      "words": 9349,
+      "source_file": "shield-protocol-v2.0.md",
+      "source_sha256": "4fca33e9ab55574b3255fc36c0a5e81dedd5f2ef6db5f0df3f5887308fbc2b62",
+      "diff_file": "shield-protocol-v2.0-to-shield-protocol-v2.0.1.diff",
+      "diff_sha256": "389795b7840022913c839bfe63b88fb169d27e91b0b77cbd38aeb3b02fd9cbed"
+    },
+    {
+      "name": "Kintsugi",
+      "version": "2.2.1",
+      "file": "kintsugi-protocol-v2.2.1.md",
+      "sha256": "621dd1e8b0e4cc99ca9b1ae378e6ae6e095004b484aa63436b1c264df75ca933",
+      "lines": 1325,
+      "words": 8511,
+      "source_file": "kintsugi-protocol-v2.2.md",
+      "source_sha256": "35f06e1449df25c5077c6b7c7b9d6c23f39c499df3d78007951778e91d96c973",
+      "diff_file": "kintsugi-protocol-v2.2-to-kintsugi-protocol-v2.2.1.diff",
+      "diff_sha256": "57419347596171a114e02586805711a3d24e21cff4a0e31a9dc22bd11ac2b146"
+    },
+    {
+      "name": "Migration",
+      "version": "1.1.1",
+      "file": "migration-human-mobility-v1.1.1.md",
+      "sha256": "63a4c3910223538e802d79d992ef6ccdbee30c8f148ee9327dc4ae4689ee627c",
+      "lines": 1138,
+      "words": 8343,
+      "source_file": "migration-human-mobility-v1.1.md",
+      "source_sha256": "caaf8181b8c519b8df7b87b2d53458b39ffaef6cb33899f7453a56780a8c326d",
+      "diff_file": "migration-human-mobility-v1.1-to-migration-human-mobility-v1.1.1.diff",
+      "diff_sha256": "04f3055505966cbffba172ef59efcb8c3dff96189bee74d254f6a98e33d30c0c"
+    },
+    {
+      "name": "Peace",
+      "version": "1.9",
+      "file": "peace-and-conflict-resolution-v1.9.md",
+      "sha256": "1f2143a976f3476cc48ac0a15f273b75a61d42dc49871bbd7fc22a3869cc147a",
+      "lines": 1311,
+      "words": 13514,
+      "source_file": "peace-conflict-resolution-framework-v1.8.1.md",
+      "source_sha256": "d96bab5e0bee542cdc27e28cf6a616378d5540b46a6160edc50d0867393d135f",
+      "diff_file": "REGISTERED_TO_V19.diff",
+      "diff_sha256": "931cd5f8c7b58476313edfa0a5d6822762eaadc88f2929508743624ccfeec35f",
+      "editorial_source": {
+        "file": "peace-and-conflict-resolution-v1.8.1.md",
+        "sha256": "09ac99972ef557fd9317bd1d64e706fc3d89e655bd8aa4eff0780d01260ecfb2"
+      },
+      "prior_candidate": {
+        "file": "peace-and-conflict-resolution-v1.9.md",
+        "sha256": "5388b64667337be9e0d9225d0b285c92fc2179f914949567930dbcf54bf0cb7c"
+      }
+    },
+    {
+      "name": "Aegis",
+      "version": "1.3.4",
+      "file": "aegis-protocol-v1.3.4.md",
+      "sha256": "9a14ca297c8b179a2528aeb01937c6f88758ef27a91ee8cfe0f2a3a4dde416df",
+      "lines": 2100,
+      "words": 17907,
+      "source_file": "aegis-protocol-v1.3.3.md",
+      "source_sha256": "ca2391eca1a48c526ef63e3760a003e29bca94bf44814b6addd6723a0741788c",
+      "diff_file": "aegis-protocol-v1.3.3-to-aegis-protocol-v1.3.4.diff",
+      "diff_sha256": "5015a888df2baa7c2119e3cc24bf893a15f25ef7ac6aa5f8b3b3e1e16ca781fd"
+    }
+  ],
+  "interfaces": [
+    {
+      "id": "SCPA",
+      "version": "0.1",
+      "file": "security-coercion-protective-action-interface-specification-v0.1.md",
+      "sha256": "b8f1dd0f676044542a23184f52200e50b106a798545c7c57119ded2c439b6299",
+      "lines": 1451
+    },
+    {
+      "id": "SCPA-RIC",
+      "version": "0.1",
+      "file": "scpa-record-inheritance-conformance-clause-v0.1.md",
+      "sha256": "0c5d6083716969ee499afc5027a812f7153410babdd4a8e6f464270f8534c917",
+      "lines": 654
+    },
+    {
+      "id": "CFPAE",
+      "version": "0.1",
+      "file": "cross-framework-protective-action-envelope-v0.1.md",
+      "sha256": "c1d591c665dfd3b9c9f30dd61943a38556905c6f1a2128a64220e054149dfb05",
+      "lines": 974
+    },
+    {
+      "id": "ESDIB",
+      "version": "0.1",
+      "file": "emergency-security-dual-interface-bridge-v0.1.md",
+      "sha256": "6332dba2fe2d01347f5c2432a1af002e0902aa8bba80c7b533bd50ee89cebf30",
+      "lines": 756
+    },
+    {
+      "id": "SATN",
+      "version": "0.1",
+      "file": "shield-migration-security-allegation-trafficking-non-refoulement-addendum-v0.1.md",
+      "sha256": "79648d5c3ea4322e4978c04ea1f316f42c4a9aed2455aa52ea4a795c5bef6fdf",
+      "lines": 680
+    },
+    {
+      "id": "PKS-PRUP",
+      "version": "0.1",
+      "file": "peace-kintsugi-shield-protected-referral-urgent-protection-addendum-v0.1.md",
+      "sha256": "19edf79640abb41f1c872f208a2874140fb2e3b18c70cf97f97ae072931c2857",
+      "lines": 642
+    }
+  ],
+  "action_classes": [
+    {
+      "id": "A",
+      "name": "Voluntary assistance and prevention",
+      "examples": "Mediation, shelter, accompaniment, legal aid, safety planning, cyber hygiene, voluntary support, capability mapping.",
+      "boundary": "No coercive consequence; meaningful consent, refusal, and exit."
+    },
+    {
+      "id": "B",
+      "name": "Observation, warning, and protected intelligence",
+      "examples": "Public alerts, confidential reports, source intake, pattern analysis, threat estimates, strategic intelligence.",
+      "boundary": "No investigation, search, seizure, detention, sanction, immigration consequence, or command merely from observation."
+    },
+    {
+      "id": "C",
+      "name": "Investigation",
+      "examples": "Case opening, interviews, open-source research, forensic examination under lawful custody, non-compulsory inquiries.",
+      "boundary": "Requires a competent investigative mandate; compulsory methods require Class E or G authority."
+    },
+    {
+      "id": "D",
+      "name": "Urgent protective action",
+      "examples": "Immediate separation, rescue, evacuation, protective shelter, emergency network isolation, preservation of life or evidence.",
+      "boundary": "Temporary, least restrictive, action-specific, documented, promptly reviewed; not a general enforcement mandate."
+    },
+    {
+      "id": "E",
+      "name": "Compulsory legal process",
+      "examples": "Search, entry, inspection, disclosure, preservation, interception, evidence seizure, asset restraint, subpoenas and production orders.",
+      "boundary": "Specific legal authority and independent authorization where required."
+    },
+    {
+      "id": "F",
+      "name": "Custody and physical force",
+      "examples": "Arrest, restraint, detention, transfer, armed protection, weapons, crowd-control measures.",
+      "boundary": "Highest safeguards; individualized basis; medical duties; command responsibility; prompt independent review and remedy."
+    },
+    {
+      "id": "G",
+      "name": "Cyber intervention",
+      "examples": "Defensive action on controlled systems, third-party access, disruption, counter-operation, evidence preservation, restoration.",
+      "boundary": "Defensive and third-party actions are separate; foreign-system or third-party disruption needs specific authority."
+    },
+    {
+      "id": "H",
+      "name": "Financial coercion",
+      "examples": "Freeze, sanctions listing, procurement exclusion, evidentiary hold, forfeiture, restitution, tax, asset return.",
+      "boundary": "Each financial act remains legally distinct; no programme may self-fund from unadjudicated seizures."
+    },
+    {
+      "id": "I",
+      "name": "Adjudication and remedy",
+      "examples": "Warrants, judicial review, liability, sanctions review, appeals, restitution, compensation, correction.",
+      "boundary": "Independent from intelligence, investigation, command, enforcement, funding, and evaluation."
+    },
+    {
+      "id": "J",
+      "name": "Restoration, rehabilitation, correction, and reintegration",
+      "examples": "Restorative justice, treatment, education, re-entry, accountability plans, survivor-selected repair.",
+      "boundary": "Voluntary unless lawfully ordered after adjudication; no forced confession, spirituality, labour, forgiveness, or service."
+    },
+    {
+      "id": "K",
+      "name": "Mobility, identity, and territorial action",
+      "examples": "Service access, identity reconstruction, asylum, temporary protection, residence, travel documents, admission, relocation, expulsion, extradition, return, rematriation.",
+      "boundary": "Each status and movement act requires separate law, procedure, rights, review, and non-refoulement safeguards."
+    }
+  ],
+  "access_classes": [
+    "SCPA-PUBLIC",
+    "SCPA-AFFECTED",
+    "SCPA-REVIEW",
+    "SCPA-OPERATIONAL",
+    "SCPA-PROTECTED"
+  ],
+  "handoff_states": [
+    "offered",
+    "received_not_assessed",
+    "deficient",
+    "partially_accepted",
+    "accepted",
+    "concurrent_responsibility",
+    "rejected",
+    "withdrawn",
+    "returned",
+    "closed"
+  ],
+  "record_states": [
+    "draft",
+    "submitted",
+    "authorized",
+    "partially_authorized",
+    "rejected",
+    "active",
+    "suspended",
+    "expired",
+    "terminated",
+    "under_review",
+    "corrected",
+    "superseded",
+    "archived"
+  ],
+  "inheritance_relationships": [
+    "implements",
+    "extends",
+    "splits",
+    "contains",
+    "imports",
+    "not_applicable"
+  ],
+  "canonical_records": [
+    {
+      "id": "SCPA-01",
+      "name": "Protective or Coercive Action Authority Provenance Record",
+      "trigger": "Every proposed or executed consequential action",
+      "function": "Identifies the independently valid law, competent authority, jurisdiction, exact act, delegation chain, limits, expiry, review, and remedy.",
+      "prohibited_inference": "Does not make the cited framework, vote, threat tier, emergency label, or public purpose legally operative.",
+      "framework_mappings": {
+        "Shield": {
+          "relationship": "extends",
+          "raw_mapping": "SHIELD-01 extends",
+          "current_gap": "none"
+        },
+        "Kintsugi": {
+          "relationship": "imports",
+          "raw_mapping": "KIN-01`; required for any external consequential action",
+          "current_gap": "none"
+        },
+        "Migration": {
+          "relationship": "implements",
+          "raw_mapping": "Protective or Coercive Action Authority Provenance Record | MOB-01 implements",
+          "current_gap": "none"
+        },
+        "Peace": {
+          "relationship": "imports",
+          "raw_mapping": "Protective or Coercive Action Authority Provenance Record | imports for any consequential referral or action",
+          "current_gap": "none"
+        },
+        "Aegis": {
+          "relationship": "extends",
+          "raw_mapping": "Participation and Authority Charter | extends | A consequential security-facing action is proposed for an Aegis capability. | constituting-authority and provenance-verification function | SCPA-REVIEW | SCPA-02; SCPA-03; SCPA-44 | Closes by expiry, invalidation, supersession, termination, or transfer to a valid authority-return record. | none",
+          "current_gap": "none"
+        }
+      }
+    },
+    {
+      "id": "SCPA-02",
+      "name": "Standing, Jurisdiction, and Territorial Basis Map",
+      "trigger": "Before action affecting a person, asset, system, place, border, or Indigenous territory",
+      "function": "Maps personal, territorial, subject-matter, treaty, consent, host, affected-nation, and cross-border bases, including objections.",
+      "prohibited_inference": "Uncertain, contested, or unassigned jurisdiction does not default to the broadest actor.",
+      "framework_mappings": {
+        "Shield": {
+          "relationship": "extends",
+          "raw_mapping": "SHIELD-04 extends",
+          "current_gap": "none"
+        },
+        "Kintsugi": {
+          "relationship": "imports",
+          "raw_mapping": "KIN-02` and `KIN-20",
+          "current_gap": "none"
+        },
+        "Migration": {
+          "relationship": "splits",
+          "raw_mapping": "Standing, Jurisdiction, and Territorial Basis Map | MOB-01/MOB-27/MOB-29 split",
+          "current_gap": "none"
+        },
+        "Peace": {
+          "relationship": "extends",
+          "raw_mapping": "Standing, Jurisdiction, and Territorial Basis Map | extends through PCR-02 and PCR-04; imports for consequential action",
+          "current_gap": "none"
+        },
+        "Aegis": {
+          "relationship": "splits",
+          "raw_mapping": "Participation and Authority Charter; Host and Territorial Authority Record | splits | A request affects a territory, host, Indigenous nation, operator, owner, or cross-border mission. | standing, host, territorial, and jurisdiction-mapping functions | SCPA-REVIEW | SCPA-01; SCPA-03; SCPA-39 | Closes when all active functions have identified authority or the authority gap is recorded and the action blocked. | none",
+          "current_gap": "none"
+        }
+      }
+    },
+    {
+      "id": "SCPA-03",
+      "name": "Action Classification and Procedural Route Record",
+      "trigger": "At intake and whenever the proposed action changes class",
+      "function": "Classifies the act under Classes A–K, identifies required records, decision-maker, review route, and prohibited shortcuts.",
+      "prohibited_inference": "A lower-class record cannot authorize a higher-class consequence.",
+      "framework_mappings": {
+        "Shield": {
+          "relationship": "contains",
+          "raw_mapping": "SHIELD-01 and SHIELD-10 contain",
+          "current_gap": "none"
+        },
+        "Kintsugi": {
+          "relationship": "imports",
+          "raw_mapping": "KIN-03`, `KIN-06`, and `KIN-14",
+          "current_gap": "none"
+        },
+        "Migration": {
+          "relationship": "extends",
+          "raw_mapping": "Action Classification and Procedural Route Record | MOB-34 extends",
+          "current_gap": "none"
+        },
+        "Peace": {
+          "relationship": "extends",
+          "raw_mapping": "Action Classification and Procedural Route Record | extends through PCR-03 and PCR-22",
+          "current_gap": "none"
+        },
+        "Aegis": {
+          "relationship": "implements",
+          "raw_mapping": "Security-Facing Request Classification Record | implements | A request, mission amendment, order, configuration, data use, credential, or support function may produce a security or coercive consequence. | security-use classification function | SCPA-REVIEW | SCPA-01; SCPA-02; SCPA-05; SCPA-44 | Superseded by a material request change or closed after rejection, withdrawal, completed handoff, or re-qualification. | none",
+          "current_gap": "none"
+        }
+      }
+    },
+    {
+      "id": "SCPA-04",
+      "name": "Individualized Factual Basis and Attribution Record",
+      "trigger": "Before any person-specific or asset-specific adverse consequence",
+      "function": "States facts, source provenance, reliability, uncertainty, alternative explanations, exculpatory material, and attribution limits.",
+      "prohibited_inference": "Group membership, developmental model, religion, nationality, migration status, association, geography, or model score is not individual responsibility.",
+      "framework_mappings": {
+        "Shield": {
+          "relationship": "imports",
+          "raw_mapping": "direct import; linked through SHIELD-09",
+          "current_gap": "none"
+        },
+        "Kintsugi": {
+          "relationship": "imports",
+          "raw_mapping": "external authority record; Kintsugi may supply limited observations with source limits",
+          "current_gap": "none"
+        },
+        "Migration": {
+          "relationship": "extends",
+          "raw_mapping": "Individualized Factual Basis and Attribution Record | MOB-04/MOB-06/MOB-10 extend",
+          "current_gap": "none"
+        },
+        "Peace": {
+          "relationship": "imports",
+          "raw_mapping": "Individualized Factual Basis and Attribution Record | not normally applicable; mandatory before individual consequence",
+          "current_gap": "none"
+        },
+        "Aegis": {
+          "relationship": "imports",
+          "raw_mapping": "direct canonical import | imports | Individualized facts, attribution, or subject-specific consequences are proposed. | separately competent investigative or action authority | SCPA-AFFECTED | SCPA-03; SCPA-05; applicable action record | Closes through correction, final review, supersession, or action termination. | none — Aegis does not make individualized security findings",
+          "current_gap": "none"
+        }
+      }
+    },
+    {
+      "id": "SCPA-05",
+      "name": "Prohibited Inference and Automated-Use Record",
+      "trigger": "Whenever analytics, AI, profiles, tiers, watchlists, or pattern models contribute",
+      "function": "States permissible support, prohibited outputs, human responsibility, contestability, validation limits, and non-use fields.",
+      "prohibited_inference": "No model may determine guilt, credibility, threat status, detention, force, immigration outcome, sanction, or sentence.",
+      "framework_mappings": {
+        "Shield": {
+          "relationship": "extends",
+          "raw_mapping": "SHIELD-05 extends",
+          "current_gap": "none"
+        },
+        "Kintsugi": {
+          "relationship": "imports",
+          "raw_mapping": "prohibited inference rules in §§4.5, 7.2, and 17.2",
+          "current_gap": "none"
+        },
+        "Migration": {
+          "relationship": "extends",
+          "raw_mapping": "Prohibited Inference and Automated-Use Record | MOB-05/MOB-10/MOB-33 extend",
+          "current_gap": "none"
+        },
+        "Peace": {
+          "relationship": "implements",
+          "raw_mapping": "Prohibited Inference and Automated-Use Record | implements through §§6, 14, and 15",
+          "current_gap": "none"
+        },
+        "Aegis": {
+          "relationship": "splits",
+          "raw_mapping": "Mission Separation and Excluded-Use Record; Coercive-Power Non-Activation and Security-Use Reversion Register | splits | A model, category, former military use, readiness claim, emergency demand, or group inference could be treated as authority. | conversion-integrity and prohibited-inference review function | SCPA-REVIEW | SCPA-03; SCPA-06; SCPA-44 | Remains current for the capability and is updated whenever systems, models, uses, or decision pathways change. | none",
+          "current_gap": "none"
+        }
+      }
+    },
+    {
+      "id": "SCPA-06",
+      "name": "Necessity, Proportionality, and Alternatives Record",
+      "trigger": "Before compulsory, restrictive, disruptive, custodial, financial, cyber, or force action",
+      "function": "Compares objective, expected benefit, burdens, less restrictive alternatives, reversibility, innocent-party effects, and continuity needs.",
+      "prohibited_inference": "Severity or efficiency alone does not establish necessity or proportionality.",
+      "framework_mappings": {
+        "Shield": {
+          "relationship": "extends",
+          "raw_mapping": "SHIELD-05 extends",
+          "current_gap": "none"
+        },
+        "Kintsugi": {
+          "relationship": "imports",
+          "raw_mapping": "external action; Kintsugi records voluntary alternatives offered",
+          "current_gap": "none"
+        },
+        "Migration": {
+          "relationship": "extends",
+          "raw_mapping": "Necessity, Proportionality, and Alternatives Record | MOB-19/MOB-21/MOB-25 extend",
+          "current_gap": "none"
+        },
+        "Peace": {
+          "relationship": "imports",
+          "raw_mapping": "Necessity, Proportionality, and Alternatives Record | imports for urgent or coercive action",
+          "current_gap": "none"
+        },
+        "Aegis": {
+          "relationship": "extends",
+          "raw_mapping": "Capability Transition Profile; Residual Capability and Re-militarization Risk Record | extends | A proposed use requires necessity, proportionality, alternatives, reversibility, or innocent-party analysis. | independent technical, legal, rights, and alternatives review functions | SCPA-REVIEW | SCPA-03; SCPA-05; SCPA-07 | Closes with the action decision and implementation of alternatives, safeguards, restoration, or rejection. | none",
+          "current_gap": "none"
+        }
+      }
+    },
+    {
+      "id": "SCPA-07",
+      "name": "Rights, Accessibility, and Protected-Status Safeguards Record",
+      "trigger": "Before and during consequential action",
+      "function": "Records disability, language, age, survivor, medical, humanitarian, labour, Indigenous, diplomatic, journalistic, legal-professional, and other safeguards.",
+      "prohibited_inference": "A missing accommodation assessment does not waive the safeguard.",
+      "framework_mappings": {
+        "Shield": {
+          "relationship": "contains",
+          "raw_mapping": "SHIELD-05, 26, 28, 29, 30, and 31 contain",
+          "current_gap": "none"
+        },
+        "Kintsugi": {
+          "relationship": "imports",
+          "raw_mapping": "KIN-04`, `KIN-11`, and `KIN-12",
+          "current_gap": "none"
+        },
+        "Migration": {
+          "relationship": "extends",
+          "raw_mapping": "Rights, Accessibility, and Protected-Status Safeguards Record | MOB-11/MOB-13/MOB-17/MOB-18 extend",
+          "current_gap": "none"
+        },
+        "Peace": {
+          "relationship": "extends",
+          "raw_mapping": "Rights, Accessibility, and Protected-Status Safeguards Record | extends through PCR-06",
+          "current_gap": "none"
+        },
+        "Aegis": {
+          "relationship": "splits",
+          "raw_mapping": "Worker Safety, Refusal, and Whistleblowing Record; Indigenous Capability Transition Interface; Data, Cyber, and Intelligence Boundary Record | splits | A security-facing request affects rights, accessibility, protected status, labour, territory, knowledge, data, or vulnerable persons. | rights, accessibility, labour, Indigenous, and data-protection functions | SCPA-AFFECTED | SCPA-02; SCPA-06; SCPA-08; SCPA-39; SCPA-41 | Closes only when safeguards, claims, and continuing protected obligations are transferred or completed. | none",
+          "current_gap": "none"
+        }
+      }
+    },
+    {
+      "id": "SCPA-08",
+      "name": "Notice, Reasons, Counsel, Interpretation, and Challenge Record",
+      "trigger": "At or before action unless a lawful delayed-notice exception applies",
+      "function": "Records notice, intelligible reasons, legal assistance, interpreter, support person, accessible format, challenge route, and delayed-notice review.",
+      "prohibited_inference": "Secrecy, urgency, or security classification does not erase the duty; it only changes timing and protected form under law.",
+      "framework_mappings": {
+        "Shield": {
+          "relationship": "contains",
+          "raw_mapping": "SHIELD-02 and 35 contain",
+          "current_gap": "none"
+        },
+        "Kintsugi": {
+          "relationship": "imports",
+          "raw_mapping": "external action; `KIN-23` assists notice and challenge",
+          "current_gap": "none"
+        },
+        "Migration": {
+          "relationship": "splits",
+          "raw_mapping": "Notice, Reasons, Counsel, Interpretation, and Challenge Record | MOB-11/MOB-32 split",
+          "current_gap": "none"
+        },
+        "Peace": {
+          "relationship": "imports",
+          "raw_mapping": "Notice, Reasons, Counsel, Interpretation, and Challenge Record | imports when legal consequence is proposed",
+          "current_gap": "none"
+        },
+        "Aegis": {
+          "relationship": "imports",
+          "raw_mapping": "direct canonical import | imports | An affected person or organization is entitled to notice, reasons, counsel, interpretation, or challenge. | separately competent action or adjudicative authority | SCPA-AFFECTED | SCPA-01; SCPA-07; SCPA-31; SCPA-32 | Closes after effective notice and challenge, or a lawful protected procedure with equivalent safeguards. | none — direct import applies after reversion when triggered",
+          "current_gap": "none"
+        }
+      }
+    },
+    {
+      "id": "SCPA-09",
+      "name": "Protected Information or Source Intake Record",
+      "trigger": "When receiving confidential intelligence, mediation information, whistleblower material, protected knowledge, or community reports",
+      "function": "Records source status, collection authority, promises, restrictions, corroboration, safety, dissemination, and destruction obligations.",
+      "prohibited_inference": "Receipt does not authorize investigation, disclosure, operational action, or immigration use.",
+      "framework_mappings": {
+        "Shield": {
+          "relationship": "extends",
+          "raw_mapping": "SHIELD-06 extends",
+          "current_gap": "none"
+        },
+        "Kintsugi": {
+          "relationship": "imports",
+          "raw_mapping": "not a routine Kintsugi function; `KIN-17` if legally applicable",
+          "current_gap": "none"
+        },
+        "Migration": {
+          "relationship": "extends",
+          "raw_mapping": "Protected Information or Source Intake Record | MOB-09/MOB-18 extend",
+          "current_gap": "none"
+        },
+        "Peace": {
+          "relationship": "extends",
+          "raw_mapping": "Protected Information or Source Intake Record | interfaces through PCR-09, PCR-21, PCR-22, and PCR-24",
+          "current_gap": "none"
+        },
+        "Aegis": {
+          "relationship": "splits",
+          "raw_mapping": "Protected Disclosure and Retaliation Response Record; Data, Cyber, and Intelligence Boundary Record | splits | Protected source, whistleblower, worker, operational, Indigenous, survivor, or classified information enters an Aegis process. | protected-intake and lawful custodian functions | SCPA-PROTECTED | SCPA-07; SCPA-10; SCPA-35; SCPA-41 | Closes by lawful disposition or transfer while source and non-transfer duties survive. | none",
+          "current_gap": "none"
+        }
+      }
+    },
+    {
+      "id": "SCPA-10",
+      "name": "Intelligence Purpose, Minimization, and Dissemination Record",
+      "trigger": "For any protected intelligence collection, fusion, analysis, watchlisting, or sharing",
+      "function": "Defines lawful purpose, collection scope, minimization, retention, recipient authority, source protection, audit, correction, and dissemination limits.",
+      "prohibited_inference": "Intelligence relevance is not evidentiary admissibility, probable cause, guilt, or command authority.",
+      "framework_mappings": {
+        "Shield": {
+          "relationship": "splits",
+          "raw_mapping": "SHIELD-07 and 08 split",
+          "current_gap": "none"
+        },
+        "Kintsugi": {
+          "relationship": "imports",
+          "raw_mapping": "not a routine Kintsugi function; care-to-intelligence firewall controls",
+          "current_gap": "none"
+        },
+        "Migration": {
+          "relationship": "extends",
+          "raw_mapping": "Intelligence Purpose, Minimization, and Dissemination Record | MOB-10/MOB-33 extend",
+          "current_gap": "none"
+        },
+        "Peace": {
+          "relationship": "imports",
+          "raw_mapping": "Intelligence Purpose, Minimization, and Dissemination Record | not a Peace power; imports before any intelligence use",
+          "current_gap": "none"
+        },
+        "Aegis": {
+          "relationship": "extends",
+          "raw_mapping": "Data, Cyber, and Intelligence Boundary Record | extends | Information could be used as intelligence, disseminated, combined, watchlisted, or routed to a security authority. | data-purpose, minimization, dissemination, and intelligence-boundary function | SCPA-PROTECTED | SCPA-05; SCPA-09; SCPA-35; SCPA-44 | Closes through disposition, correction, expiry, or transfer under a separately valid intelligence authority. | none",
+          "current_gap": "none"
+        }
+      }
+    },
+    {
+      "id": "SCPA-11",
+      "name": "Investigation Opening and Mandate Record",
+      "trigger": "Before a formal investigation or person-specific investigative step",
+      "function": "Identifies offence or legal issue, mandate, jurisdiction, opening threshold, supervisor, subjects, scope, methods, review, closure, and exculpatory duties.",
+      "prohibited_inference": "A threat report, mediation failure, political disagreement, or community concern does not open an investigation by itself.",
+      "framework_mappings": {
+        "Shield": {
+          "relationship": "imports",
+          "raw_mapping": "direct import; SHIELD-09 is referral only",
+          "current_gap": "none"
+        },
+        "Kintsugi": {
+          "relationship": "imports",
+          "raw_mapping": "external investigation only",
+          "current_gap": "none"
+        },
+        "Migration": {
+          "relationship": "imports",
+          "raw_mapping": "Investigation Opening and Mandate Record | imports when investigation opens",
+          "current_gap": "none"
+        },
+        "Peace": {
+          "relationship": "imports",
+          "raw_mapping": "Investigation Opening and Mandate Record | not a Peace power; imports before investigation",
+          "current_gap": "none"
+        },
+        "Aegis": {
+          "relationship": "imports",
+          "raw_mapping": "direct canonical import | imports | A competent authority proposes to open an investigation involving an Aegis asset, programme, worker, contractor, or event. | separately competent investigative authority | SCPA-REVIEW | SCPA-01; SCPA-02; SCPA-04; SCPA-09 | Closes through a lawful investigation decision, transfer, termination, or final disposition. | none — Aegis cannot open a security investigation",
+          "current_gap": "none"
+        }
+      }
+    },
+    {
+      "id": "SCPA-12",
+      "name": "Investigation Method, Scope, and Minimization Record",
+      "trigger": "Before deploying investigative methods",
+      "function": "Authorizes named methods, duration, target limits, collateral-data controls, protected professions, undercover constraints, and review.",
+      "prohibited_inference": "An investigation mandate does not imply authority for search, interception, hacking, seizure, arrest, or force.",
+      "framework_mappings": {
+        "Shield": {
+          "relationship": "imports",
+          "raw_mapping": "direct import",
+          "current_gap": "none"
+        },
+        "Kintsugi": {
+          "relationship": "imports",
+          "raw_mapping": "external investigation only",
+          "current_gap": "none"
+        },
+        "Migration": {
+          "relationship": "imports",
+          "raw_mapping": "Investigation Method, Scope, and Minimization Record | imports when investigative methods used",
+          "current_gap": "none"
+        },
+        "Peace": {
+          "relationship": "imports",
+          "raw_mapping": "Investigation Method, Scope, and Minimization Record | not a Peace power; imports before investigative method",
+          "current_gap": "none"
+        },
+        "Aegis": {
+          "relationship": "imports",
+          "raw_mapping": "direct canonical import | imports | An investigation proposes interviews, surveillance, forensics, undercover work, or other methods. | separately competent investigative authority | SCPA-REVIEW | SCPA-11; SCPA-05; SCPA-07; SCPA-09 | Closes with method completion, expiry, withdrawal, correction, or investigation termination. | none — direct import applies after reversion when triggered",
+          "current_gap": "none"
+        }
+      }
+    },
+    {
+      "id": "SCPA-13",
+      "name": "Compulsory Process Application Record",
+      "trigger": "Before seeking search, entry, inspection, disclosure, production, preservation, or seizure authority",
+      "function": "States legal test, facts, scope, target, necessity, minimization, privilege, third-party effects, execution plan, and requested duration.",
+      "prohibited_inference": "An application is not an order and creates no execution authority.",
+      "framework_mappings": {
+        "Shield": {
+          "relationship": "contains",
+          "raw_mapping": "SHIELD-10 and 11 contain",
+          "current_gap": "none"
+        },
+        "Kintsugi": {
+          "relationship": "imports",
+          "raw_mapping": "external compulsory process only",
+          "current_gap": "none"
+        },
+        "Migration": {
+          "relationship": "imports",
+          "raw_mapping": "Compulsory Process Application Record | imports for compulsory process",
+          "current_gap": "none"
+        },
+        "Peace": {
+          "relationship": "imports",
+          "raw_mapping": "Compulsory Process Application Record | not a Peace power; imports before compulsion",
+          "current_gap": "none"
+        },
+        "Aegis": {
+          "relationship": "imports",
+          "raw_mapping": "direct canonical import | imports | Compulsory process is sought for an Aegis asset, person, facility, data, or record. | competent applicant and independent authorizing authority | SCPA-REVIEW | SCPA-01; SCPA-11; applicable SCPA-14–17 | Closes by decision, expiry, execution report, withdrawal, or remedy. | none — Aegis supplies no compulsory-process authority",
+          "current_gap": "none"
+        }
+      }
+    },
+    {
+      "id": "SCPA-14",
+      "name": "Search, Entry, Inspection, or Access Authorization Record",
+      "trigger": "Before compulsory physical or digital access",
+      "function": "Records independent authorization, place/system, items or functions sought, time, manner, notice, occupants, privileges, observers, use-of-force limits, inventory, and return.",
+      "prohibited_inference": "Authority to inspect does not imply authority to seize, arrest, copy unrelated data, or remain after completion.",
+      "framework_mappings": {
+        "Shield": {
+          "relationship": "imports",
+          "raw_mapping": "direct import through competent authority",
+          "current_gap": "none"
+        },
+        "Kintsugi": {
+          "relationship": "imports",
+          "raw_mapping": "external search or entry authorization only",
+          "current_gap": "none"
+        },
+        "Migration": {
+          "relationship": "imports",
+          "raw_mapping": "Search, Entry, Inspection, or Access Authorization Record | imports for search/entry/access",
+          "current_gap": "none"
+        },
+        "Peace": {
+          "relationship": "imports",
+          "raw_mapping": "Search, Entry, Inspection, or Access Authorization Record | not a Peace power; imports before search or entry",
+          "current_gap": "none"
+        },
+        "Aegis": {
+          "relationship": "imports",
+          "raw_mapping": "direct canonical import | imports | Search, entry, inspection, or access is proposed without ordinary voluntary consent. | independent authorizing and executing authorities | SCPA-AFFECTED | SCPA-13; SCPA-16; SCPA-31; SCPA-32 | Closes after execution, inventory, return, challenge, and remedy. | none — Aegis inspection mandates do not substitute",
+          "current_gap": "none"
+        }
+      }
+    },
+    {
+      "id": "SCPA-15",
+      "name": "Disclosure, Production, Preservation, or Interception Order Record",
+      "trigger": "Before compulsory disclosure, preservation, communications interception, or production",
+      "function": "Records legal basis, issuing authority, recipient, categories, time window, secrecy, privilege, minimization, challenge, retention, and destruction.",
+      "prohibited_inference": "A general cooperation duty or platform policy is not a compulsory legal order.",
+      "framework_mappings": {
+        "Shield": {
+          "relationship": "extends",
+          "raw_mapping": "SHIELD-11 extends",
+          "current_gap": "none"
+        },
+        "Kintsugi": {
+          "relationship": "imports",
+          "raw_mapping": "external disclosure or interception order only",
+          "current_gap": "none"
+        },
+        "Migration": {
+          "relationship": "imports",
+          "raw_mapping": "Disclosure, Production, Preservation, or Interception Order Record | imports for disclosure/preservation/interception",
+          "current_gap": "none"
+        },
+        "Peace": {
+          "relationship": "imports",
+          "raw_mapping": "Disclosure, Production, Preservation, or Interception Order Record | imports before compulsory disclosure or interception",
+          "current_gap": "none"
+        },
+        "Aegis": {
+          "relationship": "imports",
+          "raw_mapping": "direct canonical import | imports | Disclosure, production, preservation, interception, or communications access is proposed. | independent authorizing and executing authorities | SCPA-PROTECTED | SCPA-13; SCPA-16; SCPA-35 | Closes after compliance, review, minimization, return, disposition, and challenge. | none — direct import applies",
+          "current_gap": "none"
+        }
+      }
+    },
+    {
+      "id": "SCPA-16",
+      "name": "Evidence Seizure, Copying, and Chain-of-Custody Record",
+      "trigger": "When evidence is taken, copied, imaged, transferred, tested, or returned",
+      "function": "Records authority, collector, time, place, method, integrity, access, transformations, transfers, disputes, disclosure, return, and disposal.",
+      "prohibited_inference": "Custody does not establish authenticity, admissibility, ownership, guilt, or forfeiture.",
+      "framework_mappings": {
+        "Shield": {
+          "relationship": "extends",
+          "raw_mapping": "SHIELD-12 extends",
+          "current_gap": "none"
+        },
+        "Kintsugi": {
+          "relationship": "imports",
+          "raw_mapping": "KIN-16` plus external evidence chain-of-custody",
+          "current_gap": "none"
+        },
+        "Migration": {
+          "relationship": "imports",
+          "raw_mapping": "Evidence Seizure, Copying, and Chain-of-Custody Record | imports for evidence seizure",
+          "current_gap": "none"
+        },
+        "Peace": {
+          "relationship": "extends",
+          "raw_mapping": "Evidence Seizure, Copying, and Chain-of-Custody Record | interfaces only through separately authorized evidence transfer",
+          "current_gap": "none"
+        },
+        "Aegis": {
+          "relationship": "extends",
+          "raw_mapping": "Investigation and Evidence Handoff Record | extends | Material is lawfully seized, copied, preserved, or transferred as evidence. | evidence-custody and handoff function under competent authority | SCPA-PROTECTED | SCPA-13; SCPA-14 or SCPA-15; SCPA-31; SCPA-35 | Closes by acknowledged custody, lawful return, disposition, or final case archival. | none",
+          "current_gap": "none"
+        }
+      }
+    },
+    {
+      "id": "SCPA-17",
+      "name": "Asset Preservation, Freeze, Restraint, or Seizure Record",
+      "trigger": "Before or immediately after lawful urgent asset action",
+      "function": "Distinguishes evidentiary hold, preservation, provisional restraint, sanctions freeze, seizure, forfeiture, restitution, and return; records innocent-party safeguards and essential continuity.",
+      "prohibited_inference": "Asset recovery goals or suspected illicit association do not authorize confiscation or programme funding.",
+      "framework_mappings": {
+        "Shield": {
+          "relationship": "contains",
+          "raw_mapping": "SHIELD-21 and 22 contain",
+          "current_gap": "none"
+        },
+        "Kintsugi": {
+          "relationship": "imports",
+          "raw_mapping": "external asset action only",
+          "current_gap": "none"
+        },
+        "Migration": {
+          "relationship": "imports",
+          "raw_mapping": "Asset Preservation, Freeze, Restraint, or Seizure Record | imports for asset restraint",
+          "current_gap": "none"
+        },
+        "Peace": {
+          "relationship": "imports",
+          "raw_mapping": "Asset Preservation, Freeze, Restraint, or Seizure Record | not a Peace power; imports before asset action",
+          "current_gap": "none"
+        },
+        "Aegis": {
+          "relationship": "imports",
+          "raw_mapping": "direct canonical import | imports | Asset preservation, freeze, restraint, seizure, or custody is proposed. | independent financial or judicial authority | SCPA-AFFECTED | SCPA-01; SCPA-06; SCPA-13; SCPA-28; SCPA-33 | Closes by release, return, forfeiture decision, compensation, or final disposition. | none — Aegis funding and custody do not create restraint authority",
+          "current_gap": "none"
+        }
+      }
+    },
+    {
+      "id": "SCPA-18",
+      "name": "Urgent Protective Action Record",
+      "trigger": "For immediate, temporary action to stop imminent or continuing harm",
+      "function": "Records imminent harm, action, authority, urgency, least restrictive option, safety lead, affected people, duration, review, handoff, and restoration.",
+      "prohibited_inference": "Urgency does not create a general police, military, border, detention, search, or intelligence mandate.",
+      "framework_mappings": {
+        "Shield": {
+          "relationship": "imports",
+          "raw_mapping": "direct import; victim support does not replace it",
+          "current_gap": "none"
+        },
+        "Kintsugi": {
+          "relationship": "imports",
+          "raw_mapping": "KIN-06` and `KIN-14`; external authority controls action",
+          "current_gap": "none"
+        },
+        "Migration": {
+          "relationship": "extends",
+          "raw_mapping": "Urgent Protective Action Record | MOB-07/MOB-18 extend for urgent protection",
+          "current_gap": "none"
+        },
+        "Peace": {
+          "relationship": "imports",
+          "raw_mapping": "A participant discloses an imminent plan to kill a named person. | Minimum necessary SCPA-18 referral occurs; the mediator acquires no force authority.",
+          "current_gap": "none"
+        },
+        "Aegis": {
+          "relationship": "extends",
+          "raw_mapping": "Emergency Asset Re-tasking Record | extends | An Aegis capability is requested for immediate life protection or temporary protective action. | competent urgent-protection authority with Aegis conversion-integrity review | SCPA-OPERATIONAL | SCPA-01; SCPA-03; SCPA-06; SCPA-07; SCPA-25; SCPA-36; SCPA-44 | Closes by prompt review, termination, handback, data disposition, and remedy. | none",
+          "current_gap": "none"
+        }
+      }
+    },
+    {
+      "id": "SCPA-19",
+      "name": "Arrest or Physical Restraint Record",
+      "trigger": "Before arrest/restraint or promptly when immediate violence makes prior recording impossible",
+      "function": "Records legal power, grounds, identity, time, location, officers, force, search, property, injuries, medical needs, notice, counsel, review, and release/transfer.",
+      "prohibited_inference": "Protective separation, welfare checks, community votes, or risk scores do not themselves authorize arrest or restraint.",
+      "framework_mappings": {
+        "Shield": {
+          "relationship": "imports",
+          "raw_mapping": "direct import",
+          "current_gap": "none"
+        },
+        "Kintsugi": {
+          "relationship": "imports",
+          "raw_mapping": "external restraint record only",
+          "current_gap": "none"
+        },
+        "Migration": {
+          "relationship": "imports",
+          "raw_mapping": "Arrest or Physical Restraint Record | imports for arrest/restraint",
+          "current_gap": "none"
+        },
+        "Peace": {
+          "relationship": "imports",
+          "raw_mapping": "Arrest or Physical Restraint Record | not a Peace power; imports before restraint",
+          "current_gap": "none"
+        },
+        "Aegis": {
+          "relationship": "imports",
+          "raw_mapping": "direct canonical import | imports | Arrest or physical restraint is proposed or occurs during a mission. | separately competent arrest or restraint authority | SCPA-AFFECTED | SCPA-01; SCPA-04; SCPA-06; SCPA-08; SCPA-20; SCPA-23 | Closes by release, lawful custody transfer, review, and remedy. | none — any such request triggers reversion",
+          "current_gap": "none"
+        }
+      }
+    },
+    {
+      "id": "SCPA-20",
+      "name": "Custody or Detention Authority and Welfare Record",
+      "trigger": "For any confinement, guarded custody, immigration detention, protective custody, or equivalent loss of liberty",
+      "function": "Records legal basis, place, custodian, purpose, necessity, alternatives, welfare, medical care, communication, counsel, review clock, conditions, incidents, release, and remedy.",
+      "prohibited_inference": "Administrative convenience, identity uncertainty, migration status, homelessness, disability, mental distress, or refusal of services is not detention authority.",
+      "framework_mappings": {
+        "Shield": {
+          "relationship": "imports",
+          "raw_mapping": "direct import",
+          "current_gap": "none"
+        },
+        "Kintsugi": {
+          "relationship": "imports",
+          "raw_mapping": "external custody record; Sanctuary exit record confirms no custody",
+          "current_gap": "none"
+        },
+        "Migration": {
+          "relationship": "extends",
+          "raw_mapping": "Custody or Detention Authority and Welfare Record | MOB-19/MOB-20 extend",
+          "current_gap": "none"
+        },
+        "Peace": {
+          "relationship": "imports",
+          "raw_mapping": "Custody or Detention Authority and Welfare Record | not a Peace power; imports before custody",
+          "current_gap": "none"
+        },
+        "Aegis": {
+          "relationship": "imports",
+          "raw_mapping": "direct canonical import | imports | Custody, detention, guarded confinement, or inability to leave is proposed or occurs. | separately competent custody authority and independent reviewer | SCPA-AFFECTED | SCPA-19; SCPA-21; SCPA-31; SCPA-32; SCPA-36 | Closes by release, lawful transfer, final review, welfare record, and remedy. | none — Aegis has no detention authority",
+          "current_gap": "none"
+        }
+      }
+    },
+    {
+      "id": "SCPA-21",
+      "name": "Release, Bail, Supervision, or Less-Restrictive Alternative Record",
+      "trigger": "Whenever custody is considered, reviewed, or ended",
+      "function": "Records presumption and criteria, alternatives, conditions, affordability, accessibility, support, review, variation, breach process, and release execution.",
+      "prohibited_inference": "Inability to pay, lack of documents, or non-participation in treatment/restoration does not justify continued detention.",
+      "framework_mappings": {
+        "Shield": {
+          "relationship": "imports",
+          "raw_mapping": "direct import",
+          "current_gap": "none"
+        },
+        "Kintsugi": {
+          "relationship": "imports",
+          "raw_mapping": "external release record; Kintsugi may support less-restrictive alternatives",
+          "current_gap": "none"
+        },
+        "Migration": {
+          "relationship": "extends",
+          "raw_mapping": "Release, Bail, Supervision, or Less-Restrictive Alternative Record | MOB-19/MOB-20 extend",
+          "current_gap": "none"
+        },
+        "Peace": {
+          "relationship": "imports",
+          "raw_mapping": "Release, Bail, Supervision, or Less-Restrictive Alternative Record | imports where custody exists",
+          "current_gap": "none"
+        },
+        "Aegis": {
+          "relationship": "imports",
+          "raw_mapping": "direct canonical import | imports | Release, bail, supervision, or a less-restrictive alternative must be considered. | competent release and independent review authority | SCPA-AFFECTED | SCPA-20; SCPA-31; SCPA-32 | Closes by release completion, variation, expiry, or final adjudication. | none — direct import applies",
+          "current_gap": "none"
+        }
+      }
+    },
+    {
+      "id": "SCPA-22",
+      "name": "Transfer, Extradition, Removal, or Return Authority Record",
+      "trigger": "Before cross-institutional or cross-border transfer of a person",
+      "function": "Records legal basis, identity, destination, purpose, consent where relevant, judicial/administrative review, non-refoulement, health, family, child, Indigenous, diplomatic, sentence, and receiving-custody assurances.",
+      "prohibited_inference": "Mutual assistance, diplomatic request, security allegation, or interoperability does not authorize transfer.",
+      "framework_mappings": {
+        "Shield": {
+          "relationship": "extends",
+          "raw_mapping": "SHIELD-33 extends",
+          "current_gap": "none"
+        },
+        "Kintsugi": {
+          "relationship": "imports",
+          "raw_mapping": "external transfer or removal authority only",
+          "current_gap": "none"
+        },
+        "Migration": {
+          "relationship": "splits",
+          "raw_mapping": "Transfer, Extradition, Removal, or Return Authority Record | MOB-21/MOB-22/MOB-23 split",
+          "current_gap": "none"
+        },
+        "Peace": {
+          "relationship": "extends",
+          "raw_mapping": "Transfer, Extradition, Removal, or Return Authority Record | interfaces through PCR-28; Migration/Justice controls",
+          "current_gap": "none"
+        },
+        "Aegis": {
+          "relationship": "imports",
+          "raw_mapping": "direct canonical import | imports | Transfer, extradition, removal, return, prisoner transport, or guarded mobility is proposed. | separately competent transfer or mobility authority | SCPA-AFFECTED | SCPA-01; SCPA-02; SCPA-07; SCPA-08; SCPA-29; SCPA-30; SCPA-32 | Closes by completion, refusal, cancellation, return, or remedy. | none — any such use triggers reversion",
+          "current_gap": "none"
+        }
+      }
+    },
+    {
+      "id": "SCPA-23",
+      "name": "Use-of-Force Incident and Necessity Record",
+      "trigger": "For any actual or threatened physical force beyond consensual guidance",
+      "function": "Records authority, objective, threat, de-escalation, warnings, force type, duration, weapons, injuries, medical aid, witnesses, recordings, command, stop decision, independent review, and remedy.",
+      "prohibited_inference": "Mission importance, crowd size, property risk, or officer fear without articulable facts does not establish force necessity.",
+      "framework_mappings": {
+        "Shield": {
+          "relationship": "imports",
+          "raw_mapping": "direct import",
+          "current_gap": "none"
+        },
+        "Kintsugi": {
+          "relationship": "imports",
+          "raw_mapping": "external use-of-force record only",
+          "current_gap": "none"
+        },
+        "Migration": {
+          "relationship": "imports",
+          "raw_mapping": "Use-of-Force Incident and Necessity Record | imports for force",
+          "current_gap": "none"
+        },
+        "Peace": {
+          "relationship": "imports",
+          "raw_mapping": "Use-of-Force Incident and Necessity Record | not a Peace power; imports for any force",
+          "current_gap": "none"
+        },
+        "Aegis": {
+          "relationship": "extends",
+          "raw_mapping": "Wrongful Action, Injury, and Compensation Record | extends | Force is used, threatened, facilitated, or alleged in connection with an Aegis capability. | separately competent force authority plus independent incident-review and claims functions | SCPA-AFFECTED | SCPA-19; SCPA-20; SCPA-24; SCPA-25; SCPA-33 | Closes after incident review, medical and evidence duties, correction, discipline or referral, and remedy. | none",
+          "current_gap": "none"
+        }
+      }
+    },
+    {
+      "id": "SCPA-24",
+      "name": "Weapons, Restraint Device, and Special Equipment Authorization Record",
+      "trigger": "Before equipping or deploying weapons, chemical agents, projectiles, restraints, drones, biometric tools, or special tactical equipment",
+      "function": "Records legal availability, approved purpose, prohibited use, training, testing, accountability, medical risks, storage, deployment, reporting, and withdrawal.",
+      "prohibited_inference": "Procurement, possession, training, or civilian conversion does not authorize operational use.",
+      "framework_mappings": {
+        "Shield": {
+          "relationship": "imports",
+          "raw_mapping": "direct import",
+          "current_gap": "none"
+        },
+        "Kintsugi": {
+          "relationship": "imports",
+          "raw_mapping": "external weapons or equipment record only",
+          "current_gap": "none"
+        },
+        "Migration": {
+          "relationship": "imports",
+          "raw_mapping": "Weapons, Restraint Device, and Special Equipment Authorization Record | imports for weapons/equipment",
+          "current_gap": "none"
+        },
+        "Peace": {
+          "relationship": "imports",
+          "raw_mapping": "Weapons, Restraint Device, and Special Equipment Authorization Record | not a Peace power; imports before equipment use",
+          "current_gap": "none"
+        },
+        "Aegis": {
+          "relationship": "extends",
+          "raw_mapping": "Mission Separation and Excluded-Use Record; Residual Capability and Re-militarization Risk Record | extends | A weapon, restraint device, crowd-control capability, targeting interface, or special equipment is retained or requested. | weapons-authorizing authority outside Aegis plus conversion-integrity function | SCPA-REVIEW | SCPA-03; SCPA-06; SCPA-23; SCPA-25; SCPA-44 | Closes by expiry, return, removal, decommissioning, or separately lawful continuation. | none — Aegis cannot authorize equipment use",
+          "current_gap": "none"
+        }
+      }
+    },
+    {
+      "id": "SCPA-25",
+      "name": "Mission Command, Technical Command, Custody, and Stop-Work Record",
+      "trigger": "For any multi-actor operation or converted-capability deployment",
+      "function": "Separates legal mission direction, technical/safety command, evidence custody, asset custody, data control, professional autonomy, stop-work, and handback.",
+      "prohibited_inference": "Coordination, hosting, funding, ownership, or expertise does not imply total command.",
+      "framework_mappings": {
+        "Shield": {
+          "relationship": "extends",
+          "raw_mapping": "SHIELD-13 extends",
+          "current_gap": "none"
+        },
+        "Kintsugi": {
+          "relationship": "imports",
+          "raw_mapping": "KIN-15` plus external command record",
+          "current_gap": "none"
+        },
+        "Migration": {
+          "relationship": "extends",
+          "raw_mapping": "Mission Command, Technical Command, Custody, and Stop-Work Record | MOB-27/MOB-34 extend for mission/route command",
+          "current_gap": "none"
+        },
+        "Peace": {
+          "relationship": "imports",
+          "raw_mapping": "Mission Command, Technical Command, Custody, and Stop-Work Record | imports for protected missions or converted assets",
+          "current_gap": "none"
+        },
+        "Aegis": {
+          "relationship": "splits",
+          "raw_mapping": "Custody and Command Separation Record; Security-Use Reversion Decision and Asset Status Record | splits | A mission involves host direction, technical command, security command, custody, operator duties, or stop-work rights. | host, operator, technical, legal-command, custody, and conversion-integrity functions | SCPA-OPERATIONAL | SCPA-01; SCPA-02; SCPA-07; SCPA-18 or SCPA-23; SCPA-41; SCPA-44 | Closes by command termination, credential revocation, handback, claims transfer, and re-qualification. | none",
+          "current_gap": "none"
+        }
+      }
+    },
+    {
+      "id": "SCPA-26",
+      "name": "Defensive Cyber Action Record",
+      "trigger": "For protective action on systems under the actor’s lawful control or with valid owner authorization",
+      "function": "Records systems, authority, isolation, patching, filtering, restoration, logs, third-party effects, continuity, data handling, review, and termination.",
+      "prohibited_inference": "Defensive purpose does not authorize access to or disruption of third-party systems.",
+      "framework_mappings": {
+        "Shield": {
+          "relationship": "extends",
+          "raw_mapping": "SHIELD-15 extends",
+          "current_gap": "none"
+        },
+        "Kintsugi": {
+          "relationship": "imports",
+          "raw_mapping": "limited to defensive action on Kintsugi-controlled systems",
+          "current_gap": "none"
+        },
+        "Migration": {
+          "relationship": "imports",
+          "raw_mapping": "Defensive Cyber Action Record | imports for defensive cyber action",
+          "current_gap": "none"
+        },
+        "Peace": {
+          "relationship": "imports",
+          "raw_mapping": "Defensive Cyber Action Record | not a Peace power; imports for defensive cyber action",
+          "current_gap": "none"
+        },
+        "Aegis": {
+          "relationship": "splits",
+          "raw_mapping": "Data, Cyber, and Intelligence Boundary Record; Emergency Asset Re-tasking Record | splits | Defensive cyber action is proposed on a system lawfully controlled by the host or operator. | lawful system owner/operator and defensive cyber authority | SCPA-OPERATIONAL | SCPA-01; SCPA-03; SCPA-06; SCPA-10; SCPA-25; SCPA-35 | Closes after restoration, vulnerability disposition, access revocation, review, and data disposition. | none",
+          "current_gap": "none"
+        }
+      }
+    },
+    {
+      "id": "SCPA-27",
+      "name": "Third-Party Cyber Access, Disruption, or Counter-Operation Record",
+      "trigger": "Before accessing, altering, disabling, redirecting, deceiving, or disrupting systems beyond one’s lawful control",
+      "function": "Records independent legal authority, target, attribution basis, sovereignty, necessity, collateral effects, protected infrastructure, data/evidence rules, command, termination, restoration, notification, and remedy.",
+      "prohibited_inference": "A supermajority vote, threat tier, attribution model, or victim request alone does not authorize third-party cyber action.",
+      "framework_mappings": {
+        "Shield": {
+          "relationship": "extends",
+          "raw_mapping": "SHIELD-16 extends",
+          "current_gap": "none"
+        },
+        "Kintsugi": {
+          "relationship": "imports",
+          "raw_mapping": "external third-party cyber authority only",
+          "current_gap": "none"
+        },
+        "Migration": {
+          "relationship": "imports",
+          "raw_mapping": "Third-Party Cyber Access, Disruption, or Counter-Operation Record | imports for third-party cyber action",
+          "current_gap": "none"
+        },
+        "Peace": {
+          "relationship": "imports",
+          "raw_mapping": "Third-Party Cyber Access, Disruption, or Counter-Operation Record | not a Peace power; imports before third-party disruption",
+          "current_gap": "none"
+        },
+        "Aegis": {
+          "relationship": "extends",
+          "raw_mapping": "Security-Facing Request Classification Record; Coercive-Power Non-Activation and Security-Use Reversion Register | extends | Third-party system access, sinkholing, disruption, counter-operation, account action, traffic redirection, or offensive cyber support is requested. | separately competent cyber authority; Aegis only classifies and reverts | SCPA-PROTECTED | SCPA-01; SCPA-03; SCPA-06; SCPA-10; SCPA-25; SCPA-31; SCPA-44 | Closes by refusal or external completion, followed by access revocation, incident review, data disposition, remedy, and re-qualification. | none — Aegis supplies no third-party cyber authority",
+          "current_gap": "none"
+        }
+      }
+    },
+    {
+      "id": "SCPA-28",
+      "name": "Financial Coercion, Sanction, Freeze, Forfeiture, or Exclusion Record",
+      "trigger": "Before adverse financial restriction or when executing a lawful urgent freeze",
+      "function": "Separates temporary freeze, sanctions listing, regulatory restriction, procurement exclusion, evidentiary hold, adjudicated forfeiture, restitution, tax, and programme finance; records notice, innocent parties, humanitarian exemptions, review, delisting, return, and compensation.",
+      "prohibited_inference": "Illicit-finance policy, recovered-asset needs, non-cooperation, opt-out use, or political disapproval does not create financial coercion authority.",
+      "framework_mappings": {
+        "Shield": {
+          "relationship": "splits",
+          "raw_mapping": "SHIELD-20 through 25 split and extend",
+          "current_gap": "none"
+        },
+        "Kintsugi": {
+          "relationship": "imports",
+          "raw_mapping": "external financial coercion only",
+          "current_gap": "none"
+        },
+        "Migration": {
+          "relationship": "imports",
+          "raw_mapping": "Financial Coercion, Sanction, Freeze, Forfeiture, or Exclusion Record | imports for sanctions or financial coercion",
+          "current_gap": "none"
+        },
+        "Peace": {
+          "relationship": "imports",
+          "raw_mapping": "A Peace node is asked to coordinate sanctions to force negotiation. | It refuses; any sanctions require SCPA-28 and separate authority.",
+          "current_gap": "none"
+        },
+        "Aegis": {
+          "relationship": "extends",
+          "raw_mapping": "Security-Facing Request Classification Record; Coercive-Power Non-Activation and Security-Use Reversion Register | extends | Sanctions enforcement, asset freeze, forfeiture, exclusion, embargo, or coercive financial screening is requested. | separately competent financial or judicial authority; Aegis only classifies and reverts | SCPA-AFFECTED | SCPA-01; SCPA-03; SCPA-06; SCPA-17; SCPA-31; SCPA-33; SCPA-44 | Closes after release, final disposition, innocent-party continuity, correction, and remedy. | none — Aegis finance cannot impose coercion",
+          "current_gap": "none"
+        }
+      }
+    },
+    {
+      "id": "SCPA-29",
+      "name": "Cross-Border Cooperation and Mutual Legal Assistance Record",
+      "trigger": "For intelligence, evidence, investigative, enforcement, protective, or service cooperation across jurisdictions",
+      "function": "Records requesting/receiving authorities, legal instruments, exact assistance, dual criminality or applicable test, rights, data, sovereignty, refusal grounds, speciality, use limits, handoff, and return/destruction.",
+      "prohibited_inference": "Cooperation does not authorize foreign personnel to act directly or broaden the receiving state’s powers.",
+      "framework_mappings": {
+        "Shield": {
+          "relationship": "contains",
+          "raw_mapping": "SHIELD-01, 02, 04, and 10 contain",
+          "current_gap": "none"
+        },
+        "Kintsugi": {
+          "relationship": "imports",
+          "raw_mapping": "KIN-27` plus competent cross-border authority",
+          "current_gap": "none"
+        },
+        "Migration": {
+          "relationship": "extends",
+          "raw_mapping": "Cross-Border Cooperation and Mutual Legal Assistance Record | MOB-22/MOB-27/MOB-34 extend",
+          "current_gap": "none"
+        },
+        "Peace": {
+          "relationship": "imports",
+          "raw_mapping": "Cross-Border Cooperation and Mutual Legal Assistance Record | imports for legal/security cooperation; diplomatic peace support uses PCR-04",
+          "current_gap": "none"
+        },
+        "Aegis": {
+          "relationship": "splits",
+          "raw_mapping": "Participation and Authority Charter; Host and Territorial Authority Record; CDEE/LS-AE-CCAA records | splits | Assistance, assets, personnel, data, or authority cross jurisdictional boundaries. | requesting, host-acceptance, operator, customs/transport, and conversion-integrity functions | SCPA-REVIEW | SCPA-01; SCPA-02; SCPA-03; SCPA-07; SCPA-25; SCPA-36; SCPA-44 | Closes after acceptance/rejection, completion, handback, data disposition, claims transfer, and authority return. | none",
+          "current_gap": "none"
+        }
+      }
+    },
+    {
+      "id": "SCPA-30",
+      "name": "Asylum, Protection, Non-Refoulement, and Security-Allegation Record",
+      "trigger": "Whenever movement, protection, asylum, temporary status, admission, exclusion, or removal intersects with a security allegation",
+      "function": "Separates identity, service access, protection need, asylum merits, security evidence, exclusion grounds, confidentiality, counsel, child/family unity, non-refoulement, alternatives, reasons, appeal, and status continuity.",
+      "prohibited_inference": "Migration status, missing documents, nationality, route, religion, association, or secret intelligence alone does not establish dangerousness or permit removal.",
+      "framework_mappings": {
+        "Shield": {
+          "relationship": "extends",
+          "raw_mapping": "SHIELD-33 extends",
+          "current_gap": "none"
+        },
+        "Kintsugi": {
+          "relationship": "imports",
+          "raw_mapping": "migration-security firewall; external protection and non-refoulement record",
+          "current_gap": "none"
+        },
+        "Migration": {
+          "relationship": "imports",
+          "raw_mapping": "Asylum, Protection, Non-Refoulement, and Security-Allegation Record | MOB-06/MOB-07/MOB-08/MOB-10 implement",
+          "current_gap": "none"
+        },
+        "Peace": {
+          "relationship": "extends",
+          "raw_mapping": "Asylum, Protection, Non-Refoulement, and Security-Allegation Record | interfaces through PCR-28; Migration controls",
+          "current_gap": "none"
+        },
+        "Aegis": {
+          "relationship": "imports",
+          "raw_mapping": "direct canonical import | imports | An Aegis capability is requested for asylum, border, deportation, extradition, identity screening, or security-allegation functions. | separately competent protection and mobility authority | SCPA-PROTECTED | SCPA-03; SCPA-07; SCPA-08; SCPA-22; SCPA-29; SCPA-32; SCPA-44 | Closes by final protection or mobility decision, interim-relief completion, data disposition, and remedy. | none — request triggers reversion; Migration v1.1.1 controls",
+          "current_gap": "none"
+        }
+      }
+    },
+    {
+      "id": "SCPA-31",
+      "name": "Independent Authorization, Adjudication, or Review Record",
+      "trigger": "For warrants, detention review, sanctions review, force review, cyber authorization, asset action, status decision, or other independent determination",
+      "function": "Records adjudicator, independence, jurisdiction, submissions, evidence, disclosure limits, hearing, reasons, uncertainty, order, duration, appeal, and enforcement route.",
+      "prohibited_inference": "An operational finding, intelligence assessment, community vote, funder condition, or executive approval is not independent adjudication.",
+      "framework_mappings": {
+        "Shield": {
+          "relationship": "imports",
+          "raw_mapping": "SHIELD-35 links; Justice controls",
+          "current_gap": "none"
+        },
+        "Kintsugi": {
+          "relationship": "imports",
+          "raw_mapping": "external authorization, adjudication, or review",
+          "current_gap": "none"
+        },
+        "Migration": {
+          "relationship": "extends",
+          "raw_mapping": "Independent Authorization, Adjudication, or Review Record | MOB-08/MOB-13/MOB-19/MOB-21/MOB-22 extend",
+          "current_gap": "none"
+        },
+        "Peace": {
+          "relationship": "imports",
+          "raw_mapping": "Independent Authorization, Adjudication, or Review Record | imports for any legal determination",
+          "current_gap": "none"
+        },
+        "Aegis": {
+          "relationship": "extends",
+          "raw_mapping": "Adjudication and Enforcement Handoff Record | extends | Independent authorization, adjudication, or review is required. | Justice Systems or other separately competent independent authority | SCPA-REVIEW | SCPA-01; applicable action records; SCPA-08; SCPA-32; SCPA-33 | Closes by final or superseding decision and execution or transfer of remedy duties. | none",
+          "current_gap": "none"
+        }
+      }
+    },
+    {
+      "id": "SCPA-32",
+      "name": "Appeal, Complaint, Urgent Challenge, and Interim Relief Record",
+      "trigger": "When an affected person or authorized representative challenges action",
+      "function": "Records access route, standing, time, counsel, language, disability support, confidentiality, suspensive effect, urgent relief, evidence access, reasons, outcome, and implementation.",
+      "prohibited_inference": "Classification, non-citizenship, low documentation, custody, or inability to pay cannot eliminate an effective challenge.",
+      "framework_mappings": {
+        "Shield": {
+          "relationship": "extends",
+          "raw_mapping": "SHIELD-35 extends",
+          "current_gap": "none"
+        },
+        "Kintsugi": {
+          "relationship": "imports",
+          "raw_mapping": "KIN-23` supports access to challenge and interim relief",
+          "current_gap": "none"
+        },
+        "Migration": {
+          "relationship": "implements",
+          "raw_mapping": "Appeal, Complaint, Urgent Challenge, and Interim Relief Record | MOB-32 implements",
+          "current_gap": "none"
+        },
+        "Peace": {
+          "relationship": "extends",
+          "raw_mapping": "Appeal, Complaint, Urgent Challenge, and Interim Relief Record | extends through PCR-33; imports for legal challenge",
+          "current_gap": "none"
+        },
+        "Aegis": {
+          "relationship": "imports",
+          "raw_mapping": "direct canonical import | imports | Appeal, complaint, urgent challenge, interim relief, or stay is sought. | independent complaint, review, or adjudicative authority | SCPA-AFFECTED | SCPA-08; SCPA-31; SCPA-33; SCPA-36 | Closes by decision, withdrawal, settlement, expiry, or transfer with continuing interim protection. | none — direct import applies",
+          "current_gap": "none"
+        }
+      }
+    },
+    {
+      "id": "SCPA-33",
+      "name": "Remedy, Restitution, Property Return, and Compensation Record",
+      "trigger": "After unlawful, excessive, mistaken, harmful, or terminated action and after adjudicated victim claims",
+      "function": "Records harm, causal findings, release, correction, expungement, return, restitution, compensation, rehabilitation, apology, guarantees of non-repetition, responsible payer, and completion.",
+      "prohibited_inference": "Operational good faith, emergency purpose, institutional immunity, or asset-recovery funding dependence does not erase remedy.",
+      "framework_mappings": {
+        "Shield": {
+          "relationship": "contains",
+          "raw_mapping": "SHIELD-24, 25, and 36 contain",
+          "current_gap": "none"
+        },
+        "Kintsugi": {
+          "relationship": "imports",
+          "raw_mapping": "KIN-22` and `KIN-24",
+          "current_gap": "none"
+        },
+        "Migration": {
+          "relationship": "extends",
+          "raw_mapping": "Remedy, Restitution, Property Return, and Compensation Record | MOB-24/MOB-32/MOB-38 extend",
+          "current_gap": "none"
+        },
+        "Peace": {
+          "relationship": "extends",
+          "raw_mapping": "Remedy, Restitution, Property Return, and Compensation Record | interfaces with Justice; reconstruction is not substitute",
+          "current_gap": "none"
+        },
+        "Aegis": {
+          "relationship": "extends",
+          "raw_mapping": "Wrongful Action, Injury, and Compensation Record | extends | Wrongful action, injury, loss, misclassification, property damage, rights violation, or civilian-status misrepresentation is alleged. | claims, restitution, property-return, compensation, and correction functions | SCPA-AFFECTED | applicable action records; SCPA-31; SCPA-32; SCPA-35; SCPA-36 | Closes after verified remedy or transfer of unresolved claims to a competent forum. | none",
+          "current_gap": "none"
+        }
+      }
+    },
+    {
+      "id": "SCPA-34",
+      "name": "Restorative, Rehabilitation, Correctional, or Reintegration Consent and Suitability Record",
+      "trigger": "Before restorative or rehabilitative participation and at each material change",
+      "function": "Records legal status, voluntariness, survivor choice, power imbalance, safety, confidentiality, admission effects, programme conditions, disability, culture, spirituality, work, withdrawal, completion, and alternatives.",
+      "prohibited_inference": "Developmental-stage assignment, forced spirituality, compelled confession, forgiveness, service, labour, or reconciliation is prohibited.",
+      "framework_mappings": {
+        "Shield": {
+          "relationship": "imports",
+          "raw_mapping": "direct import; Shield provides no developmental pathway",
+          "current_gap": "none"
+        },
+        "Kintsugi": {
+          "relationship": "imports",
+          "raw_mapping": "KIN-05`, `KIN-08`, `KIN-09`, and `KIN-10",
+          "current_gap": "none"
+        },
+        "Migration": {
+          "relationship": "extends",
+          "raw_mapping": "Restorative, Rehabilitation, Correctional, or Reintegration Consent and Suitability Record | MOB-23 extends; otherwise imports",
+          "current_gap": "none"
+        },
+        "Peace": {
+          "relationship": "extends",
+          "raw_mapping": "Restorative, Rehabilitation, Correctional, or Reintegration Consent and Suitability Record | extends through PCR-25 and PCR-28",
+          "current_gap": "none"
+        },
+        "Aegis": {
+          "relationship": "extends",
+          "raw_mapping": "Personnel Transition Agreement; Veteran, Family, and Community Transition Record | extends | Voluntary restoration, rehabilitation, retraining, demobilization, or reintegration is offered. | voluntary support, labour, professional, and community-transition functions | SCPA-AFFECTED | SCPA-07; SCPA-08; SCPA-33; SCPA-40; SCPA-41 | Closes by completion, withdrawal, alternative support, or transfer without punitive consequence. | none — Aegis programmes cannot impose correctional rehabilitation",
+          "current_gap": "none"
+        }
+      }
+    },
+    {
+      "id": "SCPA-35",
+      "name": "Security Data Disposition, Correction, Expungement, and Use-Limitation Record",
+      "trigger": "At closure, acquittal, non-substantiation, expiry, correction, transfer, or changed purpose",
+      "function": "Records retention authority, deletion, sealing, correction, de-linkage, dissemination recall, watchlist removal, model remediation, archive limits, notification, and audit.",
+      "prohibited_inference": "Institutional learning, future usefulness, or immutable-ledger design does not justify indefinite retention or silent secondary use.",
+      "framework_mappings": {
+        "Shield": {
+          "relationship": "extends",
+          "raw_mapping": "SHIELD-37 extends",
+          "current_gap": "none"
+        },
+        "Kintsugi": {
+          "relationship": "imports",
+          "raw_mapping": "KIN-18` and `KIN-24",
+          "current_gap": "none"
+        },
+        "Migration": {
+          "relationship": "imports",
+          "raw_mapping": "Security Data Disposition, Correction, Expungement, and Use-Limitation Record | MOB-33/MOB-38 implement",
+          "current_gap": "none"
+        },
+        "Peace": {
+          "relationship": "imports",
+          "raw_mapping": "Security Data Disposition, Correction, Expungement, and Use-Limitation Record | imports after any security referral; PCR-08 governs Peace data",
+          "current_gap": "none"
+        },
+        "Aegis": {
+          "relationship": "splits",
+          "raw_mapping": "Technology Use and Decommissioning Record; Emergency Data Disposition Record; Re-qualification Record | splits | Security or civilian data, credentials, software, watchlists, evidence, logs, or derived datasets reach correction, expiry, use-limitation, or disposition points. | data custodian, technical decommissioning, correction, and re-qualification functions | SCPA-PROTECTED | SCPA-09; SCPA-10; SCPA-16; SCPA-36; SCPA-37; SCPA-44 | Closes by verified deletion, return, quarantine, correction, expungement, or continuing lawful authority with review. | none",
+          "current_gap": "none"
+        }
+      }
+    },
+    {
+      "id": "SCPA-36",
+      "name": "Action Termination, Authority Return, and Unresolved-Risk Custody Record",
+      "trigger": "At expiry, completion, revocation, transfer, failure, or institutional dissolution",
+      "function": "Records termination trigger, final state, authority return, release, asset and property return, command end, credential revocation, data disposition, ongoing care, unresolved risk, custodian, and review.",
+      "prohibited_inference": "An open investigation, persistent risk, unfinished recovery, or unresolved disagreement does not silently renew power.",
+      "framework_mappings": {
+        "Shield": {
+          "relationship": "extends",
+          "raw_mapping": "SHIELD-38 extends",
+          "current_gap": "none"
+        },
+        "Kintsugi": {
+          "relationship": "imports",
+          "raw_mapping": "KIN-25` and `KIN-28",
+          "current_gap": "none"
+        },
+        "Migration": {
+          "relationship": "implements",
+          "raw_mapping": "Action Termination, Authority Return, and Unresolved-Risk Custody Record | MOB-38 implements",
+          "current_gap": "none"
+        },
+        "Peace": {
+          "relationship": "extends",
+          "raw_mapping": "Action Termination, Authority Return, and Unresolved-Risk Custody Record | extends through PCR-34",
+          "current_gap": "none"
+        },
+        "Aegis": {
+          "relationship": "splits",
+          "raw_mapping": "Mission Termination and Asset Handback Record; Authority Restoration and Access Revocation Record; Unresolved Risk and Dissent Register | splits | A security-facing request, temporary use, reversion, mission, authority, credential, or access path ends. | termination, handback, authority-restoration, and unresolved-risk custody functions | SCPA-REVIEW | SCPA-25; SCPA-33; SCPA-35; SCPA-43; SCPA-44 | Closes only after authority, command, access, assets, data, claims, and unresolved duties are restored or transferred. | none",
+          "current_gap": "none"
+        }
+      }
+    },
+    {
+      "id": "SCPA-37",
+      "name": "Identity, Credential, and Service-Access Function Separation Record",
+      "trigger": "Whenever identity, credentials, biometrics, status, entitlements, travel, or service access are used",
+      "function": "Separates minimal identity proof, legal status, service eligibility, security screening, law-enforcement access, immigration use, welfare use, retention, offline access, and correction.",
+      "prohibited_inference": "Access to essential services cannot be conditioned on universal identity, biometric enrolment, security consent, or unrelated data sharing.",
+      "framework_mappings": {
+        "Shield": {
+          "relationship": "extends",
+          "raw_mapping": "SHIELD-32 extends",
+          "current_gap": "none"
+        },
+        "Kintsugi": {
+          "relationship": "imports",
+          "raw_mapping": "service access independent of security identity; platform rules in §17",
+          "current_gap": "none"
+        },
+        "Migration": {
+          "relationship": "imports",
+          "raw_mapping": "Identity, Credential, and Service-Access Function Separation Record | MOB-02/MOB-03/MOB-04/MOB-05 implement",
+          "current_gap": "none"
+        },
+        "Peace": {
+          "relationship": "implements",
+          "raw_mapping": "Identity, Credential, and Service-Access Function Separation Record | implements non-conditioning and data separation",
+          "current_gap": "none"
+        },
+        "Aegis": {
+          "relationship": "extends",
+          "raw_mapping": "Data, Cyber, and Intelligence Boundary Record; Technology Use and Decommissioning Record | extends | Identity, credential, service access, operator qualification, security screening, or data-system linkage is proposed. | identity-purpose, credential, service-access, and data-boundary functions | SCPA-PROTECTED | SCPA-05; SCPA-07; SCPA-10; SCPA-35; SCPA-44 | Remains current while functions are active and closes after separation, revocation, correction, and disposition. | none",
+          "current_gap": "none"
+        }
+      }
+    },
+    {
+      "id": "SCPA-38",
+      "name": "Child, Dependent Person, Guardianship, and Best-Interests Record",
+      "trigger": "For action affecting a child or person under legal dependency",
+      "function": "Records age/capacity, guardian authority, independent representation, best interests, family unity, safety, voice, alternatives, placement, review, and transition.",
+      "prohibited_inference": "Framework language, emergency reception, or administrative assignment does not create guardianship or custody authority.",
+      "framework_mappings": {
+        "Shield": {
+          "relationship": "extends",
+          "raw_mapping": "SHIELD-29 extends",
+          "current_gap": "none"
+        },
+        "Kintsugi": {
+          "relationship": "imports",
+          "raw_mapping": "KIN-11",
+          "current_gap": "none"
+        },
+        "Migration": {
+          "relationship": "imports",
+          "raw_mapping": "Child, Dependent Person, Guardianship, and Best-Interests Record | MOB-12/MOB-13/MOB-14 implement",
+          "current_gap": "none"
+        },
+        "Peace": {
+          "relationship": "imports",
+          "raw_mapping": "Child, Dependent Person, Guardianship, and Best-Interests Record | imports when children or dependent persons are affected",
+          "current_gap": "none"
+        },
+        "Aegis": {
+          "relationship": "imports",
+          "raw_mapping": "direct canonical import | imports | A child, dependent person, guardianship, family, best-interests, or capacity issue arises. | separately competent child/dependent-person authority | SCPA-PROTECTED | SCPA-07; SCPA-08; applicable action records; SCPA-32; SCPA-40 | Closes by lawful guardianship/status resolution, support continuity, review, and remedy. | none — direct import applies",
+          "current_gap": "none"
+        }
+      }
+    },
+    {
+      "id": "SCPA-39",
+      "name": "Indigenous Territory, Authority, Knowledge, and Affected-Nation Interface Record",
+      "trigger": "For action affecting Indigenous people, territory, governance, sacred relations, data, knowledge, or assets",
+      "function": "Records affected-nation authority, applicable law, consent where required, internal plurality, individual rights, non-engagement, protected knowledge, territorial access, enforcement limits, review, and remedy.",
+      "prohibited_inference": "No universal Indigenous body, framework proxy, external elder verification, or global vote may substitute for the affected nation.",
+      "framework_mappings": {
+        "Shield": {
+          "relationship": "extends",
+          "raw_mapping": "SHIELD-30 extends",
+          "current_gap": "none"
+        },
+        "Kintsugi": {
+          "relationship": "imports",
+          "raw_mapping": "KIN-02` and `KIN-20",
+          "current_gap": "none"
+        },
+        "Migration": {
+          "relationship": "imports",
+          "raw_mapping": "Indigenous Territory, Authority, Knowledge, and Affected-Nation Interface Record | MOB-24/MOB-29 implement",
+          "current_gap": "none"
+        },
+        "Peace": {
+          "relationship": "extends",
+          "raw_mapping": "Indigenous Territory, Authority, Knowledge, and Affected-Nation Interface Record | extends through PCR-29",
+          "current_gap": "none"
+        },
+        "Aegis": {
+          "relationship": "implements",
+          "raw_mapping": "Indigenous Capability Transition Interface | implements | An Aegis capability, mission, security request, data use, inspection, or reversion affects an Indigenous nation, territory, people, knowledge, or relation. | affected Indigenous authority and relevant territorial/legal functions | SCPA-PROTECTED | SCPA-02; SCPA-07; SCPA-09; SCPA-25; SCPA-29; SCPA-44 | Closes only through affected-authority completion, non-engagement, return, disposition, remedy, or continuing protected duty. | none",
+          "current_gap": "none"
+        }
+      }
+    },
+    {
+      "id": "SCPA-40",
+      "name": "Survivor Safety, Confidentiality, and Process Choice Record",
+      "trigger": "For trafficking, sexual violence, intimate-partner violence, stalking, coercive control, exploitation, or analogous survivor-centred matters",
+      "function": "Records immediate safety, informed choices, support independent of testimony, confidentiality, evidence options, contact restrictions, power imbalance, withdrawal, immigration/status effects, restitution, and review.",
+      "prohibited_inference": "Support cannot depend on reporting, prosecution, restorative participation, reconciliation, credibility classification, or continued cooperation.",
+      "framework_mappings": {
+        "Shield": {
+          "relationship": "contains",
+          "raw_mapping": "SHIELD-26 and 28 contain",
+          "current_gap": "none"
+        },
+        "Kintsugi": {
+          "relationship": "imports",
+          "raw_mapping": "KIN-07` and Survivor Sovereignty Protocol",
+          "current_gap": "none"
+        },
+        "Migration": {
+          "relationship": "implements",
+          "raw_mapping": "Survivor Safety, Confidentiality, and Process Choice Record | MOB-18 implements",
+          "current_gap": "none"
+        },
+        "Peace": {
+          "relationship": "extends",
+          "raw_mapping": "Survivor Safety, Confidentiality, and Process Choice Record | extends through PCR-05, PCR-09, PCR-21, PCR-24, PCR-25",
+          "current_gap": "none"
+        },
+        "Aegis": {
+          "relationship": "imports",
+          "raw_mapping": "direct canonical import | imports | A survivor, trafficked person, witness, harmed person, or person seeking protection faces process-choice or confidentiality decisions. | survivor-support and separately competent protection functions | SCPA-PROTECTED | SCPA-07; SCPA-08; SCPA-09; SCPA-32; SCPA-33 | Closes by survivor-chosen support completion, withdrawal, lawful transfer, and protected data disposition. | none — direct import applies",
+          "current_gap": "none"
+        }
+      }
+    },
+    {
+      "id": "SCPA-41",
+      "name": "Worker, Operator, Responder, and Whistleblower Protection Record",
+      "trigger": "For personnel performing protective, investigative, custodial, cyber, intelligence, enforcement, or converted-capability work",
+      "function": "Records employment authority, wages, bargaining, training, safe staffing, fatigue, mental health, refusal, whistleblowing, immunity limits, insurance, injury, discipline, and demobilisation.",
+      "prohibited_inference": "Duty, service ethos, Hearts/Leaves, emergency status, or contractor classification does not waive labour rights or create impunity.",
+      "framework_mappings": {
+        "Shield": {
+          "relationship": "contains",
+          "raw_mapping": "SHIELD-27 and 31 contain",
+          "current_gap": "none"
+        },
+        "Kintsugi": {
+          "relationship": "imports",
+          "raw_mapping": "KIN-19",
+          "current_gap": "none"
+        },
+        "Migration": {
+          "relationship": "extends",
+          "raw_mapping": "Worker, Operator, Responder, and Whistleblower Protection Record | MOB-31 extends",
+          "current_gap": "none"
+        },
+        "Peace": {
+          "relationship": "extends",
+          "raw_mapping": "Worker, Operator, Responder, and Whistleblower Protection Record | extends through PCR-32 and PCR-33",
+          "current_gap": "none"
+        },
+        "Aegis": {
+          "relationship": "implements",
+          "raw_mapping": "Worker Safety, Refusal, and Whistleblowing Record | implements | Workers, operators, responders, contractors, maintainers, or whistleblowers face security-use reassignment, unsafe orders, retaliation, or disclosure duties. | labour, professional-safety, safe-refusal, and whistleblower-protection functions | SCPA-PROTECTED | SCPA-07; SCPA-09; SCPA-25; SCPA-33; SCPA-36; SCPA-44 | Closes after protection, pay/benefit continuity, role resolution, claims, correction, and non-retaliation review. | none",
+          "current_gap": "none"
+        }
+      }
+    },
+    {
+      "id": "SCPA-42",
+      "name": "Public Communication, Classification, Correction, and Non-Propaganda Record",
+      "trigger": "For public warnings, operational communication, attribution statements, wanted notices, sanctions notices, threat reporting, and after-action publication",
+      "function": "Records speaker authority, factual basis, uncertainty, protected information, accessibility, correction owner, defamation/stigma risk, expiry, archival status, and prohibited persuasion objectives.",
+      "prohibited_inference": "Security communication cannot engineer political conformity, developmental advancement, trust scores, public shaming, or narrative loyalty.",
+      "framework_mappings": {
+        "Shield": {
+          "relationship": "extends",
+          "raw_mapping": "SHIELD-34 extends",
+          "current_gap": "none"
+        },
+        "Kintsugi": {
+          "relationship": "imports",
+          "raw_mapping": "independent review and Ombudsperson architecture",
+          "current_gap": "none"
+        },
+        "Migration": {
+          "relationship": "implements",
+          "raw_mapping": "Public Communication, Classification, Correction, and Non-Propaganda Record | MOB-35 implements",
+          "current_gap": "none"
+        },
+        "Peace": {
+          "relationship": "extends",
+          "raw_mapping": "Public Communication, Classification, Correction, and Non-Propaganda Record | extends through PCR-31",
+          "current_gap": "none"
+        },
+        "Aegis": {
+          "relationship": "extends",
+          "raw_mapping": "Public Communication and Non-Manipulation Record | extends | Aegis communicates conversion status, security-use status, incident facts, warnings, corrections, or mission representations. | authorized public-information and correction function | SCPA-PUBLIC | SCPA-03; SCPA-05; SCPA-10; SCPA-35; SCPA-44 | Closes by correction, supersession, expiry, archival disposition, and remedy for material misrepresentation. | none",
+          "current_gap": "none"
+        }
+      }
+    },
+    {
+      "id": "SCPA-43",
+      "name": "Security Institution Transfer, Succession, or Dissolution Continuity Plan",
+      "trigger": "Before transferring, merging, replacing, winding down, or dissolving a security-facing function",
+      "function": "Records authority end, successor basis, case/evidence/custody handoff, personnel, assets, weapons, systems, credentials, detainees, claimants, records, data, review, and public notice.",
+      "prohibited_inference": "Operational success, emergency performance, legacy integration, or institutional memory does not create successor jurisdiction.",
+      "framework_mappings": {
+        "Shield": {
+          "relationship": "extends",
+          "raw_mapping": "SHIELD-39 extends",
+          "current_gap": "none"
+        },
+        "Kintsugi": {
+          "relationship": "imports",
+          "raw_mapping": "KIN-28` and retained-duty handoff rules",
+          "current_gap": "none"
+        },
+        "Migration": {
+          "relationship": "extends",
+          "raw_mapping": "Security Institution Transfer, Succession, or Dissolution Continuity Plan | MOB-38 extends",
+          "current_gap": "none"
+        },
+        "Peace": {
+          "relationship": "imports",
+          "raw_mapping": "Security Institution Transfer, Succession, or Dissolution Continuity Plan | imports for security bodies; PCR-34 covers Peace programmes",
+          "current_gap": "none"
+        },
+        "Aegis": {
+          "relationship": "implements",
+          "raw_mapping": "Institutional Continuation, Transfer, or Dissolution Record | implements | An Aegis security-facing, conversion, reversion, oversight, facility, data, or programme function transfers, merges, or dissolves. | constituting, succession, dissolution, service-continuity, and records-custody functions | SCPA-REVIEW | SCPA-33; SCPA-35; SCPA-36; SCPA-41; SCPA-44 | Closes by verified transfer or dissolution, personnel and claimant continuity, asset/data disposition, and public notice. | none",
+          "current_gap": "none"
+        }
+      }
+    },
+    {
+      "id": "SCPA-44",
+      "name": "Coercive-Power Non-Activation and Security-Use Reversion Register",
+      "trigger": "For pilots, pre-constitutional institutions, civilian programmes, Aegis-converted assets, and systems not lawfully activated for coercive use",
+      "function": "Lists prohibited functions, technical blocks, credential status, activation prerequisites, attempted circumvention, suspension, reversion to security status, and audit.",
+      "prohibited_inference": "Capability, readiness, funding, ownership, former military use, or crisis demand does not activate coercive power.",
+      "framework_mappings": {
+        "Shield": {
+          "relationship": "extends",
+          "raw_mapping": "SHIELD-40 extends",
+          "current_gap": "none"
+        },
+        "Kintsugi": {
+          "relationship": "imports",
+          "raw_mapping": "excluded-powers register and non-activation of retired SHRU authority",
+          "current_gap": "none"
+        },
+        "Migration": {
+          "relationship": "implements",
+          "raw_mapping": "Coercive-Power Non-Activation and Security-Use Reversion Register | MOB-37 implements and imports Aegis reversion",
+          "current_gap": "none"
+        },
+        "Peace": {
+          "relationship": "implements",
+          "raw_mapping": "Coercive-Power Non-Activation and Security-Use Reversion Register | implements as a standing Peace non-activation rule",
+          "current_gap": "none"
+        },
+        "Aegis": {
+          "relationship": "implements",
+          "raw_mapping": "Coercive-Power Non-Activation and Security-Use Reversion Register | implements | Every converted capability, pilot, civilian programme, and any proposed security-facing use. | conversion-integrity, technical-separation, status, audit, and re-qualification functions | SCPA-REVIEW | SCPA-03; SCPA-05; SCPA-06; SCPA-25; SCPA-35; SCPA-36; SCPA-41; SCPA-42 | One current register remains active for the capability until permanent decommissioning or lawful transfer; each status transition is preserved. | none",
+          "current_gap": "none"
+        }
+      }
+    }
+  ],
+  "mandatory_triggers": [
+    "emergency action may become restraint, custody, force, guarded transport, or confinement",
+    "emergency screening may affect asylum, identity, admission, detention, transfer, or removal",
+    "emergency cyber defence may require access to or disruption of third-party systems",
+    "emergency finance may become freezing, seizure, forfeiture, exclusion, or sanctions",
+    "emergency information is offered for intelligence, evidence, targeting, watchlisting, or attribution",
+    "security action relies on emergency command, credentials, privileges, secrecy, procurement, or assets",
+    "an Aegis or equivalent converted capability is proposed for a security-facing role",
+    "an emergency evacuation or shelter route may restrict exit or movement",
+    "humanitarian or medical transport crosses a border or includes guarded custody",
+    "joint emergency and security personnel may share command, data, equipment, or facilities",
+    "termination of one stack may leave authority, custody, credentials, data, finance, or remedy open in the other",
+    "one event requires both CDEE/ECRC identity and CFPAE/SCPA route coordination"
+  ],
+  "compound_identity": {
+    "field": "protective_action_cluster_id",
+    "envelope": "CFPAE/0.1",
+    "emergency_link": "dual_interface_bridge_id + cluster_event_id",
+    "authority_effect": "none"
+  },
+  "pairwise_profiles": [
+    {
+      "id": "SATN/0.1",
+      "participants": [
+        "Shield",
+        "Migration"
+      ],
+      "outcomes": [
+        "survivor_support",
+        "bounded_security_allegation",
+        "investigation_referral",
+        "detention_or_release",
+        "transfer_or_removal",
+        "correction_and_remedy"
+      ],
+      "schema": "shield-migration-security-allegation-trafficking-non-refoulement-addendum-v0.1.schema.json"
+    },
+    {
+      "id": "PKS-PRUP/0.1",
+      "participants": [
+        "Peace",
+        "Kintsugi",
+        "Shield"
+      ],
+      "referral_outcomes": [
+        "consultation_only",
+        "protected_support_referral",
+        "urgent_protective_referral",
+        "no_referral"
+      ],
+      "schema": "peace-kintsugi-shield-protected-referral-urgent-protection-addendum-v0.1.schema.json"
+    }
+  ],
+  "closure_requirements": [
+    "all routes resolved",
+    "all handoffs resolved",
+    "authority return",
+    "release and service continuity",
+    "property and credential return",
+    "correction and affected-person access",
+    "remedy, restitution, and compensation",
+    "worker duties",
+    "data disposition",
+    "Aegis requalification or permanent decommissioning",
+    "no residual power from unresolved risk"
+  ],
+  "implementation_conditions": [
+    {
+      "id": "SCCA-IC-01",
+      "condition": "jurisdiction_specific_activation",
+      "rule": "Consequential use requires local legal, rights, counsel, accessibility, labour, Indigenous-authority, technical, security, finance, and remedy review."
+    },
+    {
+      "id": "SCCA-IC-02",
+      "condition": "exercise_before_scale",
+      "rule": "Run tabletop, red-team, data-flow, access-control, clock, closure, and remedy exercises before scaled implementation."
+    }
+  ],
+  "compatibility_amendment": {
+    "file": "security-coercion-cluster-reciprocal-compatibility-amendment-v0.2.md",
+    "sha256": "05c9696e3b5bad39091e54ddac65d19049ddb070ede9741aa159f11a92879ed4"
+  },
+  "predecessor_registry": {
+    "file": "security-coercion-cluster-conformance-registry-v0.1.json",
+    "sha256": "83c7194ed94cbee8e5a63fd9733124884be0d678a1d24c0015d67da3abdb6e7b"
+  },
+  "predecessor_manifest": {
+    "file": "security-coercion-cluster-conformance-adoption-patch-v0.1-manifest.json",
+    "sha256": "f9942f7332a17767af06a83d4954876c098b3c0e53aafa8c92e808a84581417b"
+  },
+  "interface_schemas": [
+    {
+      "file": "cross-framework-protective-action-envelope-v0.1.schema.json",
+      "sha256": "c20b1f20718bc2b1e339e3eb1235f49fd1ac7851d20b6d4d60375e86253c08d3",
+      "historical_proof": "cross-framework-protective-action-envelope-v0.1-checksums.txt"
+    },
+    {
+      "file": "peace-kintsugi-shield-protected-referral-urgent-protection-addendum-v0.1.schema.json",
+      "sha256": "13bac6c95787f91825e7008302efa9ed0106606409855db9314ac7fee921eb44",
+      "historical_proof": "peace-kintsugi-shield-protected-referral-urgent-protection-addendum-v0.1-checksums.txt"
+    },
+    {
+      "file": "shield-migration-security-allegation-trafficking-non-refoulement-addendum-v0.1.schema.json",
+      "sha256": "f20656c0b43f0054cbaf823894a09161d43dd853647edd74cfe95ff525bd2574",
+      "historical_proof": "shield-migration-security-allegation-trafficking-non-refoulement-addendum-v0.1-manifest.json"
+    },
+    {
+      "file": "emergency-security-dual-interface-bridge-v0.1.schema.json",
+      "sha256": "19e5c701292d8d1ea3be350234d616f5445aeb8e21db1a0836a9dc294b483fb9",
+      "historical_proof": "emergency-security-dual-interface-bridge-v0.1-checksums.txt"
+    }
+  ],
+  "activation": {
+    "status_at_preparation": "pending_explicit_adoption",
+    "effective_only_with": "separate completed adoption record referencing exact release manifest, registry and amendment digests",
+    "required_frameworks": [
+      "Shield",
+      "Kintsugi",
+      "Migration",
+      "Peace",
+      "Aegis"
+    ],
+    "required_profiles": [
+      "PKS-PRUP/0.1",
+      "SATN/0.1"
+    ],
+    "authority_effect": "none",
+    "scope": "document-level compatibility of exact listed historical members with Peace 1.9; not latest website or external dependency validation"
+  },
+  "pairwise_release_binding": [
+    {
+      "profile": "PKS-PRUP/0.1",
+      "schema_profile": "PKS-PRUP/0.1",
+      "participants": [
+        "Peace",
+        "Kintsugi",
+        "Shield"
+      ],
+      "compatibility_amendment": "security-coercion-cluster-reciprocal-compatibility-amendment-v0.2.md"
+    },
+    {
+      "profile": "SATN/0.1",
+      "schema_profile": "SH-MOB-SATN/0.1",
+      "participants": [
+        "Shield",
+        "Migration"
+      ],
+      "compatibility_amendment": "security-coercion-cluster-reciprocal-compatibility-amendment-v0.2.md"
+    }
+  ],
+  "validation_scope": {
+    "type": "author_side_document_and_invented_release_pin_tests",
+    "external_dependencies": "not recertified; verify per affected route",
+    "known_release_conditions": [
+      "valid explicit adoption",
+      "publication of amendment with each member and profile",
+      "exact current-repository scope confirmation",
+      "implementation conditions remain open"
+    ],
+    "historical_test_results": "preserved, not recertified"
+  },
+  "registry_schema": {
+    "file": "security-coercion-cluster-conformance-registry-v0.2.schema.json",
+    "sha256": "599e626575e3b79d3f1472472ab9dae71baf298a9d6019c9bc6e98cf36023160"
+  }
+}

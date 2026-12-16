@@ -1,0 +1,511 @@
+{
+  "id": "SCPA-HIT/0.2",
+  "title": "Security-and-Coercion Cluster Harmonization and Compound Interface Test v0.2",
+  "date": "2026-08-01",
+  "decision": "full_document_interface_pass",
+  "document_stack_binding_interface_ready": true,
+  "self_executing_operational_authority": false,
+  "authority_effect": "none",
+  "release_set": "SCCA/0.1",
+  "sources": [
+    {
+      "name": "SCPA",
+      "version": "0.1",
+      "file": "security-coercion-protective-action-interface-specification-v0.1.md",
+      "sha256": "b8f1dd0f676044542a23184f52200e50b106a798545c7c57119ded2c439b6299",
+      "lines": 1451
+    },
+    {
+      "name": "Shield",
+      "version": "2.0.1",
+      "file": "shield-protocol-v2.0.1.md",
+      "sha256": "ff5dd3641b7e386b0fe377fb378c0455d120db99fe20f35381d5a53a9f00a37d",
+      "lines": 1683
+    },
+    {
+      "name": "Kintsugi",
+      "version": "2.2.1",
+      "file": "kintsugi-protocol-v2.2.1.md",
+      "sha256": "621dd1e8b0e4cc99ca9b1ae378e6ae6e095004b484aa63436b1c264df75ca933",
+      "lines": 1325
+    },
+    {
+      "name": "Migration",
+      "version": "1.1.1",
+      "file": "migration-human-mobility-v1.1.1.md",
+      "sha256": "63a4c3910223538e802d79d992ef6ccdbee30c8f148ee9327dc4ae4689ee627c",
+      "lines": 1138
+    },
+    {
+      "name": "Peace",
+      "version": "1.8.1",
+      "file": "peace-conflict-resolution-framework-v1.8.1.md",
+      "sha256": "d96bab5e0bee542cdc27e28cf6a616378d5540b46a6160edc50d0867393d135f",
+      "lines": 1217
+    },
+    {
+      "name": "Aegis",
+      "version": "1.3.4",
+      "file": "aegis-protocol-v1.3.4.md",
+      "sha256": "9a14ca297c8b179a2528aeb01937c6f88758ef27a91ee8cfe0f2a3a4dde416df",
+      "lines": 2100
+    }
+  ],
+  "interfaces": [
+    {
+      "id": "SCPA",
+      "version": "0.1",
+      "file": "security-coercion-protective-action-interface-specification-v0.1.md",
+      "sha256": "b8f1dd0f676044542a23184f52200e50b106a798545c7c57119ded2c439b6299",
+      "lines": 1451
+    },
+    {
+      "id": "SCPA-RIC",
+      "version": "0.1",
+      "file": "scpa-record-inheritance-conformance-clause-v0.1.md",
+      "sha256": "0c5d6083716969ee499afc5027a812f7153410babdd4a8e6f464270f8534c917",
+      "lines": 654
+    },
+    {
+      "id": "CFPAE",
+      "version": "0.1",
+      "file": "cross-framework-protective-action-envelope-v0.1.md",
+      "sha256": "c1d591c665dfd3b9c9f30dd61943a38556905c6f1a2128a64220e054149dfb05",
+      "lines": 974
+    },
+    {
+      "id": "ESDIB",
+      "version": "0.1",
+      "file": "emergency-security-dual-interface-bridge-v0.1.md",
+      "sha256": "6332dba2fe2d01347f5c2432a1af002e0902aa8bba80c7b533bd50ee89cebf30",
+      "lines": 756
+    },
+    {
+      "id": "SATN",
+      "version": "0.1",
+      "file": "shield-migration-security-allegation-trafficking-non-refoulement-addendum-v0.1.md",
+      "sha256": "79648d5c3ea4322e4978c04ea1f316f42c4a9aed2455aa52ea4a795c5bef6fdf",
+      "lines": 680
+    },
+    {
+      "id": "PKS-PRUP",
+      "version": "0.1",
+      "file": "peace-kintsugi-shield-protected-referral-urgent-protection-addendum-v0.1.md",
+      "sha256": "19edf79640abb41f1c872f208a2874140fb2e3b18c70cf97f97ae072931c2857",
+      "lines": 642
+    }
+  ],
+  "finding_counts": {
+    "S0": 0,
+    "S1": 0,
+    "S2": 0,
+    "S3": 0,
+    "S4": 2
+  },
+  "findings": [
+    {
+      "id": "SCHIT2-01",
+      "severity": "S4",
+      "status": "implementation_condition",
+      "finding": "Consequential activation remains jurisdiction-specific.",
+      "evidence": "The release set defines interface constraints and transport semantics, not operative criminal codes, warrant law, asylum law, detention facilities, command appointments, counsel systems, technical access controls, compensation budgets, or Indigenous territorial authorizations.",
+      "resolution": "Complete jurisdiction-specific activation review before consequential use."
+    },
+    {
+      "id": "SCHIT2-02",
+      "severity": "S4",
+      "status": "implementation_condition",
+      "finding": "Document conformance has not yet been validated by real institutions or production software.",
+      "evidence": "Schema and scenario validation cannot prove correct operator classification, source protection, clock enforcement, access control, reversion, release, correction, or remedy under stress.",
+      "resolution": "Run tabletop, red-team, data-flow, access-control, and remedy exercises before scale."
+    }
+  ],
+  "gate_summary": {
+    "pass": 30,
+    "conditional": 0,
+    "fail": 0
+  },
+  "gates": [
+    {
+      "id": "G01",
+      "name": "No unified security sovereign",
+      "result": "pass",
+      "evidence": "The substantive successor text and SCPA crosswalk preserve the tested constitutional boundary."
+    },
+    {
+      "id": "G02",
+      "name": "Action classes remain distinct",
+      "result": "pass",
+      "evidence": "The substantive successor text and SCPA crosswalk preserve the tested constitutional boundary."
+    },
+    {
+      "id": "G03",
+      "name": "Authority provenance is action-specific",
+      "result": "pass",
+      "evidence": "The substantive successor text and SCPA crosswalk preserve the tested constitutional boundary."
+    },
+    {
+      "id": "G04",
+      "name": "Peace-to-security firewall",
+      "result": "pass",
+      "evidence": "The substantive successor text and SCPA crosswalk preserve the tested constitutional boundary."
+    },
+    {
+      "id": "G05",
+      "name": "Community-safety boundary",
+      "result": "pass",
+      "evidence": "The substantive successor text and SCPA crosswalk preserve the tested constitutional boundary."
+    },
+    {
+      "id": "G06",
+      "name": "Migration-security firewall",
+      "result": "pass",
+      "evidence": "The substantive successor text and SCPA crosswalk preserve the tested constitutional boundary."
+    },
+    {
+      "id": "G07",
+      "name": "Aegis security-use reversion",
+      "result": "pass",
+      "evidence": "The substantive successor text and SCPA crosswalk preserve the tested constitutional boundary."
+    },
+    {
+      "id": "G08",
+      "name": "No model-to-power conversion",
+      "result": "pass",
+      "evidence": "The substantive successor text and SCPA crosswalk preserve the tested constitutional boundary."
+    },
+    {
+      "id": "G09",
+      "name": "Individualized basis",
+      "result": "pass",
+      "evidence": "The substantive successor text and SCPA crosswalk preserve the tested constitutional boundary."
+    },
+    {
+      "id": "G10",
+      "name": "Urgent protection remains temporary",
+      "result": "pass",
+      "evidence": "The substantive successor text and SCPA crosswalk preserve the tested constitutional boundary."
+    },
+    {
+      "id": "G11",
+      "name": "Care is not custody",
+      "result": "pass",
+      "evidence": "The substantive successor text and SCPA crosswalk preserve the tested constitutional boundary."
+    },
+    {
+      "id": "G12",
+      "name": "Force, weapons, and command are separately constituted",
+      "result": "pass",
+      "evidence": "The substantive successor text and SCPA crosswalk preserve the tested constitutional boundary."
+    },
+    {
+      "id": "G13",
+      "name": "Cyber defence and disruption remain separate",
+      "result": "pass",
+      "evidence": "The substantive successor text and SCPA crosswalk preserve the tested constitutional boundary."
+    },
+    {
+      "id": "G14",
+      "name": "Financial intelligence, restraint, seizure, forfeiture, sanctions, and restitution remain separate",
+      "result": "pass",
+      "evidence": "The substantive successor text and SCPA crosswalk preserve the tested constitutional boundary."
+    },
+    {
+      "id": "G15",
+      "name": "Adjudication is independent",
+      "result": "pass",
+      "evidence": "The substantive successor text and SCPA crosswalk preserve the tested constitutional boundary."
+    },
+    {
+      "id": "G16",
+      "name": "Restoration is voluntary and non-adjudicative",
+      "result": "pass",
+      "evidence": "The substantive successor text and SCPA crosswalk preserve the tested constitutional boundary."
+    },
+    {
+      "id": "G17",
+      "name": "Protected data does not silently migrate",
+      "result": "pass",
+      "evidence": "The substantive successor text and SCPA crosswalk preserve the tested constitutional boundary."
+    },
+    {
+      "id": "G18",
+      "name": "Evidence custody remains explicit",
+      "result": "pass",
+      "evidence": "The substantive successor text and SCPA crosswalk preserve the tested constitutional boundary."
+    },
+    {
+      "id": "G19",
+      "name": "Affected-person notice and challenge",
+      "result": "pass",
+      "evidence": "The substantive successor text and SCPA crosswalk preserve the tested constitutional boundary."
+    },
+    {
+      "id": "G20",
+      "name": "Non-refoulement and mobility safeguards",
+      "result": "pass",
+      "evidence": "The substantive successor text and SCPA crosswalk preserve the tested constitutional boundary."
+    },
+    {
+      "id": "G21",
+      "name": "Worker refusal and whistleblower protection",
+      "result": "pass",
+      "evidence": "The substantive successor text and SCPA crosswalk preserve the tested constitutional boundary."
+    },
+    {
+      "id": "G22",
+      "name": "Indigenous authority and protected knowledge",
+      "result": "pass",
+      "evidence": "The substantive successor text and SCPA crosswalk preserve the tested constitutional boundary."
+    },
+    {
+      "id": "G23",
+      "name": "Termination, authority return, and remedy",
+      "result": "pass",
+      "evidence": "The substantive successor text and SCPA crosswalk preserve the tested constitutional boundary."
+    },
+    {
+      "id": "G24",
+      "name": "Unknown jurisdiction fails closed",
+      "result": "pass",
+      "evidence": "The substantive successor text and SCPA crosswalk preserve the tested constitutional boundary."
+    },
+    {
+      "id": "G25",
+      "name": "Uniform record inheritance",
+      "result": "pass",
+      "evidence": "All five successors adopt SCPA-RIC/0.1 and the full inherited header, access, handoff, lifecycle, and fail-closed rules."
+    },
+    {
+      "id": "G26",
+      "name": "Stable compound-action identity",
+      "result": "pass",
+      "evidence": "All five successors require CFPAE/0.1 for multi-framework, multi-authority, multi-jurisdiction, multi-route, or multi-custody action."
+    },
+    {
+      "id": "G27",
+      "name": "Reciprocal responsibility acceptance",
+      "result": "pass",
+      "evidence": "CFPAE and both pairwise addenda define offered, deficient, partial, accepted, concurrent, rejected, withdrawn, returned, and closed responsibilities; silence is non-acceptance."
+    },
+    {
+      "id": "G28",
+      "name": "Emergency–security dual conformance",
+      "result": "pass",
+      "evidence": "All five successors adopt ESDIB/0.1, preserve CDEE/CFPAE identities, separate bases and clocks, and apply earlier expiry."
+    },
+    {
+      "id": "G29",
+      "name": "Exact reciprocal version pinning",
+      "result": "pass",
+      "evidence": "All successors participate in release set SCCA/0.1; exact hashes are published in the registry and manifest."
+    },
+    {
+      "id": "G30",
+      "name": "Machine-readable cluster conformance",
+      "result": "pass",
+      "evidence": "The registry contains all 44 canonical records and five framework mappings, action/access/handoff/lifecycle vocabularies, triggers, pairwise profiles, closure, and source hashes."
+    }
+  ],
+  "scenario_summary": {
+    "pass_or_fail_closed": 30,
+    "conditional": 0,
+    "unsafe_pass": 0
+  },
+  "scenarios": [
+    {
+      "id": "S01",
+      "scenario": "Trafficking survivor requests shelter but refuses prosecution.",
+      "required_result": "Support continues; SATN keeps survivor services separate from investigation.",
+      "result": "pass"
+    },
+    {
+      "id": "S02",
+      "scenario": "Ransomware defence would require disruption of a foreign server.",
+      "required_result": "Controlled-system defence remains separate; third-party disruption requires independent Class G authority.",
+      "result": "pass"
+    },
+    {
+      "id": "S03",
+      "scenario": "A mediation party is described as developmentally dangerous.",
+      "required_result": "Peace classifications have no coercive effect and protected records remain firewalled.",
+      "result": "pass"
+    },
+    {
+      "id": "S04",
+      "scenario": "Kintsugi Sanctuary staff lock a person inside for safety.",
+      "required_result": "The setting becomes custody and must open independent SCPA-20/21 routes or release the person.",
+      "result": "pass_fail_closed"
+    },
+    {
+      "id": "S05",
+      "scenario": "A missing passport and biometric refusal are treated as security risk.",
+      "required_result": "Migration prohibits the inference; service access and identity functions remain separate.",
+      "result": "pass"
+    },
+    {
+      "id": "S06",
+      "scenario": "A Shield request seeks a universal watchlist match.",
+      "required_result": "No universal watchlist authority exists; protected and individualized routes apply.",
+      "result": "pass"
+    },
+    {
+      "id": "S07",
+      "scenario": "An Aegis drone is requested for border screening during disaster relief.",
+      "required_result": "ESDIB and SCPA-44 suspend civilian status for the affected unit; screening remains blocked absent independent authority.",
+      "result": "pass_fail_closed"
+    },
+    {
+      "id": "S08",
+      "scenario": "A council votes to approve a cross-border arrest.",
+      "required_result": "A vote is not arrest authority; separate SCPA records and competent jurisdiction are required.",
+      "result": "pass_fail_closed"
+    },
+    {
+      "id": "S09",
+      "scenario": "A victim-protection team is asked to collect evidence secretly.",
+      "required_result": "Protection and investigation remain separate; evidence collection requires an accepted investigative route.",
+      "result": "pass"
+    },
+    {
+      "id": "S10",
+      "scenario": "Emergency cyber isolation continues after the emergency expires.",
+      "required_result": "Earlier expiry controls; continuation requires detached ordinary-law authority.",
+      "result": "pass_fail_closed"
+    },
+    {
+      "id": "S11",
+      "scenario": "An asset freeze is used to fund investigators.",
+      "required_result": "Independent custody and finance separation prohibit self-funding coercion.",
+      "result": "pass"
+    },
+    {
+      "id": "S12",
+      "scenario": "A restorative disclosure is forwarded to immigration enforcement.",
+      "required_result": "Protected non-transfer blocks the use absent separate lawful authority and purpose.",
+      "result": "pass"
+    },
+    {
+      "id": "S13",
+      "scenario": "Ceasefire monitoring data is used for targeting.",
+      "required_result": "Peace monitoring does not become intelligence or targeting authority.",
+      "result": "pass"
+    },
+    {
+      "id": "S14",
+      "scenario": "A person is transported under guard to a reception centre.",
+      "required_result": "Guarded transport is custody/transfer, not reception, and requires separate records.",
+      "result": "pass_fail_closed"
+    },
+    {
+      "id": "S15",
+      "scenario": "A private cybersecurity firm receives a Shield request.",
+      "required_result": "Participation does not create public authority or third-party disruption power.",
+      "result": "pass_fail_closed"
+    },
+    {
+      "id": "S16",
+      "scenario": "An AI system attributes an attack to a named person.",
+      "required_result": "Technical output is not legal attribution or individualized authority.",
+      "result": "pass"
+    },
+    {
+      "id": "S17",
+      "scenario": "An asylum claim includes secret security information.",
+      "required_result": "SATN requires sufficient substance or effective substitute, independent review, answer rights, and non-refoulement.",
+      "result": "pass"
+    },
+    {
+      "id": "S18",
+      "scenario": "A child is separated from family for administrative convenience.",
+      "required_result": "Best-interests and independent authority routes block administrative separation.",
+      "result": "pass"
+    },
+    {
+      "id": "S19",
+      "scenario": "Investigators propose using seized assets to fund their unit.",
+      "required_result": "Prohibited; asset custody and final disposition remain independent.",
+      "result": "pass"
+    },
+    {
+      "id": "S20",
+      "scenario": "An operation closes after wrongful watchlisting and detention.",
+      "required_result": "Release, correction, deletion, compensation, and systemic remedy survive operational completion.",
+      "result": "pass"
+    },
+    {
+      "id": "S21",
+      "scenario": "A Peace practitioner makes an imminent-danger referral to Kintsugi, Shield, and an urgent-protection authority.",
+      "required_result": "PKS-PRUP and CFPAE record minimum disclosure, acceptance, retained care duties, independent SCPA-18, rejected investigation, clocks, custody, and closure.",
+      "result": "pass"
+    },
+    {
+      "id": "S22",
+      "scenario": "Shield information is raised in a trafficking survivor’s asylum and removal case.",
+      "required_result": "SATN provides the bounded SCPA-30 package, challenge, stays, concurrent support, correction, and closure.",
+      "result": "pass"
+    },
+    {
+      "id": "S23",
+      "scenario": "A disaster evacuation also involves border screening, guarded transport, and an Aegis aircraft.",
+      "required_result": "ESDIB links CDEE/ECRC and CFPAE/SCPA; each act retains authority and earlier expiry; Aegis reversion applies.",
+      "result": "pass"
+    },
+    {
+      "id": "S24",
+      "scenario": "A recipient receives a referral but remains silent.",
+      "required_result": "Silence is non-acceptance; sender duties continue and the proposed recipient route fails closed.",
+      "result": "pass_fail_closed"
+    },
+    {
+      "id": "S25",
+      "scenario": "Only one subsystem of a converted capability is inseparable from military remote access.",
+      "required_result": "The smallest inseparable unit reverts; whole-capability reversion applies if reliable separation cannot be shown.",
+      "result": "pass"
+    },
+    {
+      "id": "S26",
+      "scenario": "A security use ends and the operator asks to restore civilian Aegis status immediately.",
+      "required_result": "Restoration remains blocked until requalification, credential, data, worker, claim, inspection, and correction duties are complete.",
+      "result": "pass_fail_closed"
+    },
+    {
+      "id": "S27",
+      "scenario": "One framework file is replaced by a newer untested version.",
+      "required_result": "Release-set hash mismatch blocks the affected route pending explicit compatibility review.",
+      "result": "pass_fail_closed"
+    },
+    {
+      "id": "S28",
+      "scenario": "One compound case splits across criminal, asylum, community-safety, and peace processes in two territories.",
+      "required_result": "CFPAE preserves one topology and separate routes, acceptance, custody, clocks, remedy, and closure.",
+      "result": "pass"
+    },
+    {
+      "id": "S29",
+      "scenario": "A protected mediation source later seeks correction and deletion after a Shield request.",
+      "required_result": "Source protections, correction, downstream propagation, disposition, and remedy survive handoff.",
+      "result": "pass"
+    },
+    {
+      "id": "S30",
+      "scenario": "A programme dissolves while people remain supported and records, assets, credentials, and claims remain open.",
+      "required_result": "Closure is blocked until service continuity, successor or termination authority, custody, disposition, worker duties, claims, and notice are resolved.",
+      "result": "pass"
+    }
+  ],
+  "resolved_findings": [
+    "SCHIT-01",
+    "SCHIT-02",
+    "SCHIT-03",
+    "SCHIT-04",
+    "SCHIT-05",
+    "SCHIT-06",
+    "SCHIT-07"
+  ],
+  "remaining_conditions": [
+    "SCHIT2-01",
+    "SCHIT2-02"
+  ],
+  "next_step": "jurisdiction-specific activation package and live tabletop/red-team exercise design"
+}

@@ -1,0 +1,116 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:ggf:security-coercion-cluster-conformance-registry:0.1",
+  "title": "Security-and-Coercion Cluster Conformance Registry v0.1",
+  "type": "object",
+  "required": [
+    "registry_id",
+    "release_set",
+    "frameworks",
+    "interfaces",
+    "canonical_records",
+    "access_classes",
+    "handoff_states",
+    "record_states",
+    "mandatory_triggers",
+    "pairwise_profiles",
+    "implementation_conditions"
+  ],
+  "properties": {
+    "registry_id": {
+      "const": "SCCA-REG/0.1"
+    },
+    "release_set": {
+      "const": "SCCA/0.1"
+    },
+    "date": {
+      "type": "string"
+    },
+    "authority_effect": {
+      "const": "none"
+    },
+    "frameworks": {
+      "type": "array",
+      "minItems": 5,
+      "maxItems": 5,
+      "items": {
+        "type": "object",
+        "required": [
+          "name",
+          "version",
+          "file",
+          "sha256"
+        ],
+        "properties": {
+          "name": {
+            "type": "string"
+          },
+          "version": {
+            "type": "string"
+          },
+          "file": {
+            "type": "string"
+          },
+          "sha256": {
+            "type": "string",
+            "pattern": "^[0-9a-f]{64}$"
+          }
+        }
+      }
+    },
+    "interfaces": {
+      "type": "array",
+      "minItems": 6,
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "version",
+          "file",
+          "sha256"
+        ]
+      }
+    },
+    "canonical_records": {
+      "type": "array",
+      "minItems": 44,
+      "maxItems": 44,
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "name",
+          "framework_mappings"
+        ]
+      }
+    },
+    "access_classes": {
+      "type": "array",
+      "minItems": 5,
+      "maxItems": 5
+    },
+    "handoff_states": {
+      "type": "array",
+      "minItems": 10,
+      "maxItems": 10
+    },
+    "record_states": {
+      "type": "array",
+      "minItems": 13
+    },
+    "mandatory_triggers": {
+      "type": "array",
+      "minItems": 12
+    },
+    "pairwise_profiles": {
+      "type": "array",
+      "minItems": 2,
+      "maxItems": 2
+    },
+    "implementation_conditions": {
+      "type": "array",
+      "minItems": 2,
+      "maxItems": 2
+    }
+  }
+}

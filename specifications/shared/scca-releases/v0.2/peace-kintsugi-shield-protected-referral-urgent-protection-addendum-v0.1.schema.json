@@ -1,0 +1,734 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://globalgovernanceframeworks.org/schemas/pks-prup/0.1.json",
+  "title": "Peace–Kintsugi–Shield PRUP Packet v0.1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "profile",
+    "prup_coordination_id",
+    "protective_action_cluster_id",
+    "status",
+    "compatibility",
+    "affected_person_interfaces",
+    "framework_engagements",
+    "referral_decisions",
+    "action_routes",
+    "responsibility_assignments",
+    "handoffs",
+    "record_links",
+    "custody_items",
+    "review_clocks",
+    "corrections_remedies_closure"
+  ],
+  "properties": {
+    "profile": {
+      "const": "PKS-PRUP/0.1"
+    },
+    "prup_coordination_id": {
+      "type": "string",
+      "pattern": "^PRUP-[A-Z0-9][A-Z0-9._:-]{7,}$"
+    },
+    "protective_action_cluster_id": {
+      "type": "string",
+      "minLength": 8
+    },
+    "cluster_event_id": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "dual_interface_bridge_id": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "status": {
+      "enum": [
+        "draft",
+        "submitted",
+        "active",
+        "partially_active",
+        "suspended",
+        "terminated",
+        "remedy_pending",
+        "data_disposition_pending",
+        "closed",
+        "superseded"
+      ]
+    },
+    "compatibility": {
+      "type": "array",
+      "minItems": 7,
+      "items": {
+        "$ref": "#/$defs/compatibility"
+      }
+    },
+    "affected_person_interfaces": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "$ref": "#/$defs/person"
+      }
+    },
+    "framework_engagements": {
+      "type": "array",
+      "minItems": 3,
+      "items": {
+        "$ref": "#/$defs/engagement"
+      }
+    },
+    "referral_decisions": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "$ref": "#/$defs/referral"
+      }
+    },
+    "action_routes": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "$ref": "#/$defs/route"
+      }
+    },
+    "responsibility_assignments": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "$ref": "#/$defs/responsibility"
+      }
+    },
+    "handoffs": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/handoff"
+      }
+    },
+    "record_links": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "$ref": "#/$defs/recordLink"
+      }
+    },
+    "custody_items": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/custody"
+      }
+    },
+    "review_clocks": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "$ref": "#/$defs/clock"
+      }
+    },
+    "corrections_remedies_closure": {
+      "$ref": "#/$defs/closure"
+    }
+  },
+  "$defs": {
+    "compatibility": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "instrument",
+        "version",
+        "sha256"
+      ],
+      "properties": {
+        "instrument": {
+          "type": "string"
+        },
+        "version": {
+          "type": "string"
+        },
+        "sha256": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        }
+      }
+    },
+    "person": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "protected_ref",
+        "roles",
+        "process_choices",
+        "care_continuity",
+        "notice_access_challenge"
+      ],
+      "properties": {
+        "protected_ref": {
+          "type": "string"
+        },
+        "roles": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "process_choices": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "care_continuity": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "notice_access_challenge": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "engagement": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "framework",
+        "version",
+        "function",
+        "state",
+        "accepted_scope",
+        "excluded_scope"
+      ],
+      "properties": {
+        "framework": {
+          "enum": [
+            "Peace",
+            "Kintsugi",
+            "Shield",
+            "UrgentProtectionAuthority",
+            "InvestigationAuthority",
+            "Justice",
+            "Migration",
+            "Aegis",
+            "Emergency",
+            "Other"
+          ]
+        },
+        "version": {
+          "type": "string"
+        },
+        "function": {
+          "type": "string"
+        },
+        "state": {
+          "enum": [
+            "offered",
+            "received_not_assessed",
+            "deficient",
+            "partially_accepted",
+            "accepted",
+            "concurrent_responsibility",
+            "rejected",
+            "withdrawn",
+            "returned",
+            "closed"
+          ]
+        },
+        "accepted_scope": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "excluded_scope": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "referral": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "decision_id",
+        "outcome",
+        "originator",
+        "recipient",
+        "consent_state",
+        "legal_exception",
+        "minimum_necessary_facts",
+        "withheld_protected_material",
+        "status"
+      ],
+      "properties": {
+        "decision_id": {
+          "type": "string"
+        },
+        "outcome": {
+          "enum": [
+            "consultation_only",
+            "protected_support_referral",
+            "urgent_protective_referral",
+            "no_referral"
+          ]
+        },
+        "originator": {
+          "type": "string"
+        },
+        "recipient": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "consent_state": {
+          "enum": [
+            "informed_consent",
+            "limited_consent",
+            "withdrawn",
+            "declined",
+            "not_practicable",
+            "not_required_by_exact_law"
+          ]
+        },
+        "legal_exception": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "minimum_necessary_facts": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "withheld_protected_material": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "status": {
+          "enum": [
+            "offered",
+            "received_not_assessed",
+            "deficient",
+            "partially_accepted",
+            "accepted",
+            "concurrent_responsibility",
+            "rejected",
+            "withdrawn",
+            "returned",
+            "closed"
+          ]
+        }
+      }
+    },
+    "route": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "route_id",
+        "action_class",
+        "exact_act",
+        "authority_ref",
+        "state",
+        "scpa_record_ids",
+        "permitted_acts",
+        "prohibited_acts",
+        "review_clock_id"
+      ],
+      "properties": {
+        "route_id": {
+          "type": "string"
+        },
+        "action_class": {
+          "enum": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K"
+          ]
+        },
+        "exact_act": {
+          "type": "string"
+        },
+        "authority_ref": {
+          "type": "string"
+        },
+        "state": {
+          "enum": [
+            "proposed",
+            "authorized",
+            "active",
+            "suspended",
+            "rejected",
+            "terminated",
+            "closed"
+          ]
+        },
+        "scpa_record_ids": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^SCPA-(0[1-9]|[1-3][0-9]|4[0-4])$"
+          }
+        },
+        "permitted_acts": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "prohibited_acts": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "review_clock_id": {
+          "type": "string"
+        }
+      }
+    },
+    "responsibility": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "function",
+        "holder",
+        "state",
+        "scope",
+        "retained_duties"
+      ],
+      "properties": {
+        "function": {
+          "type": "string"
+        },
+        "holder": {
+          "type": "string"
+        },
+        "state": {
+          "enum": [
+            "offered",
+            "received_not_assessed",
+            "deficient",
+            "partially_accepted",
+            "accepted",
+            "concurrent_responsibility",
+            "rejected",
+            "withdrawn",
+            "returned",
+            "closed"
+          ]
+        },
+        "scope": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "retained_duties": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "handoff": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "handoff_id",
+        "type",
+        "sender",
+        "recipient",
+        "state",
+        "record_ids",
+        "accepted_scope",
+        "rejected_scope",
+        "retained_sender_duties",
+        "onward_restrictions"
+      ],
+      "properties": {
+        "handoff_id": {
+          "type": "string"
+        },
+        "type": {
+          "enum": [
+            "peace_to_kintsugi_support",
+            "peace_to_urgent_authority",
+            "kintsugi_to_urgent_authority",
+            "peace_to_shield_protection",
+            "kintsugi_to_shield_protection",
+            "shield_to_local_protection_service",
+            "support_to_investigation_offer",
+            "investigation_to_support_continuity_notice",
+            "correction_to_all_recipients",
+            "termination_and_authority_return"
+          ]
+        },
+        "sender": {
+          "type": "string"
+        },
+        "recipient": {
+          "type": "string"
+        },
+        "state": {
+          "enum": [
+            "offered",
+            "received_not_assessed",
+            "deficient",
+            "partially_accepted",
+            "accepted",
+            "concurrent_responsibility",
+            "rejected",
+            "withdrawn",
+            "returned",
+            "closed"
+          ]
+        },
+        "record_ids": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "accepted_scope": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "rejected_scope": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "retained_sender_duties": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "onward_restrictions": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "recordLink": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "canonical_id",
+        "domain_record_id",
+        "relationship",
+        "instance_ref",
+        "access_class",
+        "status"
+      ],
+      "properties": {
+        "canonical_id": {
+          "type": "string",
+          "pattern": "^SCPA-(0[1-9]|[1-3][0-9]|4[0-4])$"
+        },
+        "domain_record_id": {
+          "type": "string",
+          "pattern": "^PKS-(0[1-9]|[12][0-9]|30)$"
+        },
+        "relationship": {
+          "enum": [
+            "implements",
+            "extends",
+            "splits",
+            "contains",
+            "imports",
+            "not_applicable"
+          ]
+        },
+        "instance_ref": {
+          "type": "string"
+        },
+        "access_class": {
+          "enum": [
+            "SCPA-PUBLIC",
+            "SCPA-AFFECTED",
+            "SCPA-REVIEW",
+            "SCPA-OPERATIONAL",
+            "SCPA-PROTECTED"
+          ]
+        },
+        "status": {
+          "type": "string"
+        }
+      }
+    },
+    "custody": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "item_id",
+        "category",
+        "custodian",
+        "access_class",
+        "permitted_use",
+        "prohibited_use",
+        "disposition"
+      ],
+      "properties": {
+        "item_id": {
+          "type": "string"
+        },
+        "category": {
+          "type": "string"
+        },
+        "custodian": {
+          "type": "string"
+        },
+        "access_class": {
+          "enum": [
+            "SCPA-PUBLIC",
+            "SCPA-AFFECTED",
+            "SCPA-REVIEW",
+            "SCPA-OPERATIONAL",
+            "SCPA-PROTECTED"
+          ]
+        },
+        "permitted_use": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "prohibited_use": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "disposition": {
+          "type": "string"
+        }
+      }
+    },
+    "clock": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "clock_id",
+        "route_id",
+        "starts_at",
+        "expires_at",
+        "review_by",
+        "renewal_rule",
+        "expiry_effect"
+      ],
+      "properties": {
+        "clock_id": {
+          "type": "string"
+        },
+        "route_id": {
+          "type": "string"
+        },
+        "starts_at": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "expires_at": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "review_by": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "renewal_rule": {
+          "type": "string"
+        },
+        "expiry_effect": {
+          "type": "string"
+        }
+      }
+    },
+    "closure": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "corrections",
+        "remedies",
+        "authority_return",
+        "care_continuity",
+        "data_disposition",
+        "unresolved_risk_without_power",
+        "closure_state"
+      ],
+      "properties": {
+        "corrections": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "remedies": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "authority_return": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "care_continuity": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "data_disposition": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "unresolved_risk_without_power": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "closure_state": {
+          "enum": [
+            "open",
+            "authority_return_pending",
+            "remedy_pending",
+            "data_disposition_pending",
+            "closed"
+          ]
+        }
+      }
+    }
+  }
+}

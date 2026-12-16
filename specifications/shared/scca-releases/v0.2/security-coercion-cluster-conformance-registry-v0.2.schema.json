@@ -1,0 +1,286 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:ggf:security-coercion-cluster-conformance-registry:0.2",
+  "title": "Security-and-Coercion Cluster Conformance Registry v0.2",
+  "type": "object",
+  "required": [
+    "registry_id",
+    "release_set",
+    "frameworks",
+    "interfaces",
+    "canonical_records",
+    "access_classes",
+    "handoff_states",
+    "record_states",
+    "mandatory_triggers",
+    "pairwise_profiles",
+    "implementation_conditions",
+    "compatibility_amendment",
+    "predecessor_registry",
+    "predecessor_manifest",
+    "date",
+    "authority_effect",
+    "decision",
+    "interface_schemas",
+    "activation",
+    "pairwise_release_binding",
+    "validation_scope",
+    "action_classes",
+    "inheritance_relationships",
+    "compound_identity",
+    "closure_requirements",
+    "registry_schema"
+  ],
+  "properties": {
+    "registry_id": {
+      "const": "SCCA-REG/0.2"
+    },
+    "release_set": {
+      "const": "SCCA/0.2"
+    },
+    "date": {
+      "type": "string",
+      "format": "date"
+    },
+    "authority_effect": {
+      "const": "none"
+    },
+    "frameworks": {
+      "type": "array",
+      "minItems": 5,
+      "maxItems": 5,
+      "items": {
+        "type": "object",
+        "required": [
+          "name",
+          "version",
+          "file",
+          "sha256"
+        ],
+        "properties": {
+          "name": {
+            "type": "string"
+          },
+          "version": {
+            "type": "string"
+          },
+          "file": {
+            "type": "string"
+          },
+          "sha256": {
+            "type": "string",
+            "pattern": "^[0-9a-f]{64}$"
+          }
+        }
+      }
+    },
+    "interfaces": {
+      "type": "array",
+      "minItems": 6,
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "version",
+          "file",
+          "sha256"
+        ]
+      },
+      "maxItems": 6
+    },
+    "canonical_records": {
+      "type": "array",
+      "minItems": 44,
+      "maxItems": 44,
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "name",
+          "framework_mappings"
+        ]
+      }
+    },
+    "access_classes": {
+      "type": "array",
+      "minItems": 5,
+      "maxItems": 5
+    },
+    "handoff_states": {
+      "type": "array",
+      "minItems": 10,
+      "maxItems": 10
+    },
+    "record_states": {
+      "type": "array",
+      "minItems": 13
+    },
+    "mandatory_triggers": {
+      "type": "array",
+      "minItems": 12
+    },
+    "pairwise_profiles": {
+      "type": "array",
+      "minItems": 2,
+      "maxItems": 2
+    },
+    "implementation_conditions": {
+      "type": "array",
+      "minItems": 2,
+      "maxItems": 2
+    },
+    "compatibility_amendment": {
+      "type": "object",
+      "required": [
+        "file",
+        "sha256"
+      ],
+      "properties": {
+        "file": {
+          "type": "string",
+          "minLength": 1
+        },
+        "sha256": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        }
+      }
+    },
+    "predecessor_registry": {
+      "type": "object",
+      "required": [
+        "file",
+        "sha256"
+      ],
+      "properties": {
+        "file": {
+          "type": "string",
+          "minLength": 1
+        },
+        "sha256": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        }
+      }
+    },
+    "predecessor_manifest": {
+      "type": "object",
+      "required": [
+        "file",
+        "sha256"
+      ],
+      "properties": {
+        "file": {
+          "type": "string",
+          "minLength": 1
+        },
+        "sha256": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        }
+      }
+    },
+    "decision": {
+      "const": "document_interface_release_candidate_pending_adoption"
+    },
+    "interface_schemas": {
+      "type": "array",
+      "minItems": 4,
+      "maxItems": 4,
+      "items": {
+        "type": "object",
+        "required": [
+          "file",
+          "sha256"
+        ],
+        "properties": {
+          "file": {
+            "type": "string",
+            "minLength": 1
+          },
+          "sha256": {
+            "type": "string",
+            "pattern": "^[a-f0-9]{64}$"
+          }
+        }
+      }
+    },
+    "activation": {
+      "type": "object",
+      "required": [
+        "status_at_preparation",
+        "effective_only_with",
+        "required_frameworks",
+        "required_profiles",
+        "authority_effect",
+        "scope"
+      ],
+      "properties": {
+        "status_at_preparation": {
+          "const": "pending_explicit_adoption"
+        },
+        "authority_effect": {
+          "const": "none"
+        },
+        "required_frameworks": {
+          "const": [
+            "Shield",
+            "Kintsugi",
+            "Migration",
+            "Peace",
+            "Aegis"
+          ]
+        },
+        "required_profiles": {
+          "const": [
+            "PKS-PRUP/0.1",
+            "SATN/0.1"
+          ]
+        }
+      }
+    },
+    "pairwise_release_binding": {
+      "type": "array",
+      "minItems": 2,
+      "maxItems": 2
+    },
+    "validation_scope": {
+      "type": "object",
+      "required": [
+        "type",
+        "external_dependencies",
+        "known_release_conditions",
+        "historical_test_results"
+      ]
+    },
+    "action_classes": {
+      "type": "array"
+    },
+    "inheritance_relationships": {
+      "type": "array"
+    },
+    "compound_identity": {
+      "type": "object"
+    },
+    "closure_requirements": {
+      "type": "array"
+    },
+    "registry_schema": {
+      "type": "object",
+      "required": [
+        "file",
+        "sha256"
+      ],
+      "properties": {
+        "file": {
+          "type": "string",
+          "minLength": 1
+        },
+        "sha256": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        }
+      }
+    }
+  }
+}

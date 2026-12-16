@@ -1,0 +1,281 @@
+{
+  "release_set": "SCCA/0.2",
+  "release_candidate": "PCR-19B v0.1",
+  "status_at_preparation": "pending_explicit_adoption",
+  "date_prepared": "2026-12-16",
+  "authority_effect": "none",
+  "adoption_authority": null,
+  "effective_date": null,
+  "adoption_record_rule": "Separate completed, actually authorized adoption record referencing the exact SHA-256 of this immutable manifest, registry and amendment; no automatic activation. Date/authority completed in that separate record.",
+  "adoption_record_schema": {
+    "file": "scca-0.2-adoption-record.schema.json",
+    "sha256": "018deac36c7c787c486045e004c234df3042c56bd24301b26eca9d49ba98468f"
+  },
+  "registry": {
+    "file": "security-coercion-cluster-conformance-registry-v0.2.json",
+    "sha256": "b1966560cd5e94c1f2e1bef2dece3d40baa8803337cea9723950782a90e953e3"
+  },
+  "registry_schema": {
+    "file": "security-coercion-cluster-conformance-registry-v0.2.schema.json",
+    "sha256": "599e626575e3b79d3f1472472ab9dae71baf298a9d6019c9bc6e98cf36023160"
+  },
+  "amendment": {
+    "file": "security-coercion-cluster-reciprocal-compatibility-amendment-v0.2.md",
+    "sha256": "05c9696e3b5bad39091e54ddac65d19049ddb070ede9741aa159f11a92879ed4"
+  },
+  "predecessor_registry": {
+    "file": "security-coercion-cluster-conformance-registry-v0.1.json",
+    "sha256": "83c7194ed94cbee8e5a63fd9733124884be0d678a1d24c0015d67da3abdb6e7b"
+  },
+  "predecessor_manifest": {
+    "file": "security-coercion-cluster-conformance-adoption-patch-v0.1-manifest.json",
+    "sha256": "f9942f7332a17767af06a83d4954876c098b3c0e53aafa8c92e808a84581417b"
+  },
+  "frameworks": [
+    {
+      "name": "Shield",
+      "version": "2.0.1",
+      "file": "shield-protocol-v2.0.1.md",
+      "sha256": "ff5dd3641b7e386b0fe377fb378c0455d120db99fe20f35381d5a53a9f00a37d",
+      "lines": 1683,
+      "words": 9349,
+      "source_file": "shield-protocol-v2.0.md",
+      "source_sha256": "4fca33e9ab55574b3255fc36c0a5e81dedd5f2ef6db5f0df3f5887308fbc2b62",
+      "diff_file": "shield-protocol-v2.0-to-shield-protocol-v2.0.1.diff",
+      "diff_sha256": "389795b7840022913c839bfe63b88fb169d27e91b0b77cbd38aeb3b02fd9cbed"
+    },
+    {
+      "name": "Kintsugi",
+      "version": "2.2.1",
+      "file": "kintsugi-protocol-v2.2.1.md",
+      "sha256": "621dd1e8b0e4cc99ca9b1ae378e6ae6e095004b484aa63436b1c264df75ca933",
+      "lines": 1325,
+      "words": 8511,
+      "source_file": "kintsugi-protocol-v2.2.md",
+      "source_sha256": "35f06e1449df25c5077c6b7c7b9d6c23f39c499df3d78007951778e91d96c973",
+      "diff_file": "kintsugi-protocol-v2.2-to-kintsugi-protocol-v2.2.1.diff",
+      "diff_sha256": "57419347596171a114e02586805711a3d24e21cff4a0e31a9dc22bd11ac2b146"
+    },
+    {
+      "name": "Migration",
+      "version": "1.1.1",
+      "file": "migration-human-mobility-v1.1.1.md",
+      "sha256": "63a4c3910223538e802d79d992ef6ccdbee30c8f148ee9327dc4ae4689ee627c",
+      "lines": 1138,
+      "words": 8343,
+      "source_file": "migration-human-mobility-v1.1.md",
+      "source_sha256": "caaf8181b8c519b8df7b87b2d53458b39ffaef6cb33899f7453a56780a8c326d",
+      "diff_file": "migration-human-mobility-v1.1-to-migration-human-mobility-v1.1.1.diff",
+      "diff_sha256": "04f3055505966cbffba172ef59efcb8c3dff96189bee74d254f6a98e33d30c0c"
+    },
+    {
+      "name": "Peace",
+      "version": "1.9",
+      "file": "peace-and-conflict-resolution-v1.9.md",
+      "sha256": "1f2143a976f3476cc48ac0a15f273b75a61d42dc49871bbd7fc22a3869cc147a",
+      "lines": 1311,
+      "words": 13514,
+      "source_file": "peace-conflict-resolution-framework-v1.8.1.md",
+      "source_sha256": "d96bab5e0bee542cdc27e28cf6a616378d5540b46a6160edc50d0867393d135f",
+      "diff_file": "REGISTERED_TO_V19.diff",
+      "diff_sha256": "931cd5f8c7b58476313edfa0a5d6822762eaadc88f2929508743624ccfeec35f",
+      "editorial_source": {
+        "file": "peace-and-conflict-resolution-v1.8.1.md",
+        "sha256": "09ac99972ef557fd9317bd1d64e706fc3d89e655bd8aa4eff0780d01260ecfb2"
+      },
+      "prior_candidate": {
+        "file": "peace-and-conflict-resolution-v1.9.md",
+        "sha256": "5388b64667337be9e0d9225d0b285c92fc2179f914949567930dbcf54bf0cb7c"
+      }
+    },
+    {
+      "name": "Aegis",
+      "version": "1.3.4",
+      "file": "aegis-protocol-v1.3.4.md",
+      "sha256": "9a14ca297c8b179a2528aeb01937c6f88758ef27a91ee8cfe0f2a3a4dde416df",
+      "lines": 2100,
+      "words": 17907,
+      "source_file": "aegis-protocol-v1.3.3.md",
+      "source_sha256": "ca2391eca1a48c526ef63e3760a003e29bca94bf44814b6addd6723a0741788c",
+      "diff_file": "aegis-protocol-v1.3.3-to-aegis-protocol-v1.3.4.diff",
+      "diff_sha256": "5015a888df2baa7c2119e3cc24bf893a15f25ef7ac6aa5f8b3b3e1e16ca781fd"
+    }
+  ],
+  "interfaces": [
+    {
+      "id": "SCPA",
+      "version": "0.1",
+      "file": "security-coercion-protective-action-interface-specification-v0.1.md",
+      "sha256": "b8f1dd0f676044542a23184f52200e50b106a798545c7c57119ded2c439b6299",
+      "lines": 1451
+    },
+    {
+      "id": "SCPA-RIC",
+      "version": "0.1",
+      "file": "scpa-record-inheritance-conformance-clause-v0.1.md",
+      "sha256": "0c5d6083716969ee499afc5027a812f7153410babdd4a8e6f464270f8534c917",
+      "lines": 654
+    },
+    {
+      "id": "CFPAE",
+      "version": "0.1",
+      "file": "cross-framework-protective-action-envelope-v0.1.md",
+      "sha256": "c1d591c665dfd3b9c9f30dd61943a38556905c6f1a2128a64220e054149dfb05",
+      "lines": 974
+    },
+    {
+      "id": "ESDIB",
+      "version": "0.1",
+      "file": "emergency-security-dual-interface-bridge-v0.1.md",
+      "sha256": "6332dba2fe2d01347f5c2432a1af002e0902aa8bba80c7b533bd50ee89cebf30",
+      "lines": 756
+    },
+    {
+      "id": "SATN",
+      "version": "0.1",
+      "file": "shield-migration-security-allegation-trafficking-non-refoulement-addendum-v0.1.md",
+      "sha256": "79648d5c3ea4322e4978c04ea1f316f42c4a9aed2455aa52ea4a795c5bef6fdf",
+      "lines": 680
+    },
+    {
+      "id": "PKS-PRUP",
+      "version": "0.1",
+      "file": "peace-kintsugi-shield-protected-referral-urgent-protection-addendum-v0.1.md",
+      "sha256": "19edf79640abb41f1c872f208a2874140fb2e3b18c70cf97f97ae072931c2857",
+      "lines": 642
+    }
+  ],
+  "interface_schemas": [
+    {
+      "file": "cross-framework-protective-action-envelope-v0.1.schema.json",
+      "sha256": "c20b1f20718bc2b1e339e3eb1235f49fd1ac7851d20b6d4d60375e86253c08d3",
+      "historical_proof": "cross-framework-protective-action-envelope-v0.1-checksums.txt"
+    },
+    {
+      "file": "peace-kintsugi-shield-protected-referral-urgent-protection-addendum-v0.1.schema.json",
+      "sha256": "13bac6c95787f91825e7008302efa9ed0106606409855db9314ac7fee921eb44",
+      "historical_proof": "peace-kintsugi-shield-protected-referral-urgent-protection-addendum-v0.1-checksums.txt"
+    },
+    {
+      "file": "shield-migration-security-allegation-trafficking-non-refoulement-addendum-v0.1.schema.json",
+      "sha256": "f20656c0b43f0054cbaf823894a09161d43dd853647edd74cfe95ff525bd2574",
+      "historical_proof": "shield-migration-security-allegation-trafficking-non-refoulement-addendum-v0.1-manifest.json"
+    },
+    {
+      "file": "emergency-security-dual-interface-bridge-v0.1.schema.json",
+      "sha256": "19e5c701292d8d1ea3be350234d616f5445aeb8e21db1a0836a9dc294b483fb9",
+      "historical_proof": "emergency-security-dual-interface-bridge-v0.1-checksums.txt"
+    }
+  ],
+  "historical_provenance_note": "Predecessor source and diff pins for unchanged peers are historical references, not candidate runtime inputs. Full PCR-19A archive included separately. Peace predecessor diff in audit.",
+  "crosswalk": "Complete SCPA-01–44 mappings, all 5 members, plus lifecycle/access/handoff/triggers in successor registry; inherited unchanged.",
+  "validation_reports": [
+    {
+      "file": "security-coercion-cluster-delta-regression-v0.2.json",
+      "sha256": "9940b8082f5ee43c00a7059085cdb5685bb547ed11f146583bae4b054cf3c2c0"
+    },
+    {
+      "file": "security-coercion-cluster-delta-regression-v0.2.md",
+      "sha256": "625136b6a7a4b8fb0d61a03a4d883bc94b132577d5d2ec0afabb6df44c2ee856"
+    }
+  ],
+  "implementation_conditions": [
+    {
+      "id": "SCCA-IC-01",
+      "condition": "jurisdiction_specific_activation",
+      "rule": "Consequential use requires local legal, rights, counsel, accessibility, labour, Indigenous-authority, technical, security, finance, and remedy review."
+    },
+    {
+      "id": "SCCA-IC-02",
+      "condition": "exercise_before_scale",
+      "rule": "Run tabletop, red-team, data-flow, access-control, clock, closure, and remedy exercises before scaled implementation."
+    }
+  ],
+  "external_dependency_policy": "No external framework or newer peer version is admitted by this release. All applicable exact external instrument and operational schema dependencies remain subject to separate valid route-level compatibility/authority review.",
+  "files": [
+    {
+      "file": "aegis-protocol-v1.3.4.md",
+      "sha256": "9a14ca297c8b179a2528aeb01937c6f88758ef27a91ee8cfe0f2a3a4dde416df"
+    },
+    {
+      "file": "cross-framework-protective-action-envelope-v0.1.md",
+      "sha256": "c1d591c665dfd3b9c9f30dd61943a38556905c6f1a2128a64220e054149dfb05"
+    },
+    {
+      "file": "cross-framework-protective-action-envelope-v0.1.schema.json",
+      "sha256": "c20b1f20718bc2b1e339e3eb1235f49fd1ac7851d20b6d4d60375e86253c08d3"
+    },
+    {
+      "file": "emergency-security-dual-interface-bridge-v0.1.md",
+      "sha256": "6332dba2fe2d01347f5c2432a1af002e0902aa8bba80c7b533bd50ee89cebf30"
+    },
+    {
+      "file": "emergency-security-dual-interface-bridge-v0.1.schema.json",
+      "sha256": "19e5c701292d8d1ea3be350234d616f5445aeb8e21db1a0836a9dc294b483fb9"
+    },
+    {
+      "file": "kintsugi-protocol-v2.2.1.md",
+      "sha256": "621dd1e8b0e4cc99ca9b1ae378e6ae6e095004b484aa63436b1c264df75ca933"
+    },
+    {
+      "file": "migration-human-mobility-v1.1.1.md",
+      "sha256": "63a4c3910223538e802d79d992ef6ccdbee30c8f148ee9327dc4ae4689ee627c"
+    },
+    {
+      "file": "peace-and-conflict-resolution-v1.9.md",
+      "sha256": "1f2143a976f3476cc48ac0a15f273b75a61d42dc49871bbd7fc22a3869cc147a"
+    },
+    {
+      "file": "peace-kintsugi-shield-protected-referral-urgent-protection-addendum-v0.1.md",
+      "sha256": "19edf79640abb41f1c872f208a2874140fb2e3b18c70cf97f97ae072931c2857"
+    },
+    {
+      "file": "peace-kintsugi-shield-protected-referral-urgent-protection-addendum-v0.1.schema.json",
+      "sha256": "13bac6c95787f91825e7008302efa9ed0106606409855db9314ac7fee921eb44"
+    },
+    {
+      "file": "scca-0.2-adoption-record.schema.json",
+      "sha256": "018deac36c7c787c486045e004c234df3042c56bd24301b26eca9d49ba98468f"
+    },
+    {
+      "file": "scpa-record-inheritance-conformance-clause-v0.1.md",
+      "sha256": "0c5d6083716969ee499afc5027a812f7153410babdd4a8e6f464270f8534c917"
+    },
+    {
+      "file": "security-coercion-cluster-conformance-registry-v0.2.json",
+      "sha256": "b1966560cd5e94c1f2e1bef2dece3d40baa8803337cea9723950782a90e953e3"
+    },
+    {
+      "file": "security-coercion-cluster-conformance-registry-v0.2.schema.json",
+      "sha256": "599e626575e3b79d3f1472472ab9dae71baf298a9d6019c9bc6e98cf36023160"
+    },
+    {
+      "file": "security-coercion-cluster-delta-regression-v0.2.json",
+      "sha256": "9940b8082f5ee43c00a7059085cdb5685bb547ed11f146583bae4b054cf3c2c0"
+    },
+    {
+      "file": "security-coercion-cluster-delta-regression-v0.2.md",
+      "sha256": "625136b6a7a4b8fb0d61a03a4d883bc94b132577d5d2ec0afabb6df44c2ee856"
+    },
+    {
+      "file": "security-coercion-cluster-reciprocal-compatibility-amendment-v0.2.md",
+      "sha256": "05c9696e3b5bad39091e54ddac65d19049ddb070ede9741aa159f11a92879ed4"
+    },
+    {
+      "file": "security-coercion-protective-action-interface-specification-v0.1.md",
+      "sha256": "b8f1dd0f676044542a23184f52200e50b106a798545c7c57119ded2c439b6299"
+    },
+    {
+      "file": "shield-migration-security-allegation-trafficking-non-refoulement-addendum-v0.1.md",
+      "sha256": "79648d5c3ea4322e4978c04ea1f316f42c4a9aed2455aa52ea4a795c5bef6fdf"
+    },
+    {
+      "file": "shield-migration-security-allegation-trafficking-non-refoulement-addendum-v0.1.schema.json",
+      "sha256": "f20656c0b43f0054cbaf823894a09161d43dd853647edd74cfe95ff525bd2574"
+    },
+    {
+      "file": "shield-protocol-v2.0.1.md",
+      "sha256": "ff5dd3641b7e386b0fe377fb378c0455d120db99fe20f35381d5a53a9f00a37d"
+    }
+  ]
+}
