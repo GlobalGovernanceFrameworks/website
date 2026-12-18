@@ -159,11 +159,11 @@ export const justiceOSEntities: GgfEntity[] = [
       slug: 'justice-systems',
       group: 'socialFabricJustice',
       outline: {
-        version: 'v1.4.1',
-        updated: '2026-08-08',
+        version: 'v1.4.2',
+        updated: '2026-12-18',
         maturity: 'adversarial',
         standfirst:
-          'A map of how justice can work when several legal orders — domestic, Indigenous, treaty-based — cover the same ground and none of them can be declared the real one. Version 1.4 organizes around seven modalities rather than institutions, and opens with a clause listing what it does not do: no offences, no jurisdiction, no court, no prosecutor, no detention power, and no conversion of an ethical framework into law.'
+          'A map of how justice can work when several legal orders — domestic, Indigenous, treaty-based — cover the same ground and none can simply declare itself supreme. Version 1.4.2 extends this architecture to environmental harm in outer space, distinguishing preventive regulation, ecological repair, state responsibility and individual criminal liability. Even the gravest harm cannot justify inventing jurisdiction, bypassing due process or turning an ethical commitment into criminal law by declaration.'
       }
     }
   },

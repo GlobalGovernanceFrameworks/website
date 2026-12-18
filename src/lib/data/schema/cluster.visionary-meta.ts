@@ -55,11 +55,11 @@ export const visionaryMetaEntities: GgfEntity[] = [
       emoji: '🚀',
       slug: 'frontier-governance',
       outline: {
-        version: 'v1.4',
-        updated: '2026-08-03',
+        version: 'v1.5',
+        updated: '2026-12-18',
         maturity: 'adversarial',
         standfirst:
-          'Governance for the two places nobody lives yet and everybody has claims on: the poles and outer space. Version 1.4 works with bifurcated horizons — near-term polar decisions that are already contested, and deep-time space decisions whose consequences arrive centuries after the decision-makers. Indigenous, Global South and youth leadership shaped it, on the reasoning that frontier governance has historically been written by whoever arrived first with the means to stay.'
+          'Outer space is not an empty backdrop to civilization, and the polar regions are not unclaimed territory. Version 1.5 extends frontier stewardship to the integrity of non-living environments themselves: preventing cumulative orbital degradation, preserving equitable access, and pursuing criminal accountability for the gravest environmental harms. It retains its bifurcated horizons, connecting the decisions we face today with responsibilities that may extend across millennia.'
       }
     }
   },

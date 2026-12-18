@@ -62,11 +62,11 @@ export const constitutionalFoundationEntities: GgfEntity[] = [
       slug: 'treaty-for-our-only-home',
       outline: {
         // dir defaults to `tier-0/treaty-for-our-only-home` — matches, so omitted
-        version: 'v1.3.1',
-        updated: '2026-10-15',
+        version: 'v1.3.2',
+        updated: '2026-12-18',
         maturity: 'adversarial',
         standfirst:
-          'A draft treaty text, not a ratified instrument and not a proposal any government has seen. It sets out what powers would be conferred, what stays reserved, and what cannot be activated without separate ratification. Version 1.3.1 lets the Parties set aside part of the Global Commons Fund for ongoing, preventable deaths that no authority has taken responsibility for, without creating a new tax or a new power.'
+          'A draft treaty text, not a ratified instrument. It sets out what powers would be conferred, what stays reserved, and what cannot be activated without separate ratification. Version 1.3.2 explicitly connects the stewardship of orbital and extraterrestrial commons with the proposed criminalization of ecocide, building on existing international space law. Humanity may venture beyond Earth, but its responsibilities do not end at the atmosphere.'
       }
     }
   },

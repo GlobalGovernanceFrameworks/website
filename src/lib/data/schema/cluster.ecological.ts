@@ -54,11 +54,11 @@ export const ecologicalEntities: GgfEntity[] = [
       slug: 'planetary-health-governance',
       group: 'planetaryHealthResilience',
       outline: {
-        version: 'v0.9.1',
-        updated: '2026-08-01',
+        version: 'v0.9.2',
+        updated: '2026-12-18',
         maturity: 'adversarial',
         standfirst:
-          'A forum for seeing how human health, animal health, ecosystems, infrastructure and culture act on each other — and for letting affected communities contest the conclusions drawn from that view. Version 0.9.1 exists to separate synthesis from power: the framework may audit cross-domain effects and recommend, but it cannot bind another framework, condition funding, declare an emergency or command a responder. Its own formulation is that synthesis is not supremacy, and a planetary view must not erase local authority.'
+          'A forum for seeing how human health, animal health, ecosystems, infrastructure and culture act on each other — and for letting affected communities contest the conclusions drawn from that view. Version 0.9.2 extends its perspective beyond the atmosphere, examining how orbital degradation threatens essential services and future access without reducing cosmic stewardship to human utility. Synthesis is not supremacy, and a planetary view must not erase local authority.'
       }
     }
   },
@@ -85,11 +85,11 @@ export const ecologicalEntities: GgfEntity[] = [
       slug: 'environmental-stewardship',
       group: 'planetaryHealthResilience',
       outline: {
-        version: 'v2.7.1',
-        updated: '2026-08-01',
+        version: 'v2.7.2',
+        updated: '2026-12-18',
         maturity: 'adversarial',
         standfirst:
-          'Ecological governance needs excellent sensing without letting the sensor become sovereign. This is the sensing half: indicators, causal assessment, honest uncertainty, and recommendations that stay recommendations. Version 2.7 retired the framework\'s own "Rights Layer" name, because holding both the measurement and the rights determination in one place is precisely the failure it is trying to avoid. Observe carefully, interpret humbly, and never convert measurement into authority.'
+          'Ecological governance needs excellent sensing without letting the sensor become sovereign. Version 2.7.2 extends that sensing beyond the biosphere to orbital and extraterrestrial environments, where cumulative degradation may foreclose opportunities for generations. The underlying discipline remains unchanged: distinguish observation from prediction, risk from harm, and causal contribution from legal responsibility. Observe carefully, interpret humbly, and never convert measurement into authority.'
       }
     }
   },
