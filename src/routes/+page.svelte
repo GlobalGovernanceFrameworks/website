@@ -700,6 +700,13 @@
   </div>
 </section>
 
+<!-- Shared aspiration -->
+<div class="aspiration" lang={$locale}>
+  <p>{$t('home.aspiration.opening')}</p>
+  <p>{$t('home.aspiration.middle')}</p>
+  <p><strong>{$t('home.aspiration.closing')}</strong></p>
+</div>
+
 <!-- Get Involved Section -->
 <section class="get-involved-section">
   <div class="container">
@@ -2922,6 +2929,36 @@
     line-height: 1.7;
     color: #555;
     margin-bottom: 0.5rem;
+  }
+
+  .aspiration {
+    padding: clamp(3rem, 7vw, 6rem) 1.25rem;
+    background: #fffbf2;
+    color: #253f67;
+    text-align: center;
+    font-family: Georgia, 'Times New Roman', 'Yu Mincho', 'Noto Serif JP', 'Noto Serif CJK JP', serif;
+    font-size: clamp(1.3rem, 1rem + 1vw, 1.75rem);
+    line-height: 1.55;
+  }
+
+  .aspiration p {
+    max-width: 32em;
+    margin: 0 auto;
+    text-wrap: balance;
+  }
+
+  .aspiration:lang(ja) {
+    word-break: auto-phrase;
+    line-break: strict;
+  }
+
+  .aspiration p + p {
+    margin-top: 1em;
+  }
+
+  .aspiration strong {
+    color: #203f7f;
+    font-weight: 700;
   }
 
   /* Get Involved Section */

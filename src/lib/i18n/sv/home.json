@@ -388,6 +388,11 @@
       "url": "https://github.com/GlobalGovernanceFrameworks/CivicBase"
     }
   },
+  "aspiration": {
+    "opening": "Låt oss skapa en värld där färre människor behöver svika sig själva för att överleva.",
+    "middle": "En värld där det kostar mindre att vara vänlig, där det är mindre farligt att vara ärlig och mindre skrämmande att vara fri.",
+    "closing": "En värld där vi har råd att öppna våra hjärtan."
+  },
   "getInvolved": {
     "title": "Gå med i rörelsen",
     "subtitle": "Dessa ramverk behöver människor som förverkligar dem",

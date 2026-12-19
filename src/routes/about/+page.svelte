@@ -194,6 +194,11 @@
         <p>{$t('about.foundersNote.paragraph1')}</p>
         <p>{$t('about.foundersNote.paragraph2')}</p>
         <p>{$t('about.foundersNote.paragraph3')}</p>
+        <div class="founder-aspiration" lang={$locale}>
+          <p>{$t('about.foundersNote.aspiration.opening')}</p>
+          <p>{$t('about.foundersNote.aspiration.middle')}</p>
+          <p><strong>{$t('about.foundersNote.aspiration.closing')}</strong></p>
+        </div>
         <p class="founder-signature">{$t('about.foundersNote.signature')}</p>
       </div>
     </div>
@@ -582,6 +587,30 @@
 
   .founder-note p {
     color: inherit;
+  }
+
+  .founder-aspiration {
+    margin: 1.75rem 0;
+    padding-top: 1.5rem;
+    border-top: 1px solid rgba(43, 75, 140, 0.24);
+    font-family: Georgia, 'Times New Roman', 'Yu Mincho', 'Noto Serif JP', 'Noto Serif CJK JP', serif;
+    font-style: normal;
+  }
+
+  .founder-aspiration p {
+    margin: 0;
+    font-size: clamp(1.2rem, 1rem + 0.5vw, 1.375rem);
+    line-height: 1.55;
+    text-wrap: balance;
+  }
+
+  .founder-aspiration:lang(ja) {
+    word-break: auto-phrase;
+    line-break: strict;
+  }
+
+  .founder-aspiration p + p {
+    margin-top: 0.85em;
   }
 
   .founder-signature {
