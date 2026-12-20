@@ -142,6 +142,21 @@
     color: #ffffff;
   }
   
+  .edition-note {
+    background: #ecf8f6;
+    color: #164e48;
+    border-left: 4px solid #28756a;
+    padding: 1rem 1.25rem;
+    margin-bottom: 1.25rem;
+  }
+
+  .draft-link {
+    display: block;
+    margin-bottom: 0.75rem;
+    color: #234478;
+    text-decoration: underline;
+  }
+
   .intro-text {
     margin-bottom: 2rem;
     color: #4b5563;
@@ -423,7 +438,7 @@
         {$t('downloads.implementationFrameworks.description')}
       </p>
 
-      <!-- Add this right after the Implementation Frameworks introduction paragraph -->
+      <p class="edition-note">{$t('downloads.editions.notice')}</p>
       <div class="info-box">
         <h3 class="info-title">{$t('downloads.implementationFrameworks.moreTools.title')}</h3>
         <p class="info-text">
@@ -577,12 +592,10 @@
           <div class="card-content">
             <h2 class="card-title" style="color: #2D5016;">{$t('downloads.implementationFrameworks.kinshipGarden.title')}</h2>
             <p class="card-description">{$t('downloads.implementationFrameworks.kinshipGarden.description')}</p>
-            <button on:click={(e) => handleDownload(e, 'Kinship-Garden-Framework')} class="download-button" style="background-color: #2D5016;">
-              {$t('downloads.downloadButton')}
-              <svg xmlns="http://www.w3.org/2000/svg" class="download-icon" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4" />
-              </svg>
-            </button>
+            <a class="draft-link" href="{base}/frameworks/kinship-garden">{$t('downloads.editions.draft')}</a>
+            <a href="{base}/downloads/en/Kinship-Garden-Framework.pdf" download class="download-button" style="background-color: #2B4B8C;">
+              {$t('downloads.editions.en')}
+            </a>
           </div>
         </div>
 
@@ -607,12 +620,10 @@
           <div class="card-content">
             <h2 class="card-title" style="color: #3A6EA5;">{$t('downloads.implementationFrameworks.financialSystems.title', 'Financial Systems Framework')}</h2>
             <p class="card-description">{$t('downloads.implementationFrameworks.financialSystems.description', 'A comprehensive framework for implementing financial systems that prioritize human and ecological flourishing, including the Hearts currency system, Love Ledger, and tools for equitable resource distribution.')}</p>
-            <button on:click={(e) => handleDownload(e, 'Financial-Systems-Framework')} class="download-button" style="background-color: #3A6EA5;">
-              {$t('downloads.downloadButton')}
-              <svg xmlns="http://www.w3.org/2000/svg" class="download-icon" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4" />
-              </svg>
-            </button>
+            <a class="draft-link" href="{base}/frameworks/financial-systems">{$t('downloads.editions.draft')}</a>
+            <a href="{base}/downloads/en/Financial-Systems-Framework.pdf" download class="download-button" style="background-color: #2B4B8C;">
+              {$t('downloads.editions.en')}
+            </a>
           </div>
         </div>
 
@@ -622,12 +633,10 @@
           <div class="card-content">
             <h2 class="card-title" style="color: #B8860B;">{$t('downloads.implementationFrameworks.workInLiberation.title')}</h2>
             <p class="card-description">{$t('downloads.implementationFrameworks.workInLiberation.description')}</p>
-            <button on:click={(e) => handleDownload(e, 'Work-in-Liberation-Framework')} class="download-button" style="background-color: #2C5282;">
-              {$t('downloads.downloadButton')}
-              <svg xmlns="http://www.w3.org/2000/svg" class="download-icon" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4" />
-              </svg>
-            </button>
+            <a class="draft-link" href="{base}/frameworks/financial-systems">{$t('downloads.editions.payment')}</a>
+            <a href="{base}/downloads/en/Work-in-Liberation-Framework.pdf" download class="download-button" style="background-color: #2B4B8C;">
+              {$t('downloads.editions.en')}
+            </a>
           </div>
         </div>
 
@@ -637,12 +646,10 @@
           <div class="card-content">
             <h2 class="card-title" style="color: #B8860B;">{$t('downloads.implementationFrameworks.economic.title')}</h2>
             <p class="card-description">{$t('downloads.implementationFrameworks.economic.description')}</p>
-            <button on:click={(e) => handleDownload(e, 'Economic-Integration')} class="download-button" style="background-color: #B8860B;">
-              {$t('downloads.downloadButton')}
-              <svg xmlns="http://www.w3.org/2000/svg" class="download-icon" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4" />
-              </svg>
-            </button>
+            <a class="draft-link" href="{base}/frameworks/financial-systems">{$t('downloads.editions.payment')}</a>
+            <a href="{base}/downloads/{currentLocale === 'sv' ? 'sv' : 'en'}/Economic-Integration.pdf" download class="download-button" style="background-color: #2B4B8C;">
+              {currentLocale === 'sv' ? $t('downloads.editions.sv') : $t('downloads.editions.en')}
+            </a>
           </div>
         </div>
 
@@ -652,12 +659,10 @@
           <div class="card-content">
             <h2 class="card-title" style="color: #B8860B;">{$t('downloads.implementationFrameworks.gaianTrade.title')}</h2>
             <p class="card-description">{$t('downloads.implementationFrameworks.gaianTrade.description')}</p>
-            <button on:click={(e) => handleDownload(e, 'Gaian-Trade-Framework')} class="download-button" style="background-color: #2E7D32;">
-              {$t('downloads.downloadButton')}
-              <svg xmlns="http://www.w3.org/2000/svg" class="download-icon" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4" />
-              </svg>
-            </button>
+            <a class="draft-link" href="{base}/frameworks/gaian-trade">{$t('downloads.editions.draft')}</a>
+            <a href="{base}/downloads/en/Gaian-Trade-Framework.pdf" download class="download-button" style="background-color: #2B4B8C;">
+              {$t('downloads.editions.en')}
+            </a>
           </div>
         </div>
 
@@ -682,12 +687,10 @@
           <div class="card-content">
             <h2 class="card-title" style="color: #2D5C40;">{$t('downloads.implementationFrameworks.regenerativeEnterprise.title')}</h2>
             <p class="card-description">{$t('downloads.implementationFrameworks.regenerativeEnterprise.description')}</p>
-            <button on:click={(e) => handleDownload(e, 'Regenerative-Enterprise-Framework')} class="download-button" style="background-color: #2D5C40;">
-              {$t('downloads.downloadButton')}
-              <svg xmlns="http://www.w3.org/2000/svg" class="download-icon" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4" />
-              </svg>
-            </button>
+            <a class="draft-link" href="{base}/frameworks/pathfinder-protocol">{$t('downloads.editions.draft')}</a>
+            <a href="{base}/downloads/en/Regenerative-Enterprise-Framework.pdf" download class="download-button" style="background-color: #2B4B8C;">
+              {$t('downloads.editions.en')}
+            </a>
           </div>
         </div>
 
@@ -697,12 +700,10 @@
           <div class="card-content">
             <h2 class="card-title" style="color: #8b4513;">{$t('downloads.implementationFrameworks.sundownProtocol.title')}</h2>
             <p class="card-description">{$t('downloads.implementationFrameworks.sundownProtocol.description')}</p>
-            <button on:click={(e) => handleDownload(e, 'Sundown-Protocol-Framework')} class="download-button" style="background-color: #8b4513;">
-              {$t('downloads.downloadButton')}
-              <svg xmlns="http://www.w3.org/2000/svg" class="download-icon" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4" />
-              </svg>
-            </button>
+            <a class="draft-link" href="{base}/frameworks/sundown-protocol">{$t('downloads.editions.draft')}</a>
+            <a href="{base}/downloads/en/Sundown-Protocol-Framework.pdf" download class="download-button" style="background-color: #2B4B8C;">
+              {$t('downloads.editions.en')}
+            </a>
           </div>
         </div>
 
@@ -742,12 +743,10 @@
           <div class="card-content">
             <h2 class="card-title" style="color: #B8860B;">{$t('downloads.implementationFrameworks.climateEnergy.title')}</h2>
             <p class="card-description">{$t('downloads.implementationFrameworks.climateEnergy.description')}</p>
-            <button on:click={(e) => handleDownload(e, 'Climate-And-Energy-Governance-Framework')} class="download-button" style="background-color: #2C8A78;">
-              {$t('downloads.downloadButton')}
-              <svg xmlns="http://www.w3.org/2000/svg" class="download-icon" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4" />
-              </svg>
-            </button>
+            <a class="draft-link" href="{base}/frameworks/climate-and-energy-governance">{$t('downloads.editions.draft')}</a>
+            <a href="{base}/downloads/en/Climate-And-Energy-Governance-Framework.pdf" download class="download-button" style="background-color: #2B4B8C;">
+              {$t('downloads.editions.en')}
+            </a>
           </div>
         </div>
 
@@ -967,12 +966,10 @@
           <div class="card-content">
             <h2 class="card-title" style="color: #2D5016;">{$t('downloads.implementationFrameworks.regenerativeJourneys.title')}</h2>
             <p class="card-description">{$t('downloads.implementationFrameworks.regenerativeJourneys.description')}</p>
-            <button on:click={(e) => handleDownload(e, 'Regenerative-Journeys-Framework')} class="download-button" style="background-color: #2D5016;">
-              {$t('downloads.downloadButton')}
-              <svg xmlns="http://www.w3.org/2000/svg" class="download-icon" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4" />
-              </svg>
-            </button>
+            <a class="draft-link" href="{base}/frameworks/regenerative-journeys">{$t('downloads.editions.draft')}</a>
+            <a href="{base}/downloads/en/Regenerative-Journeys-Framework.pdf" download class="download-button" style="background-color: #2B4B8C;">
+              {$t('downloads.editions.en')}
+            </a>
           </div>
         </div>
 

@@ -5,7 +5,7 @@
   import { base } from '$app/paths';
   import { onMount } from 'svelte';
   import { browser } from '$app/environment';
-  import { goto } from '$app/navigation';
+  import { goto, invalidate } from '$app/navigation';
   import { 
     allFrameworks, 
     tierMetadata, 
@@ -23,6 +23,10 @@
   function handleLocaleChange(e) {
     const newLocale = e.target.value;
     setLocale(newLocale);
+    // Refresh the open document and its language notice after an in-place switch.
+    if (/^\/(frameworks|specifications)\//.test($page.url.pathname)) {
+      void invalidate('app:locale');
+    }
   }
 
   // Mobile menu state

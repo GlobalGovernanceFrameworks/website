@@ -57,10 +57,11 @@ export const economicOSEntities: GgfEntity[] = [
       slug: 'adaptive-universal-basic-income',
       group: 'globalEconomicSystems',
       outline: {
-        version: 'v2.7.2',
-        updated: '2026-11-23',
-        maturity: 'adversarial',
-        standfirst: 'AUBI is the social compact for unconditional material security: a universal baseline, contribution recognition and needs-based support, with strict limits on how any of it is measured. Version 2.7.1 gave it a lawful way to respond to essential price shocks, with temporary support authorized in advance, triggered by a published threshold, and given an expiry and taper, while keeping the baseline running during real shortages. Version 2.7.2 adds the tests a three-country study showed were missing: support counts as pre-authorized only if its implementing rules are already in force, if it reaches people by the time the bill is due or a bridge covers the gap, and if it ends when the shock ends rather than on a calendar date. Voucher schemes must also pay retailers in step with the price.'
+        version: 'v2.7.3',
+        updated: '2026-12-20',
+        maturity: 'internal',
+        standfirst:
+          'A carer needs a break tonight. The desk that accepts paper opens tomorrow. Version 2.7.3 protects the unconditional baseline and separates help today from proof of past care. It asks how to tell whether people feel less shame or have simply lost a way to ask for help.'
       }
     }
   },
@@ -93,11 +94,11 @@ export const economicOSEntities: GgfEntity[] = [
       slug: 'financial-systems',
       group: 'globalEconomicSystems',
       outline: {
-        version: 'v3.5',
-        updated: '2026-08-27',
-        maturity: 'adversarial',
+        version: 'v3.5.1',
+        updated: '2026-12-20',
+        maturity: 'internal',
         standfirst:
-          'The plumbing under the regenerative economy: how Hearts are issued and redeemed, what the Treasury holds in reserve, what happens when liquidity fails, and who may challenge the models that decide any of it. Reconstructed after a substantial truncation was found in v3.3, with the reserve architecture settled at a 50% normal target and a 30% hard issuance floor. The framework routes financial consequences but constitutes no underwriting, claims, or guarantee authority of its own. Version 3.5 adds first-receiver incidence: every issuance class must record which participants receive newly issued value before prices and provider rates adjust — the injection-side counterpart to tax incidence, which the corpus previously tracked only on the withdrawal side. Automatic controls are framed as temporary containment, not diagnosis.'
+          'Two care teams can each have a payment guarantee and still come up short on Wednesday if both rely on the same reserve. Version 3.5.1 follows the money from award to receipt and keeps social trust out of payment and review.'
       }
     }
   },
@@ -179,11 +180,11 @@ export const economicOSEntities: GgfEntity[] = [
       slug: 'gaian-trade',
       group: 'globalEconomicSystems',
       outline: {
-        version: 'v0.9.3',
-        updated: '2026-11-23',
-        maturity: 'adversarial',
+        version: 'v0.10.0',
+        updated: '2026-12-20',
+        maturity: 'internal',
         standfirst:
-          'Trade treated as relationship rather than transaction, governed across three time horizons — a fast loop for tariffs and routing, a medium loop for industrial transition, and a deep-time loop for decisions with geological consequences, where any binding review must come from a validly constituted authority rather than from the framework itself. Radical material transparency is the default, but communities may invoke a Right to Opacity: traceability should not become a tool for making Indigenous knowledge legible to whoever wants it. Version 0.9.3 makes its automatic mechanisms answerable: an indicator may trigger only relief that was authorized in advance, and the Strategic Resource Reserve must serve humanitarian need before any price-stabilization goal.'
+          'A trade coalition should be able to explain why an identical shipment costs more outside its borders. Version 0.10.0 withdraws penalties for staying out, preserves action against ecological harm and asks who protects a worker before the next wage is lost.'
       }
     }
   },
@@ -207,11 +208,11 @@ export const economicOSEntities: GgfEntity[] = [
       slug: 'global-supply-chains-and-logistics',
       group: 'globalEconomicSystems',
       outline: {
-        version: 'v1.4.2',
-        updated: '2026-08-03',
-        maturity: 'adversarial',
+        version: 'v1.5.0',
+        updated: '2026-12-20',
+        maturity: 'internal',
         standfirst:
-          'Where Gaian Trade sets the terms of exchange, GSCL moves the freight: regional hubs operating as Bioregional Trade and Resource Hubs, zero-emission ports, and acoustic governance for the maritime corridors that carry most of world trade by volume. Localized production is the organizing preference, with long-distance logistics reserved for what a bioregion genuinely cannot supply itself.'
+          'A driver can prove a delivery with a dispatch slip. Two children can each enjoy two hours of activities while their parent gets no break. Version 1.5.0 separates wages, supplier contracts, provider claims and childcare, and asks what actually reached each person in time.'
       }
     }
   },
@@ -399,7 +400,7 @@ export const economicOSEntities: GgfEntity[] = [
     name: 'Love Ledger',
     shortName: 'Love Ledger',
     description:
-      'A community-led platform making informal care contributions visible through non-monetized recognition. Runs parallel to the Hearts economy to prevent commodification of relationships, and feeds the LMCI. Explicitly not a work-history or matching signal.',
+      'A community-led platform making informal care contributions visible through non-monetized recognition. Optional stories can provide context for community reflection. No automatic metric feed or proof, matching, pay or work-history function.',
     tier: 1,
     status: 'Draft',
     primaryDomain: 'Economic',
@@ -470,7 +471,7 @@ export const economicOSEntities: GgfEntity[] = [
     primaryDomain: 'Economic',
     geographicScope: 'Global',
     implementationPriority: 'Critical',
-    dependencies: ['framework_aubi', 'platform_love_ledger', 'institution_community_provider']
+    dependencies: ['framework_aubi', 'institution_community_provider']
   },
   {
     id: 'process_community_weaver',
@@ -546,7 +547,7 @@ export const economicOSEntities: GgfEntity[] = [
     name: 'Immanent Trust Protocol',
     shortName: 'ITP',
     description:
-      'Observer-relative trust architecture closing the collusion, Sybil, and Proof-of-Care verification gaps in the GGF economic layer. Each node computes trust locally; no global ledger, no oracle.',
+      'Research on observer-relative trust in voluntary networks. No role for social trust, endorsements or derived scores in financial, service, work or verification decisions.',
     tier: 1,
     status: 'Draft',
     primaryDomain: 'Technology',
@@ -554,11 +555,8 @@ export const economicOSEntities: GgfEntity[] = [
     implementationPriority: 'High',
     dependencies: [
       'framework_meta_gov', // cluster: governance-os
-      'framework_financial_systems',
-      'framework_aubi',
       'framework_nested_sovereignty'
     ],
-    enables: ['mechanism_hearts', 'process_proof_of_care', 'platform_love_ledger'],
     ui: {
       path: '/resources/whitepapers/immanent-trust-protocol',
       titleKey: 'framework.docs.nav.frameworkTitles.immanentTrustProtocol',
@@ -819,7 +817,7 @@ export const economicOSRelationships: GgfRelationship[] = [
     to: 'platform_love_ledger',
     type: 'INTEGRATES_WITH',
     description:
-      'Financial observability draws on Love Ledger data while preserving the firewall against using it as a credit or work-history signal.',
+      'Financial Systems defines separation from voluntary recognition. No routine financial use, benefit validation, scoring or data transfer follows from this interface.',
     strength: 'Medium',
     frequency: 'Continuous',
     sequenceType: 'Parallel'
@@ -1222,16 +1220,7 @@ export const economicOSRelationships: GgfRelationship[] = [
     frequency: 'Continuous',
     sequenceType: 'Parallel'
   },
-  {
-    from: 'framework_gscl',
-    to: 'platform_love_ledger',
-    type: 'USES_DATA_FROM',
-    description:
-      'Validated ESG actions in the supply chain are recorded as contributions, closing the regenerative economic loop.',
-    strength: 'Medium',
-    frequency: 'Continuous',
-    sequenceType: 'Parallel'
-  },
+
   {
     from: 'framework_gscl',
     to: 'council_earth',
@@ -1316,25 +1305,17 @@ export const economicOSRelationships: GgfRelationship[] = [
     to: 'metric_lmci',
     type: 'INFORMS',
     description:
-      'Non-monetized recognition data feeds the LMCI, on the assessment side of the firewall.',
+      'Voluntary stories may suggest questions for independent community inquiry. No transfer of personal records, scores or derived signals into measurement, allocation, audit or case selection.',
     strength: 'Strong',
     frequency: 'Continuous',
     sequenceType: 'Parallel'
   },
-  {
-    from: 'platform_love_ledger',
-    to: 'process_proof_of_care',
-    type: 'IMPLEMENTS',
-    description: 'The Love Ledger is the platform on which Proof of Care is recorded.',
-    strength: 'Strong',
-    frequency: 'Continuous',
-    sequenceType: 'Parallel'
-  },
+
   {
     from: 'metric_lmci',
     to: 'council_social_resilience',
     type: 'INFORMS',
-    description: 'LMCI readings feed back into AUBI policy through the SRC.',
+    description: 'Aggregate findings may prompt review. Falling reports alone do not establish improvement or justify cuts.',
     strength: 'Medium',
     frequency: 'Regular',
     sequenceType: 'Parallel'
@@ -1356,16 +1337,7 @@ export const economicOSRelationships: GgfRelationship[] = [
     sequenceType: 'Sequential'
   },
 
-  // --- supply chain and trade instruments -------------------------------
-  {
-    from: 'tool_dpp',
-    to: 'platform_love_ledger',
-    type: 'USES_DATA_FROM',
-    description: 'Digital Product Passports draw on Love Ledger data to verify ethical claims.',
-    strength: 'Strong',
-    frequency: 'Regular',
-    sequenceType: 'Parallel'
-  },
+
 
   // --- cross-cluster currency effects -----------------------------------
   {
@@ -1415,30 +1387,13 @@ export const economicOSRelationships: GgfRelationship[] = [
   },
 
   // --- Immanent Trust Protocol ------------------------------------------
-  {
-    from: 'protocol_itp',
-    to: 'mechanism_hearts',
-    type: 'INTEGRATES_WITH',
-    description:
-      'Provides the fraud and collusion resistance Hearts issuance depends on: trust independence analysis collapses endorsement rings, so a thousand colluding nodes carry the weight of one honest node.',
-    strength: 'Strong',
-    sequenceType: 'Parallel'
-  },
-  {
-    from: 'protocol_itp',
-    to: 'process_proof_of_care',
-    type: 'VALIDATES',
-    description:
-      'Closes the Sybil and collusion gap in Proof of Care verification without requiring a global ledger or oracle.',
-    strength: 'Strong',
-    sequenceType: 'Parallel'
-  },
+  // No ITP validation or issuance link. Verify claims independently of relational trust.
   {
     from: 'protocol_itp',
     to: 'framework_meta_gov',
     type: 'INTEGRATES_WITH',
     description:
-      'Turns qualitative capture detection into a measurable property by applying trust independence analysis to council composition.',
+      'Research on coordination patterns only. No ranking of persons, selection, enforcement or attribution of misconduct by network position.',
     strength: 'Medium', // was 'Moderate' — not a valid strength value
     sequenceType: 'Parallel'
   },
@@ -1519,7 +1474,7 @@ export const economicOSRelationships: GgfRelationship[] = [
     to: 'framework_gscl',
     type: 'GUIDES',
     description:
-      'Logistics observations may be admissible evidence but create no rate. §18.13 marks the automatic maximum Dark Chain Tariff non-conforming, along with the fixed Leaves and Hearts tax-credit pegs.',
+      'Logistics observations may be admissible evidence but create no rate. GSCL v1.5.0 withdraws the automatic maximum Dark Chain Tariff and fixed tax-credit pegs flagged under §18.13.',
     strength: 'Medium',
     frequency: 'Regular',
     sequenceType: 'Parallel'

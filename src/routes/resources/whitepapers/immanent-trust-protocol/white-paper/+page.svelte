@@ -62,18 +62,8 @@
       
       <h1 class="header-title">The Immanent Trust Protocol</h1>
 
-      <a 
-        href="/resources/whitepapers/immanent-trust-protocol/downloads/itp-whitepaper-en.pdf"
-        download="itp-whitepaper-en.pdf"
-        class="print-btn"
-        aria-label="Download PDF"
-      >
-        <svg class="print-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24" width="18" height="18">
-          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 17h2a2 2 0 002-2v-4a2 2 0 00-2-2H5a2 2 0 00-2 2v4a2 2 0 002 2h2m2 4h6a2 2 0 002-2v-4a2 2 0 00-2-2H9a2 2 0 00-2 2v4a2 2 0 002 2zm8-12V5a2 2 0 00-2-2H9a2 2 0 00-2 2v4h10z" />
-        </svg>
-        <span class="print-text">PDF</span>
-      </a>
-      
+      <a class="print-btn" href="#editions">Editions</a>
+
       <button class="toc-toggle" on:click={() => tocOpen = !tocOpen} aria-label="Toggle table of contents">
         <svg fill="none" stroke="currentColor" viewBox="0 0 24 24" width="20" height="20">
           <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
@@ -111,12 +101,28 @@
       <h1>The Immanent Trust Protocol</h1>
       <p class="subtitle">A Post‑Consensus Architecture for Decentralized, Observer‑Relative Trust</p>
       <p class="authors">Global Governance Frameworks</p>
-      <p class="date">Version 1.0 — April 2026</p>
+      <p class="date">April 2026 paper · English web revision for review · 20 December 2026</p>
       <div class="print-abstract">
         <strong>Abstract</strong>
         <p>For the past decade, decentralized technology has attempted to solve human coordination by forcing global consensus. From blockchains to decentralized reputation systems, the prevailing architecture demands that every node agree on a single, universal state of truth. This approach violates fundamental laws of cybernetics, recreating the exact centralized bottlenecks it sought to escape. The Immanent Trust Protocol (ITP) introduces a post‑consensus architecture for global coordination, abandoning the concept of a global ledger in favor of observer‑relative, edge‑computed trust.</p>
       </div>
     </div>
+
+    <aside id="editions" lang="en" aria-label="Edition and downloads">
+      <strong>English web draft · 20 December 2026</strong>
+      <p>
+        A thank-you for care must never change who gets paid. The revised
+        <a href="#section-7">§7.5</a> withdraws the April proposal to exchange care and payment
+        records with the trust network. <a href="#section-12">§12.4.5</a> now proposes
+        a test with fictional cases. Neither section authorizes a live trial.
+      </p>
+      <p>
+        <a href="/content/papers/en/immanent-trust-protocol/07.md" download="ITP-chapter-7-en.md">Revised chapter 7 (Markdown)</a>
+        · <a href="/resources/whitepapers/immanent-trust-protocol/downloads/itp-whitepaper-en.pdf"
+          download="itp-whitepaper-en.pdf">April 2026 PDF (archive)</a>
+      </p>
+      <p>The archived PDF retains the earlier proposal on page 57.</p>
+    </aside>
 
     {#each sections as section}
       <section id={section.anchorId} class="content-section">
@@ -247,19 +253,18 @@
     background: rgba(96, 165, 250, 0.1);
   }
 
-  .print-icon {
-    width: 1rem;
-    height: 1rem;
+  #editions {
+    scroll-margin-top: 6rem;
+    margin-bottom: 2rem;
+    padding: 1rem 1.25rem;
+    border-left: 3px solid #5eead4;
+    background: #172e3c;
+    color: #e2e8f0;
+    line-height: 1.6;
   }
 
-  @media (max-width: 640px) {
-    .print-text {
-      display: none;
-    }
-    .print-btn {
-      padding: 0.375rem;
-    }
-  }
+  #editions p { margin: 0.4rem 0 0; }
+  #editions a { color: #99f6e4; text-decoration: underline; }
 
   .toc-toggle {
     background: none;
@@ -544,6 +549,7 @@
   }
 
   @media print {
+    #editions, #editions a { color: black; background: white; }
     /* Hide the entire site layout container initially */
     .site-layout {
       display: none !important;

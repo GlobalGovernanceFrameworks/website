@@ -264,11 +264,11 @@ export const developmentEntities: GgfEntity[] = [
       slug: 'regenerative-journeys',
       group: 'humanSocialSystems',
       outline: {
-        version: 'v1.1.1',
-        updated: '2026-08-08',
-        maturity: 'adversarial',
+        version: 'v1.1.2',
+        updated: '2026-12-20',
+        maturity: 'internal',
         standfirst:
-          'Tourism as sacred exchange rather than extraction, with host sovereignty as the first principle — the community sets carrying capacity and can close the door. Version 1.1 commits to net healing and reparations rather than harm minimization, which is what separates it from eco-tourism. It also includes exit protocols, because a tourism framework that cannot describe how a place stops being a destination is not serious about host sovereignty.'
+          'Visitors can learn local rules and pay a host without taking a public oath. Version 1.1.2 separates optional appreciation from purchases and leaves communities free to close a site.'
       }
     }
   },
@@ -598,14 +598,7 @@ export const developmentRelationships: GgfRelationship[] = [
   },
 
   // --- Economic & Financial Integration ---
-  {
-    from: 'framework_regenerative_journeys',
-    to: 'framework_aubi',
-    type: 'INTEGRATES_WITH',
-    description: 'The Journeys framework uses the AUBI system and Love Ledger to implement its Guest Hearts program.',
-    strength: 'Strong',
-    sequenceType: 'Parallel'
-  },
+
   {
     from: 'mechanism_regenerative_tourism_levy',
     to: 'mechanism_gcf',

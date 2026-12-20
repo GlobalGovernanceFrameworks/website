@@ -1,6 +1,13 @@
 {
   "title": "Downloads",
   "metaDescription": "Download PDF resources from the Global Governance Frameworks",
+  "editions": {
+    "notice": "Older PDFs and toolkits may ask people to log care in the Love Ledger. In the revised drafts, gratitude is optional. Nobody has to supply a social record to get paid, receive care or challenge a decision.",
+    "draft": "Read the revised draft in English",
+    "payment": "Read the revised payment rules in English",
+    "en": "Earlier PDF in English",
+    "sv": "Earlier PDF in Swedish"
+  },
   "hero": {
     "title": "Downloads & Resources",
     "subtitle": "Framework documentation and resources in downloadable formats"

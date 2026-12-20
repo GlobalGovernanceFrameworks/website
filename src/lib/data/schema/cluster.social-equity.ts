@@ -55,11 +55,11 @@ export const socialEquityEntities: GgfEntity[] = [
       slug: 'cairn-protocol',
       group: 'socialFabricJustice',
       outline: {
-        version: 'v2.6',
-        updated: '2026-08-02',
-        maturity: 'adversarial',
+        version: 'v2.6.1',
+        updated: '2026-12-20',
+        maturity: 'internal',
         standfirst:
-          'Addiction treated as a relationship between a person, a substance and the conditions around them — with substance sovereignty as the organizing right and Recovery Hubs run by people who have been through it. Version 2.6 funds the whole thing through a levy on the corporations that engineer addictive products, which is both the moral argument and the fiscal one. Its status line still reads Implementation-Ready Draft.'
+          'The Cairn Protocol pairs addiction policy with a companion for organizers. Version 2.6.1 revises the companion so communities can warn others about documented harm, protect sources and correct mistakes as visibly as the original claim.'
       }
     }
   },
@@ -215,7 +215,7 @@ export const socialEquityEntities: GgfEntity[] = [
     geographicScope: 'Global',
     implementationPriority: 'Medium',
     dependencies: ['framework_justice', 'framework_global_health'],
-    enables: ['council_pmc', 'protocol_gmp', 'protocol_crv', 'process_es_migration'],
+    enables: ['council_pmc', 'protocol_crv', 'process_es_migration'],
     ui: {
       path: '/frameworks/migration-and-human-mobility',
       titleKey: 'framework.docs.nav.frameworkTitles.migrationAndHumanMobility',
@@ -465,20 +465,25 @@ export const socialEquityEntities: GgfEntity[] = [
     type: 'LegalProtocol',
     name: 'Global Mobility Passport',
     shortName: 'GMP',
-    description: 'Blockchain-based digital identity for migrants, integrated with the Love Ledger',
+    description: 'Historical universal passport proposal. Migration §1.4 withdraws that model. Services, protection and work rights remain independent of social recognition.',
     tier: 3,
-    status: 'Draft',
+    status: 'Retired',
     primaryDomain: 'Justice',
     geographicScope: 'Global',
-    implementationPriority: 'Medium',
-    dependencies: ['framework_migration', 'platform_love_ledger']
+    implementationPriority: 'Low',
+    dependencies: ['framework_migration'],
+    // The v1.2 substantive edition confirms the v1.1 retirement or narrowing.
+    retired: { by: 'migration-and-human-mobility-v1.2', section: '§1.4', date: '2026-10-29' },
+    establishmentExclusions: [
+      { framework: 'framework_migration', by: 'migration-and-human-mobility-v1.2', section: '§1.4' }
+    ]
   },
   {
     id: 'protocol_crv',
     type: 'LegalProtocol',
     name: 'Climate Resilience Visas',
     shortName: 'CRV',
-    description: 'Legal, temporary relocation rights automatically triggered by IPCC climate thresholds',
+    description: 'Proposed temporary protection pathway. Climate warnings prompt assistance and assessment. A separate competent status decision is required.',
     tier: 3,
     status: 'Draft',
     primaryDomain: 'Justice',
@@ -491,7 +496,7 @@ export const socialEquityEntities: GgfEntity[] = [
     type: 'Process',
     name: 'Ecological Stewardship Migration',
     shortName: 'ES Migration',
-    description: 'Regenerative resettlement programs where migrants contribute to ecosystem restoration in BAZs',
+    description: 'Optional restoration opportunities independent of status, assistance and access to services',
     tier: 3,
     status: 'Pilot',
     primaryDomain: 'Justice',
@@ -698,26 +703,18 @@ export const socialEquityRelationships: GgfRelationship[] = [
   {
     from: 'framework_migration',
     to: 'council_pmc',
-    type: 'ESTABLISHES',
-    description: 'Migration framework establishes Planetary Migration Council as governance body',
+    type: 'INFORMS',
+    description: 'Proposed council subject to separate valid constitution, jurisdiction and review',
     strength: 'Strong',
     frequency: 'Continuous',
     sequenceType: 'Sequential'
   },
-  {
-    from: 'framework_migration',
-    to: 'protocol_gmp',
-    type: 'ESTABLISHES',
-    description: 'Migration framework establishes Global Mobility Passport for migrant identity and rights',
-    strength: 'Strong',
-    frequency: 'Continuous',
-    sequenceType: 'Sequential'
-  },
+
   {
     from: 'framework_migration',
     to: 'protocol_crv',
-    type: 'ESTABLISHES',
-    description: 'Migration framework establishes Climate Resilience Visas for climate displacement',
+    type: 'INFORMS',
+    description: 'Proposed climate mobility pathway. Preserve independently enacted rights and assistance without an automatic status decision.',
     strength: 'Strong',
     frequency: 'Continuous',
     sequenceType: 'Sequential'
@@ -725,8 +722,8 @@ export const socialEquityRelationships: GgfRelationship[] = [
   {
     from: 'framework_migration',
     to: 'process_es_migration',
-    type: 'ESTABLISHES',
-    description: 'Migration framework establishes Ecological Stewardship Migration programs',
+    type: 'INFORMS',
+    description: 'Voluntary ecological stewardship opportunities outside status adjudication',
     strength: 'Strong',
     frequency: 'Regular',
     sequenceType: 'Sequential'
@@ -861,20 +858,12 @@ export const socialEquityRelationships: GgfRelationship[] = [
   },
 
   // === MIGRATION-SPECIFIC INTEGRATIONS ===
-  {
-    from: 'protocol_gmp',
-    to: 'platform_love_ledger',
-    type: 'INTEGRATES_WITH',
-    description: 'Global Mobility Passport records migrant contributions (care work, teaching) into Love Ledger to earn Hearts',
-    strength: 'Strong',
-    frequency: 'Regular',
-    sequenceType: 'Parallel'
-  },
+
   {
     from: 'protocol_crv',
     to: 'process_crisis_command',
-    type: 'IMPLEMENTS',
-    description: 'Climate Resilience Visas are application of Meta-Governance Crisis Command Protocol, triggered by climate emergencies',
+    type: 'INTEGRATES_WITH',
+    description: 'A warning can activate competent assistance and assessment. No relocation status follows from a metric alone.',
     strength: 'Strong',
     frequency: 'Crisis-Only',
     sequenceType: 'Conditional'
@@ -882,8 +871,8 @@ export const socialEquityRelationships: GgfRelationship[] = [
   {
     from: 'process_es_migration',
     to: 'institution_baz',
-    type: 'IMPLEMENTS',
-    description: 'Ecological Stewardship Migration programs implemented within and governed by BAZs',
+    type: 'INTEGRATES_WITH',
+    description: 'Any local stewardship offer needs its own authority, voluntary participation and pay terms',
     strength: 'Strong',
     frequency: 'Regular',
     sequenceType: 'Parallel'
@@ -891,8 +880,8 @@ export const socialEquityRelationships: GgfRelationship[] = [
   {
     from: 'process_es_migration',
     to: 'mechanism_leaves',
-    type: 'REWARDS',
-    description: 'Migrants participating in ecosystem restoration are rewarded with Leaves',
+    type: 'INTEGRATES_WITH',
+    description: 'Independently evidenced restoration may be assessed under a separate instrument. No automatic award and no effect on status or assistance.',
     strength: 'Strong',
     frequency: 'Regular',
     sequenceType: 'Parallel'
@@ -900,8 +889,8 @@ export const socialEquityRelationships: GgfRelationship[] = [
   {
     from: 'framework_migration',
     to: 'framework_justice',
-    type: 'ESCALATES_TO',
-    description: 'Migration framework establishes Migration Justice Tribunals as specialized chambers within Digital Justice Tribunal',
+    type: 'INTEGRATES_WITH',
+    description: 'A proposed migration review chamber would need its own mandate and funding. Protect access to existing remedies regardless of its creation.',
     strength: 'Medium',
     frequency: 'As-Needed',
     sequenceType: 'Conditional'

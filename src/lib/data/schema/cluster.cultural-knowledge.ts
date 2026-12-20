@@ -13,14 +13,9 @@ import type { GgfEntity, GgfRelationship } from './_types';
  *
  * Conventions: see cluster.implementation-os.ts.
  *
- * VERSION MISMATCH — framework_cultural_heritage. The document at
- * `versions/v3.0.md` is Project Tapestry **v2.2**, dated 2025-08-27, and says
- * in its own conclusion that "Version 3.0 of this framework will be developed
- * following the evaluation and integration of lessons learned from the initial
- * BAZ micro-pilots." The schema is publishing a version that has not been
- * written. `updated` is set to the document's real date so the staleness is
- * visible; either the file should be renamed to v2.2.md and the schema pointed
- * at it, or v3.0 needs writing.
+ * The schema and current.md select versions/v2.2.md. Keep the separately
+ * named v.2.2.md in history. Its reparations text differs. No v3.0 file
+ * exists in this revision.
  *
  * TWO TYPE ERRORS FIXED. `primaryDomain: 'Culture'` on the Resonance Protocol
  * and `type: 'REQUIRES'` on the WDIP→Synoptic edge were both outside their
@@ -50,11 +45,10 @@ export const culturalKnowledgeEntities: GgfEntity[] = [
       slug: 'cultural-heritage-preservation',
       outline: {
         version: 'v2.2',
-        // the file's own revision date — see the VERSION MISMATCH note above
         updated: '2025-08-27',
         maturity: 'adversarial',
         standfirst:
-          'Cultural memory treated as infrastructure rather than heritage tourism: who decides what is recorded, who holds the recording, and who may say no. Project Tapestry pays cultural stewardship work through the Hearts economy on the argument that a language dies when nobody can afford to keep speaking it professionally. The published document is the v2.2 draft; v3.0 is waiting on lessons from the first BAZ micro-pilots.'
+          'Who can afford to keep a language alive, and who can say no to a recording? This is the August 2025 draft. Its references to the Love Ledger as a source of funds conflict with the December 2026 payment proposals. Recognition is optional in those proposals. Payment for stewardship gives no permission to record or share knowledge. Funding and permission each need a separate decision.'
       }
     }
   },

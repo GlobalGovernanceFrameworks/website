@@ -1,8 +1,11 @@
 ---
 title: The Core Principles
 section: the-core-principles
+---
 
 # The Core Principles
+
+> **Review draft · 20 December 2026.** All financial illustrations in this workbook depend on the independent terms below. No automatic award, conversion, or use of gratitude to verify earnings follows from an exercise.
 
 *"The principles you live by create the world you live in."* — Blaine Lee
 
@@ -71,7 +74,7 @@ The company has evolved beyond this initial structure to include:
 
 Stakeholder Councils integrate seamlessly with broader Global Governance Framework systems:
 
-**Hearts Currency Generation**: Stakeholder Council participation generates **Hearts** for community representatives, recognizing the care work involved in corporate governance participation.
+**Participation costs.** Fund reasonable expenses and agreed compensation for council work. No reward depends on voting a particular way or accepting public recognition.
 
 **Bioregional Alignment**: As **Bioregional Autonomous Zones (BAZs)** develop, Stakeholder Councils serve as bridges between enterprise governance and bioregional stewardship, with community representatives often serving on both bodies.
 
@@ -198,7 +201,7 @@ Regenerative enterprises don't just avoid harming ecosystems—they actively con
 
 Eco-regeneration requires sophisticated measurement systems that go beyond traditional environmental accounting:
 
-**Leaves Currency Integration**: Companies earn **Leaves** currency through verified ecosystem restoration activities:
+**Ecological work.** Budget restoration independently of any later award. Require actual evidence of change.
 - **1 Leaf = 1 ton CO2 sequestered** through regenerative agriculture or reforestation
 - **1 Leaf = 0.1 hectare habitat restored** with verified biodiversity improvement
 - **1 Leaf = 1,000 gallons water quality improved** through natural treatment systems
@@ -262,7 +265,7 @@ Eco-regeneration creates multiple forms of business value:
 - **Ecosystem services payments**: Carbon credits, biodiversity credits, water quality credits worth $50-500 per hectare annually
 - **Premium product pricing**: 15-40% price premiums for verified regenerative products
 - **New market access**: Growing $150 billion sustainable products market
-- **Leaves currency income**: Additional revenue stream through verified regenerative activities
+- **Finance.** Test viability without currency awards, including the cost of restoration and verification.
 
 **Cost Reduction**:
 - **Resource efficiency**: Circular systems reduce material and energy costs by 20-50%
@@ -307,35 +310,28 @@ The extractive economy has created unprecedented wealth concentration:
 
 The Global Governance Framework's **Hearts and Leaves currency system** creates new mechanisms for recognizing and rewarding value creation:
 
-**Hearts Currency: Recognizing Care Work**
-Hearts reward activities that strengthen social cohesion, community wellbeing, and human flourishing:
+**What enterprises can support**
 
-**How Enterprises Generate Hearts**:
+These activities can have value without generating a payment. Budget for agreed work, protect voluntary time and keep any provider claim separate.
 - **Employee wellbeing programs**: Mental health support, flexible work arrangements, skills development
 - **Community engagement**: Local hiring, supplier partnerships, community event sponsorship
 - **Care work recognition**: Paid family leave, elder care support, community volunteer time
 - **Knowledge sharing**: Training programs, mentorship, educational partnerships
 
-**Hearts Value Mechanism**:
-- **1 Heart = X hours of care work** (rates set annually by the Global Governance Framework's **Fractal Labor Parliament**)
-- **Hearts supplement wages**: Workers earn Hearts for community care activities, mentoring, and wellbeing contributions
-- **Hearts create local purchasing power**: Accepted by local businesses for goods and services, strengthening local economies
-- **Hearts reduce business costs**: Employee Hearts earnings reduce turnover, healthcare costs, and recruitment expenses
+**Hearts and ordinary pay**
 
-**Leaves Currency: Rewarding Ecological Restoration**
-Leaves reward activities that heal and regenerate Earth's living systems:
+- Set wages, care leave and mentoring fees in the appropriate paid agreement. A worker need never collect a testimonial to be paid.
+- Any additional authorized service payment requires a named payer, payee, evidence standard, due date, funded backup and independent correction. Verify worker and provider claims separately. Do not promise a fixed hourly conversion or infer wellbeing from payment.
 
-**How Enterprises Generate Leaves**:
+**Candidate areas for independent ecological assessment**
 - **Carbon sequestration**: Verified soil carbon building, reforestation, regenerative agriculture
 - **Biodiversity restoration**: Habitat creation, species reintroduction, ecosystem rehabilitation
 - **Water quality improvement**: Wetland construction, stream restoration, pollution remediation
 - **Soil health regeneration**: Composting programs, regenerative farming, erosion prevention
 
-**Leaves Value Mechanism**:
-- **1 Leaf = Z tons CO2 sequestered** or **Q hectares ecosystem restored** (rates set by Fractal Labor Parliament)
-- **Leaves provide ecosystem services income**: Companies earn Leaves for verified environmental benefits
-- **Leaves access green markets**: Preferential pricing and partnership opportunities in **Regenerative Trade Zones**
-- **Leaves reduce environmental costs**: Replace traditional carbon offset purchases with internal generation
+**Evidence of ecological change**
+
+Record the ecological claim, relevant time period, uncertainty, additionality and possible displacement. A payment does not establish a restoration outcome. No conversion rate or market preference follows from this workbook.
 
 **Enterprise Implementation Framework**
 
@@ -345,7 +341,7 @@ Leaves reward activities that heal and regenerate Earth's living systems:
 - **Living Wage Foundation**: All workers earn locally-calculated living wages as minimum compensation
 - **Leadership Pay Equity**: Maximum 10:1 ratio between highest and lowest paid workers (including benefits and equity)
 - **Transparent Compensation**: Open-book salary information with clear advancement criteria and pay equity analysis
-- **Hearts Supplementation**: Additional Hearts earnings for community care activities, mentoring, and wellbeing contributions
+- **Care and mentoring.** Pay assigned hours under a funded agreement. Keep voluntary recognition private.
 
 **Community Wealth Building Mechanisms**:
 - **Local Hiring Preferences**: 60%+ of jobs filled by local community members
@@ -377,24 +373,17 @@ The Cooperativa Integral Catalana (CIC) in Spain demonstrates comprehensive alte
 
 **Digital Infrastructure for Value Distribution**
 
-**AUBI Layer 2 Integration**: The **Adaptive Universal Basic Income** system provides infrastructure for Hearts and Leaves distribution:
+**What must the enterprise actually verify?**
 
-**Technical Architecture**:
-- **Blockchain verification**: Immutable records of care work and ecological restoration activities
-- **Smart contract automation**: Automatic distribution of Hearts and Leaves based on verified activities
-- **Inter-currency exchange**: Dynamic conversion between Hearts, Leaves, and traditional currencies
-- **Community governance**: Local councils determine Hearts and Leaves exchange rates and acceptance policies
-
-**Love Ledger Recording**: All value distribution activities recorded on the **Love Ledger** for transparency and verification:
-- **Care work documentation**: Hours spent on community care, mentoring, wellbeing support
-- **Ecological impact verification**: Third-party validation of carbon sequestration, biodiversity restoration, water quality improvement
-- **Community benefit tracking**: Local economic impact, job creation, supplier development
-- **Stakeholder satisfaction monitoring**: Regular surveys and feedback on value distribution fairness
+- **Work.** Use a minimal record agreed in advance, with equivalent offline evidence. Pay wages and undisputed sums on time. Obtain a correction from the responsible operator when records fail.
+- **Provider claims.** Only a separately authorized chartered Community Provider may pursue AUBI Layer 2 under its own rules. Use independent Proof of Care and LMCI-Allocation. Neither individual praise nor a company’s general impact report establishes a claim.
+- **Ecological effects.** Test separately with competent evidence and respect for consent. No automated issue or currency conversion follows.
+- **Voluntary gratitude.** Leave the Love Ledger outside every transaction, audit, work opportunity and payment decision. Never reconstruct participation or its absence from stories, accounts or linked credentials. Validate the complete process with the social system disconnected.
 
 **Financial Integration Strategies**
 
 **Transition Finance Toolkit**:
-- **Regenerative Revenue Bonds**: Debt instruments tied to Hearts and Leaves generation rather than just financial returns
+- **Project finance.** Show how the project would pay staff and meet obligations if an expected award never arrives.
 - **Community Investment Notes**: Direct lending from community members with below-market rates in exchange for local benefits
 - **Ecosystem Services Derivatives**: Financial instruments that hedge ecological restoration activities and provide income stability
 - **Planetary Hedge Fund Participation**: Insurance-like products that provide payouts for climate adaptation when ecological thresholds are crossed
@@ -402,22 +391,22 @@ The Cooperativa Integral Catalana (CIC) in Spain demonstrates comprehensive alte
 **Traditional System Interface**:
 - **Dual Accounting Systems**: Maintain traditional financial accounting while implementing Hearts and Leaves tracking
 - **Regulatory Compliance**: Ensure Hearts and Leaves activities comply with tax, labor, and securities regulations
-- **Investor Communication**: Regular reporting on Hearts and Leaves generation alongside traditional financial metrics
+- **Reporting.** Separate proposed payments, actual receipts and verified effects. Exclude individual recognition records.
 - **Market Integration**: Gradual transition from traditional markets to **Regenerative Trade Zones** that accept alternative currencies
 
 **Implementation Pathway**
 
 **Phase 1: Internal Value Distribution (Months 1-6)**
 - Implement Leadership Pay Equity and transparent compensation systems
-- Launch employee wellbeing programs that generate Hearts for participants
-- Begin community engagement activities that create Hearts earning opportunities
-- Pilot ecological restoration projects that generate Leaves
+- Offer optional wellbeing support without recording personal participation for reward
+- Fund agreements for care work before inviting reliance
+- Test ecological restoration with independently agreed evidence
 
 **Phase 2: Community Integration (Months 6-18)**
 - Establish partnerships with local businesses that accept Hearts currency
 - Create Community Investment Trust funded by percentage of profits
 - Develop local supplier relationships that strengthen Hearts economy
-- Scale ecological restoration to generate significant Leaves income
+- Scale only where staffing, outcomes and funding have been checked
 
 **Phase 3: Regional Network Development (Months 18-36)**
 - Join or establish **Regenerative Trade Zone** with Hearts and Leaves acceptance
@@ -430,7 +419,7 @@ The Cooperativa Integral Catalana (CIC) in Spain demonstrates comprehensive alte
 Equitable value distribution creates compounding benefits:
 
 **Economic Multipliers**:
-- **Local spending increase**: Workers earning Hearts spend more in local economy
+- **Local spending.** Check actual purchasing power and who can redeem a claim
 - **Community investment returns**: Community Investment Trust projects generate ongoing local economic activity
 - **Supplier development**: Local procurement builds ecosystem of regenerative businesses
 - **Innovation acceleration**: Worker ownership and profit-sharing drive creativity and efficiency
@@ -442,8 +431,8 @@ Equitable value distribution creates compounding benefits:
 - **Health improvements**: Reduced inequality and economic stress improve community health indicators
 
 **Ecological Multipliers**:
-- **Ecosystem restoration scale**: Leaves generation creates economic incentives for widespread environmental restoration
-- **Regenerative supply chains**: Hearts and Leaves acceptance encourages suppliers to adopt regenerative practices
+- **Restoration.** Compare ecological outcomes and the cost of verification
+- **Suppliers.** Compare participation with and without a digital account or a currency arrangement
 - **Innovation diffusion**: Open-source sharing of regenerative practices accelerates ecological healing
 - **Policy support**: Successful alternative currency examples influence government policy toward regenerative economics
 
@@ -497,11 +486,11 @@ Regenerative enterprises maintain public dashboards showing:
 - **Water usage and quality**: Consumption, treatment, and watershed health impacts
 - **Biodiversity indicators**: Species counts, habitat quality, and restoration progress
 - **Soil health measures**: Organic matter, biology, and erosion prevention activities
-- **Leaves generation**: Real-time earning of Leaves currency through verified ecological restoration
+- **Ecological work.** Check actual restoration and uncertainty separately from any authorized settlement.
 
 **Social Impact Metrics**:
-- **Worker wellbeing**: Satisfaction surveys, safety incidents, compensation equity, Hearts earnings
-- **Community benefits**: Local hiring rates, supplier diversity, community investment, Hearts distribution
+- **Worker wellbeing.** Review wages, scheduling, accommodations, safety and access to independent challenge. Record gaps even when surveys are silent.
+- **Community benefits.** Examine local access and unmet needs with those affected. Payment volume alone cannot establish benefit.
 - **Customer satisfaction**: Service quality, complaint resolution, product safety
 - **Supply chain standards**: Supplier audits, labor conditions, environmental practices
 
@@ -633,7 +622,7 @@ As regenerative entrepreneur Yvon Chouinard observes: "The more we reveal about 
 
 **The Principle**
 
-Human Flourishing means organizing work and workplace relationships to unlock human potential, creativity, and wellbeing rather than extracting labor value while depleting human capacity. The **Work in Liberation standard** provides certification frameworks for enterprises that create conditions where work becomes a path to personal development, community contribution, and meaningful life rather than mere survival necessity.
+A flourishing workplace gives people room to earn a living, develop skills, speak honestly and go home with time and energy for the rest of life. Work in Liberation helps us examine conditions and power within its scope. It gives this workbook no certification authority.
 
 **Beyond "Employee Satisfaction" to Human Liberation**
 
@@ -648,16 +637,13 @@ Traditional HR approaches focus on managing human resources for corporate produc
 **Traditional Workplace Design**: Minimize labor costs while maintaining adequate performance
 **Human Flourishing Design**: Maximize human potential while maintaining enterprise viability
 
-**The Work in Liberation Certification Framework**
+**A workplace review with workers**
 
-The Global Governance Framework's **Work in Liberation** standard provides comprehensive certification for enterprises that create flourishing workplaces:
+Choose a recent decision about a rota, a pay dispute or an accommodation. Invite a worker representative and someone outside management to follow it from the request through the outcome. Did anyone lose hours or a chance to advance by speaking honestly? What was put right, and when?
 
-**Certification Levels**:
-- **Bronze**: Basic psychological safety and fair compensation
-- **Silver**: Comprehensive wellbeing support and democratic workplace practices
-- **Gold**: Full human flourishing integration with community development and regenerative outcomes
+These questions confer no rating or credential. A separately constituted enterprise programme would need its own rules, independent review and appeal. Never score personal commitment, and do not infer success from a quiet workplace.
 
-**Core Certification Requirements**:
+**Conditions to examine**
 
 **Psychological Safety Foundation**:
 - **Trauma-informed workplace policies** recognizing that many workers carry historical and ongoing trauma from economic insecurity, discrimination, and exploitation
@@ -747,19 +733,9 @@ Buffer, the social media management platform, demonstrates comprehensive Work in
 **Hearts Currency Integration**
 
 **Care Work Recognition**:
-Work in Liberation certified enterprises integrate **Hearts currency** to recognize and reward care activities:
+If a colleague is assigned to mentor a new worker, reserve the time and pay for it under their work agreement. Check that the normal workload falls accordingly. A coworker who provides support privately owes no account of it. Offer paid care leave and accessible civic time without demanding a public story.
 
-**Hearts-Generating Activities**:
-- **Mentorship and training**: Experienced workers earn Hearts for developing new team members
-- **Community care**: Paid time for eldercare, childcare, and community volunteer activities
-- **Peer support**: Hearts for providing emotional support, conflict mediation, and wellness assistance
-- **Knowledge sharing**: Compensation for contributing to open-source projects, teaching, and documentation
-
-**Hearts Value Creation**:
-- **Local economic development**: Hearts earned by workers circulate in local economy, strengthening community businesses
-- **Care economy recognition**: Unpaid care work becomes economically valued and supported
-- **Community resilience**: Hearts system creates mutual aid networks and community support systems
-- **Worker empowerment**: Additional income stream not dependent on traditional employment increases worker bargaining power
+A provider may separately qualify for a funded award under AUBI. No workplace exercise creates that award, replaces wages or connects a person’s social activity to compensation.
 
 **Democratic Workplace Governance Models**
 
@@ -808,8 +784,8 @@ Work in Liberation enterprises serve as nodes in the broader **Community Work Te
 - Begin worker ownership transition planning (ESOP, cooperative conversion, or profit-sharing)
 
 **Phase 3: Community Integration (Months 18-36)**
-- Achieve Work in Liberation certification (Bronze/Silver/Gold level)
-- Integrate Hearts currency system for care work recognition
+- Review working conditions with workers and follow a disputed decision to correction.
+- Check that every agreed payment can be made without social recognition.
 - Establish Community Work Team partnerships and regional collaboration
 - Launch innovation time and entrepreneurial support programs
 
@@ -819,31 +795,9 @@ Work in Liberation enterprises serve as nodes in the broader **Community Work Te
 - Lead bioregional economic development and community resilience initiatives
 - Pioneer new models of work that prioritize human and ecological flourishing
 
-**The Business Case for Human Flourishing**
+**What would change your assessment?**
 
-**Productivity and Innovation**:
-- **Creative output**: Workers in flourishing workplaces produce 31% more innovative solutions
-- **Problem-solving capacity**: Psychological safety increases complex thinking and breakthrough insights
-- **Adaptation speed**: Democratic workplaces adapt 40% faster to market changes and challenges
-- **Quality improvements**: Worker ownership increases attention to quality and customer satisfaction
-
-**Talent Attraction and Retention**:
-- **Recruitment advantage**: 83% of millennials prioritize purpose and values in job selection
-- **Retention rates**: Work in Liberation certified enterprises average 95% retention vs. 69% industry average
-- **Skills development**: Workers in democratic workplaces develop leadership and technical skills 50% faster
-- **Reputation benefits**: Employer brand strength increases application quality and quantity
-
-**Risk Management and Resilience**:
-- **Conflict reduction**: Trauma-informed practices reduce workplace disputes by 60%
-- **Health cost savings**: Comprehensive wellbeing support reduces healthcare costs by 25-40%
-- **Legal protection**: Proactive equity and inclusion policies reduce discrimination litigation risk
-- **Crisis resilience**: Strong workplace communities better handle economic downturns and operational challenges
-
-**Market Performance**:
-- **Customer loyalty**: Companies known for treating workers well enjoy 35% higher customer retention
-- **Brand differentiation**: Human flourishing practices create authentic sustainability messaging that resonates with conscious consumers
-- **Supply chain strength**: Partners prefer working with enterprises that demonstrate human dignity and respect
-- **Investment appeal**: ESG investors increasingly prioritize human capital and workplace practices
+Look for changes in retention, workload, safety and the ability to challenge a decision. Ask whose experience is missing and what else changed over the same period. Someone may stay because leaving is unaffordable. Compare actual routes to remedy, including for contractors. Report uncertainty where the evidence is thin.
 
 ---
 
@@ -977,7 +931,7 @@ Adaptive enterprises embrace intellectual property sharing to accelerate collect
 - **Cooperative development funds**: Investment pools managed by cooperative networks for mutual support
 
 **Alternative Currency Integration**:
-- **Hearts and Leaves revenue streams**: Additional income from care work and ecological restoration activities
+- **Continuity.** Test a delayed or denied provider claim separately from any ecological award. Protect wages in both cases.
 - **Barter and trade networks**: Non-monetary exchange systems for goods and services during currency disruption
 - **Time banking participation**: Service exchange based on time rather than money
 - **Community currency acceptance**: Integration with local exchange systems and alternative monetary networks

@@ -68,7 +68,7 @@ export const visionaryMetaEntities: GgfEntity[] = [
     type: 'Framework',
     name: 'The Millennium Protocol',
     shortName: 'Millennium Protocol',
-    description: 'A supreme Tier 4 constitutional charter for guiding humanity\'s evolution into a responsible, wise, and participatory cosmic civilization over deep time.',
+    description: 'A speculative Tier 4 charter for long-term human responsibility, plural inquiry and care for future beings.',
     tier: 4,
     status: 'Review',
     primaryDomain: 'Governance',
@@ -85,11 +85,11 @@ export const visionaryMetaEntities: GgfEntity[] = [
       emoji: '🌌',
       slug: 'millennium-protocol',
       outline: {
-        version: 'v1.0',
-        updated: '2026-08-03',
-        maturity: 'adversarial',
+        version: 'v1.1',
+        updated: '2026-12-20',
+        maturity: 'internal',
         standfirst:
-          'A constitutional charter written for millennia rather than mandates, on the premise that humanity’s role in cosmic evolution is participatory rather than dominant — and that there may be elders out there whose wisdom exceeds ours. Its own closing line is the honest one: if we are the only ones, let us be worthy of the silence; if we are many, let us arrive with open minds and unbroken hearts. Speculative by construction, and clear about it.'
+          'If we think a thousand years ahead, what do we owe the person who rejects our vision? Version 1.1 keeps cosmic speculation and voluntary ritual while removing pledges and personal scores from the path to work and public responsibility.'
       }
     }
   },

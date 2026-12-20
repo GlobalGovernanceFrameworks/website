@@ -6,7 +6,8 @@
 
 import { error } from '@sveltejs/kit';
 import { get } from 'svelte/store';
-import { locale, loadTranslations } from '$lib/i18n';
+import { browser } from '$app/environment';
+import { locale, loadTranslations, detectLocale } from '$lib/i18n';
 import {
   getOutlineEntry,
   loadOutline,
@@ -43,7 +44,8 @@ export async function loadDocumentPage({ params, url, depends, kind = 'framework
     });
   }
 
-  const currentLocale = get(locale) || 'en';
+  // A direct visit runs before the layout has initialized the locale store.
+  const currentLocale = browser ? detectLocale() : get(locale) || 'en';
 
   try {
     // Both routes use the framework document translation keys.

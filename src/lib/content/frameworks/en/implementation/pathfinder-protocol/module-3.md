@@ -1,6 +1,8 @@
 # Module 3: Equitable Finance (Value Flow)
 *Exploring how value might flow in service of life: from extractive capital to regenerative wealth*
 
+> **Review draft · 20 December 2026.** This chapter explores possibilities. Wages and earned supplements need their own funded agreements. The proposal does not issue currency or promise a personal AUBI bonus.
+
 **In this section:**
 - [An Invitation: What If Money Could Flow Like Nutrients in a Healthy Ecosystem?](#introduction)
 - [Hearts and Leaves: Imagining Currencies That Honor Care and Healing](#hearts-leaves-currency)
@@ -73,7 +75,7 @@ What if there were a currency that recognized the truth that care work is the fo
 
 **Hearts** currency invites us to imagine economic systems that honor this reality.
 
-**How Hearts Might Be Earned:**
+**Which contributions might a community want to support?**
 - The parent caring for children who will become tomorrow's innovators and leaders
 - The elder sharing traditional knowledge with younger community members
 - The neighbor organizing mutual aid during difficult times
@@ -82,11 +84,9 @@ What if there were a currency that recognized the truth that care work is the fo
 - The artist preserving cultural practices that sustain community identity
 
 **How Hearts Might Work:**
-Hearts could be validated by community members who witness and benefit from care work. Rather than top-down systems determining value, communities themselves could recognize and reward the contributions that strengthen their social fabric.
+Imagine paying someone to mentor a new colleague. What proof of time would be enough without asking either of them to describe a private conversation? Fund the agreed work in advance and accept equivalent paper or assisted evidence. Protect pay from delays caused by the enterprise.
 
-This validation might happen through what's called AUBI Layer 2 (a community-governed system within the Adaptive Universal Basic Income framework, part of the Global Governance Framework) where local communities control how care work is recognized and valued.
-
-The value of Hearts might be calibrated to local living wage standards, ensuring that essential care work provides genuine economic security rather than just symbolic recognition.
+Any separate AUBI Layer 2 claim belongs to a qualifying chartered Community Provider under §5.2 of AUBI. Use independent Proof of Care, a named authorized payer and review. A thank-you cannot validate work. The baseline continues unchanged.
 
 **Leaves Currency: Honoring Our Relationship with the Living Earth**
 
@@ -103,17 +103,17 @@ What if there were a currency that recognized that all economic activity depends
 - The innovator developing technologies that eliminate waste and pollution
 
 **How Leaves Might Work:**
-Leaves could be validated through what's called the Love Ledger (a blockchain-based system for verifying ecological restoration within the Global Governance Framework) using scientific measurement of carbon sequestration, biodiversity improvement, soil health enhancement, and other ecological indicators.
+What ecological change can the project support with evidence? Compare outcomes with what might have happened anyway. Record uncertainty, displaced harms and the time needed to see change. Use community-authorized evidence independent of social recognition.
 
 Traditional knowledge keepers and Indigenous communities might oversee validation processes, ensuring that ecological restoration respects cultural protocols and honors relationships with the land.
 
-Leaves could be designed as specialized non-fungible tokens that represent specific, verified contributions to ecological restoration, creating permanent records of healing work.
+Give communities control over what may be retained, corrected or withdrawn. Avoid permanent personal records. No ecological claim by itself authorizes a payment.
 
 **How Enterprises Might Create Conditions for Hearts and Leaves**
 
-Rather than directly generating these currencies themselves, enterprises might create conditions where workers and communities can earn Hearts and Leaves through their activities.
+A firm can provide paid time, childcare and predictable schedules. These choices do not issue currency. Apply the separate provider and payment rules throughout this chapter, including the investment examples.
 
-**Creating Conditions for Hearts Generation:**
+**Creating time for care**
 
 What would it look like for work schedules to accommodate family caregiving and community responsibilities? Some enterprises are exploring flexible time agreements that honor the reality that workers have lives and relationships beyond their jobs.
 
@@ -137,22 +137,22 @@ They provide paid volunteer time for employees to participate in community care 
 
 Their results suggest something powerful: $2 million annually in community investment, 50,000 hours of employee volunteer time supported through paid time off, 95% employee satisfaction with community care benefits and social mission alignment, and measurably stronger communities better able to support member wellbeing.
 
-If this work were happening within a Hearts currency system, these activities might generate Hearts that could circulate throughout the community, creating economic value for care work while strengthening social resilience.
+Imagine the organizing budget is exhausted. Can workers decline further tasks and still receive what they earned? What would volunteers lose by saying no?
 
 **Questions for Reflection:**
 - What care work in your community goes unrecognized and unrewarded by current economic systems?
 - How might your enterprise create conditions where workers and community members could earn recognition for ecological restoration work?
-- What would it mean for business success to be measured partly by the Hearts and Leaves generated through enterprise activities?
+- How could a community tell whether an enterprise delivered the care it promised?
 
 ### 🛠️ **Tools for Exploration:**
 
 **Understanding Hearts and Leaves:**
 - **Care Work Recognition Framework**: Questions for identifying and honoring care work within your enterprise and community
 - **Ecological Restoration Opportunity Assessment**: Methods for discovering how your operations could contribute to ecosystem healing
-- **Community Partnership Exploration**: Approaches for creating conditions where communities can earn Hearts and Leaves through enterprise relationships
+- **Community partnerships.** Compare providers on safe delivery and access, independently of gratitude.
 
 **Starting Your Own Experiments:**
-- **Hearts Pilot Program Design**: Ideas for beginning to recognize and reward care work within your organization
+- **Care pilot.** Follow a claim from the service agreement through to actual receipt and correction.
 - **Leaves Generation Planning**: Starting points for ecological restoration projects that could benefit both planet and community
 - **Currency Integration Exploration**: Ways of thinking about how Hearts and Leaves might integrate with existing compensation and community investment practices
 
@@ -210,13 +210,9 @@ They provide paid time for employees to participate in environmental activism an
 
 Their results suggest something remarkable: 95% employee satisfaction with compensation and benefit packages, 85% employee retention compared to 60% industry average, and measurable community impact through $10 million in environmental grants funded through transparent profit-sharing.
 
-**Integrating Hearts into Compensation**
+**Who pays for the time?**
 
-What if part of compensation could be paid in Hearts currency for community care and cultural contributions? This might look like:
-- Additional Hearts compensation for employees who provide community care outside work hours
-- Recognition bonuses in Hearts for employees who participate in social justice organizing
-- Hearts compensation for employees who contribute to language preservation, traditional knowledge, and cultural practices
-- Skills-sharing Hearts for employees who teach and mentor others in the community
+If organizing, translation, mentoring or cultural advice is commissioned, agree the scope, rate, authority and pay date before asking. Pay the agreed work even if a proposal is rejected. Offer paid civic time on equal terms. Employees who keep their lives private need no substitute display of virtue. Keep political participation, gratitude, stories and off-duty care outside compensation and advancement.
 
 **Questions for Reflection:**
 - What would true economic partnership look like in your organization?
@@ -230,10 +226,11 @@ What if part of compensation could be paid in Hearts currency for community care
 - **Pay Equity Assessment**: Framework for evaluating and implementing fair compensation ratios
 - **Transparent Compensation Planning**: Approaches for moving toward open-book compensation with worker input
 
-**Hearts Integration:**
-- **Community Care Recognition System**: Methods for recognizing and rewarding care work, activism, and community development through compensation
-- **Performance-Based Hearts Design**: Ideas for integrating Hearts currency into compensation and bonus structures
-- **Skills-Sharing Compensation**: Frameworks for rewarding employee contributions to community education and capacity building
+**Checking compensation**
+
+- Can a new colleague with no public history collect ordinary pay, expenses and any earned supplement on time?
+- Is a separately contracted provider paid without transferring the risk of a failed redemption to its staff?
+- Can a worker challenge an error while the system for voluntary recognition is disconnected?
 
 ---
 
@@ -265,7 +262,7 @@ How might enterprises prioritize employment for community members while building
 - Local hiring preferences, especially for people from marginalized backgrounds
 - Skills development programs that build community capacity while meeting enterprise workforce needs
 - Support for the creation of worker cooperatives and community-owned businesses
-- Hearts compensation for workers who participate in peer education and community capacity building
+- Agree ordinary pay for assigned peer education and capacity building
 
 **Pathway 3: Community-Controlled Financial Institutions**
 
@@ -325,7 +322,7 @@ Employees become owners through sweat equity and profit-sharing arrangements. Pr
 
 Their results suggest something powerful: 300+ worker-owners across the cooperative network with living wage employment, $5 million annually in local procurement from anchor institutions, 85% of enterprise revenue remaining in local community compared to 15% for chain businesses, and successful replication in 30+ cities across the United States.
 
-If this work were happening within a Hearts and Leaves system, the childcare cooperative could earn Hearts for providing community childcare services, the greenhouse could earn Leaves for soil building and urban agriculture contributions, worker-owners could earn Hearts for teaching cooperative development skills to other communities, and the solar cooperative could earn Leaves for carbon emissions reduction and clean energy generation.
+A childcare cooperative might have a separate provider agreement. A parent needs a place even while a claim is being examined. Identify who pays the staff and provides relief if settlement fails.
 
 **Questions for Reflection:**
 - Which of these five pathways might be most relevant for your enterprise and community context?
@@ -484,11 +481,9 @@ What if business investments could work like forests—becoming more valuable ov
 
 How might we measure the increasing value of living assets? Hearts and Leaves currencies offer new possibilities:
 
-**Hearts-Based Social Asset Valuation:**
-- Growing value of enterprise's ability to generate Hearts through care work and community support
-- Increasing value of contributions to language revitalization and traditional knowledge transmission
-- Expanding value of capacity to support community organizing and advocacy
-- Developing value of educational and mentorship programs that build community skills
+**Social capacity and its limits**
+
+Examine funded care places, available staff and time set aside for learning. Keep personal relationships, cultural knowledge and participation in organizing out of enterprise collateral, credit scoring and personal valuations. Discuss the value and limits of each measure with the people involved.
 
 **Leaves-Based Ecological Asset Valuation:**
 - Increasing value of enterprise's forests, grasslands, and soil carbon storage over time
@@ -558,7 +553,7 @@ Imagine a different approach: enterprises contributing to a collective fund base
 **Impact-Based Contributions:**
 Enterprises might contribute to the fund based on their ecological and social impact profiles. Those with higher carbon emissions, greater biodiversity impact, and more resource consumption might pay higher premiums, while those demonstrating measurable ecological and social restoration might receive credits.
 
-Hearts and Leaves currencies could be accepted for premium payments, recognizing enterprises generating social and ecological value through their operations.
+Any separate premium agreement needs independent authorization, funding and an ordinary settlement route. Holding an award or a social connection supplies no evidence of risk.
 
 **Collective Risk Pooling:**
 Enterprise contributions could be pooled to provide mutual support during climate and social disruptions. This might include immediate assistance for enterprises facing climate disasters, support for communities experiencing social unrest, funding for enterprises and communities transitioning away from extractive industries, and assistance conditioned on implementing regenerative practices during recovery.
@@ -590,15 +585,11 @@ If a Planetary Hedge Fund had existed, it might have enabled:
 
 The crisis response catalyzed community-owned solar installation and energy independence, strengthened neighborhood networks and mutual aid capacity for future emergencies, collective advocacy for climate policy and just transition funding, and support for enterprises transitioning to climate-resilient and community-beneficial business models.
 
-**Integrating Hearts and Leaves with Planetary Risk Management**
+**What happens when the whole payment system goes down?**
 
-How might regenerative currencies enhance collective risk management?
+A neighbourhood needs help tonight. Compare an established association with a new one whose members have no public connections. Evaluate immediate needs and safe delivery on equivalent evidence. Keep emergency help independent of currency holdings, reputation, advocacy and past participation. Fund paid care directly and check receipt.
 
-**Hearts Integration:**
-Communities facing social disruption could receive Hearts to support mutual aid, care work, and community organizing during crisis periods. Enterprises contributing to social stability through fair wages and community investment might earn credits reducing their fund contributions.
-
-**Leaves Integration:**
-Communities and enterprises implementing ecological restoration could earn Leaves that contribute to fund premium reductions. Crisis recovery funding could prioritize projects that generate Leaves through ecosystem restoration and climate resilience building.
+Assess any proposed risk pool under its own authority. Require evidence about actual hazards and protective measures before considering terms. Never price access or rank recovery by recognition, contribution history or currency generation.
 
 **Prevention Through Regeneration:**
 Rather than just managing risks after they occur, the fund could invest in regenerative activities that prevent risks from developing. This might include funding regenerative agriculture that builds soil health and climate resilience, supporting renewable energy cooperatives that reduce community dependence on fossil fuels, investing in ecosystem restoration that provides natural disaster protection, and supporting community resilience initiatives that prevent social instability.
@@ -645,9 +636,7 @@ Establishing baseline metrics for community wealth building and ecological impac
 **Starting with What Feels Possible:**
 Rather than trying to transform everything at once, what becomes possible when enterprises begin with pilot programs that feel manageable and exciting?
 
-Some have found success with implementing thriving wage standards with transparent methodology, experimenting with 10:1 pay ratios with transparent reporting, or launching Hearts bonus programs providing recognition for employee community care activities.
-
-Others begin with increasing local procurement by 25% within the first year, launching community investment funds dedicating a percentage of annual profits to community development, or starting Hearts distribution programs with local community organizations.
+Try a transparent wage standard, paid mentoring or a local procurement agreement. Review who can participate without an account, how delays affect household budgets and how workers can obtain corrections before expanding.
 
 **Building Living Assets:**
 Simultaneously, many enterprises discover opportunities to begin developing living assets—comprehensive inventory of ecological, social, and infrastructure assets with regenerative potential, implementation of first ecosystem restoration projects generating Leaves currency, installation of renewable energy systems, or launch of zero-waste and circular design initiatives.
@@ -655,7 +644,7 @@ Simultaneously, many enterprises discover opportunities to begin developing livi
 **Integration and Deeper Commitment (Months 19-36)**
 
 **Full Currency Integration:**
-As pilot programs demonstrate success, some enterprises move toward full implementation of Hearts and Leaves currencies for internal and external transactions, integration with suppliers and community partners, opportunities for customers to earn and spend Hearts and Leaves, and participation in regional currency networks.
+Any wider use of optional settlement must keep a usable ordinary alternative. Test supply, liquidity and redemption without using participation or social standing to rank customers or workers.
 
 **Community Wealth Building Expansion:**
 This often includes support for formation of worker or supplier cooperatives, investment in community land trusts or Indigenous land sovereignty, worker and community representation on enterprise boards, and participation in bioregional regenerative enterprise networks.
@@ -706,11 +695,9 @@ How might enterprise finance transformation connect with and contribute to the l
 
 How might enterprises participate in global regenerative currency systems?
 
-Through the **Inter-Currency Translation Layer** (a system within the Global Governance Framework that enables value exchange between different currencies), enterprises can participate in global Hearts and Leaves circulation while maintaining local roots and relationships.
+Any settlement mechanism needs a separate mandate, funding, acceptance terms and a remedy when payment fails. Publish the evidence, amount, payer, payee, deadline and funded alternative before making an offer.
 
-Enterprise activities could be logged in the global **Love Ledger** (a blockchain system for verifying care work and ecological restoration), contributing to verification of care work and ecological restoration while supporting **Adaptive Universal Basic Income** (AUBI, a GGF system for providing economic security while supporting planetary wellbeing) through Hearts and Leaves generation.
-
-This connection enables enterprises to contribute to global commons funding while building local community wealth and ecological health.
+Can the enterprise settle every valid claim with the Love Ledger disconnected? Check equivalent paper and digital submissions, then test a failed transfer. Keep recognition, absence, narrative and social reputation outside certification, allocation, timing and audit. Trace actual receipt and preserve independent correction.
 
 **Financial Systems Framework Alignment**
 
@@ -744,7 +731,7 @@ How might enterprise finance transformation support global cooperation on planet
 
 How might enterprises contribute to governance of global regenerative economic systems?
 
-**Social Resilience Council Integration:** Enterprise participation in governance of global regenerative economy through representation on councils managing Hearts currency supply, stakeholder coordination across multiple levels, and ethical oversight ensuring alignment with Right Relationship principles.
+**Monetary governance.** An enterprise can submit questions to a properly constituted body. This workbook allocates no seat, supply power or authority over payment decisions.
 
 **Crisis Response Coordination:** Enterprise participation in crisis response protocols during economic or ecological emergencies, emergency resource coordination and mutual aid systems, regenerative recovery planning following crises, and adaptive governance responding to changing conditions.
 
@@ -789,7 +776,7 @@ Through their Regenerative Organic Alliance, they support regenerative agricultu
 **Results and Potential for Hearts/Leaves Integration:**
 Their approach generates $10 million annually in environmental grants and activism support, 95% employee engagement in environmental and social mission, supply chain transformation with 100+ suppliers implementing regenerative practices, and successful policy advocacy for environmental protection.
 
-If this work were happening within a Hearts and Leaves system, employee community organizing and activism could earn Hearts currency, supply chain regenerative agriculture and ecosystem restoration could generate Leaves, employee expertise shared with organizations could earn Hearts for community education, and material innovations reducing environmental impact could generate Leaves for ecological benefit.
+A paid assignment needs a funded agreement. A colleague who declines a campaign keeps the same eligibility for work, pay and advancement. No personal currency award follows from organizing.
 
 **Questions for Reflection:**
 - How might your enterprise begin integrating environmental giving and activism support into core financial practices?
@@ -819,7 +806,7 @@ Worker-owners receive comprehensive training in cooperative principles, business
 **Community Impact and Hearts/Leaves Potential:**
 Their approach has created 300+ worker-owners across the cooperative network with living wage employment and ownership stakes, $5 million annually in local procurement from anchor institutions, 85% of revenue remaining in local community compared to 15% for chain businesses, and successful replication in 30+ cities across the United States.
 
-If this work were integrated with Hearts and Leaves currencies, the childcare cooperative could earn Hearts for providing community childcare services, Green City Growers could earn Leaves for soil building and urban agriculture contributions, worker-owners could earn Hearts for teaching cooperative development skills to other communities, and Ohio Cooperative Solar could earn Leaves for carbon emissions reduction and clean energy generation.
+A childcare cooperative would need separate authorization, evidence and funding for a provider claim. Pay staff and arrange relief independently of the outcome.
 
 **Questions for Reflection:**
 - What would worker ownership look like in your enterprise or industry context?

@@ -1,6 +1,8 @@
 # Module 0: Digital Foundations
 *Exploring technology as sacred tool: how our digital creations can serve wisdom and healing*
 
+> **Review draft · 20 December 2026.** The two examples below illustrate how to interpret reports of discrimination. A complaint count cannot establish the safety of a system.
+
 **In this section:**
 - [An Invitation: Technology as Sacred Relationship](#introduction)
 - [The Great Choice: Symbiosis or Extraction?](#digital-dilemma)
@@ -278,15 +280,11 @@ The sacred override isn't a technical protocol to be implemented, but a deep, un
 
 **Worker and Community Veto:** Employees and community members can challenge AI decisions affecting their working conditions, living conditions, or community resources, with authority to require human alternatives.
 
-**A Story of Sacred Override in Practice**
+**A fictional exercise in human override**
 
-Cooperative Home Care, a worker-owned healthcare cooperative, demonstrates what sacred override might look like in daily practice.
+A worker-owned care cooperative lets software suggest shifts. A carer sees that the proposed rota leaves a person waiting alone during a difficult change of staff. A coordinator can fund overlap, a client can request another worker and a carer can challenge an unsafe assignment without losing paid hours. Keep a direct route open when the software fails.
 
-They use AI to help optimize caregiver schedules and identify client needs, but every algorithmic recommendation is reviewed by humans who understand the relationships involved. Care coordinators ensure that scheduling serves not just efficiency but the continuity of relationships between caregivers and clients. Licensed healthcare professionals review all care plan recommendations with clients and families participating in decisions, using AI input as information rather than authority.
-
-Most importantly, their worker democracy means that caregivers themselves can modify or reject AI recommendations that don't serve their clients' wellbeing or their own dignity as care workers. The technology serves the humans, not the reverse.
-
-Their results include 95% client satisfaction with human-AI partnership versus 72% for AI-only systems, 40% improvement in caregiver job satisfaction due to meaningful human involvement in decision-making, and zero discrimination complaints due to comprehensive human oversight and community accountability.
+Imagine that the cooperative receives no discrimination complaints in a quarter. Can a caregiver challenge a decision confidentially, in their own language, without losing a shift? Test the route with fictional cases and seek independent accounts by invitation. Keep the outcome open if some people could never reach the channel.
 
 **The Sacred Dimension of Override Authority**
 
@@ -369,7 +367,7 @@ Enterprises that have sustained conscious technology practices often find themse
 
 **Integration with Regenerative Economy:**
 
-Advanced practitioners often integrate their technology with broader regenerative economic systems, including participating in Hearts and Leaves currency generation through community care and ecological restoration, supporting Regenerative Trade Zone development through transparent supply chain technology, contributing to bioregional governance through democratic technology platforms, and using technology to support Indigenous sovereignty and traditional knowledge protection.
+Technology can help a service follow an invoice to actual receipt and document ecological change. Provide equivalent offline access. Keep personal recognition separate from economic decisions at every step.
 
 ### 🛠️ **Tools for Exploration:**
 
@@ -422,13 +420,11 @@ How might **Work in Liberation** (Global Governance Framework standard ensuring 
 
 How might conscious technology support **Hearts and Leaves** economies (Global Governance Framework currencies recognizing care work and ecological restoration)?
 
-**Care Work Recognition:** AI systems that identify and reward community care activities with Hearts currency, valuing relationship alongside productivity.
+**Care work.** Help workers submit and correct the minimum evidence needed to receive agreed pay. Never infer care, deservingness or fraud from a social network. Only an independently authorized provider can make a separate Layer 2 claim.
 
-**Ecological Restoration Optimization:** Algorithms that identify opportunities for Leaves generation through ecosystem restoration, making healing profitable.
+**Ecological restoration.** Check actual changes against agreed evidence. A model can suggest questions. It cannot issue an award.
 
-**Community Wealth Building:** AI recommendations that strengthen local economies and Hearts circulation rather than extracting wealth to distant shareholders.
-
-**Regenerative Supply Chain Optimization:** Systems that prioritize suppliers generating Hearts and Leaves through ethical practices and community benefit.
+**Suppliers.** Compare delivery, safety and fair terms. No preference follows from an account, shared endorsements, currency volume or a high position in a network. Keep independent review accessible.
 
 **Gaian Trade Framework Coordination**
 
@@ -447,7 +443,7 @@ How might conscious technology enable participation in **Regenerative Trade Zone
 **GGF System Integration:**
 - **Aurora Accord Technology Alignment**: Framework for ensuring AI development serves community sovereignty rather than corporate surveillance
 - **Work in Liberation Through Technology**: Methods for using conscious technology to enhance rather than undermine human dignity and meaningful work
-- **Hearts and Leaves Technology Integration**: Approaches for creating technology that generates regenerative currencies through community care and ecological restoration
+- **Payment systems.** Disconnect recognition systems and cached scores. A legitimate claim must still reach a decision and settlement on the same terms.
 
 **Regenerative Economy Technology:**
 - **Digital Product Passport Consciousness**: Tools for creating transparent supply chain tracking that serves justice rather than just efficiency
@@ -456,110 +452,48 @@ How might conscious technology enable participation in **Regenerative Trade Zone
 
 ---
 
-## <a id="case-studies"></a>Stories from the Field
+## <a id="case-studies"></a>Three fictional technology decisions
 
-Here are three inspiring examples of enterprises that have created technology as sacred tool rather than weapon of extraction:
+The examples pose questions for a field test. None reports a company result.
 
-**Patagonia's Regenerative Supply Chain AI**
+**A garment supplier loses a contract**
 
-Patagonia demonstrates how artificial intelligence can serve environmental justice and worker dignity when designed from regenerative consciousness rather than extractive efficiency.
+A buying system prefers suppliers with a dense network of endorsements. A new cooperative has the same delivery record as a familiar firm and receives no offer. Remove all links to social recognition, including old summaries. Ask the buyer to rerun the decision on relevant evidence before the order closes. Check whether the time and cost of challenging the result are also equal.
 
-**Their Approach to Conscious AI Governance:**
+The cooperative then finds an unsafe shift pattern. Could a worker report it privately, keep their wages and obtain a response before the next shift? Compare every promised alternative with a person actually reachable.
 
-Instead of letting technical teams design AI systems in isolation, Patagonia has created what they call "mission-centered technology development." Their quarterly AI ethics reviews include labor advocates, environmental justice organizations, and supplier community representatives alongside technical teams.
+**How would you assess the results?**
 
-Community impact assessments examine not just efficiency outcomes but effects on manufacturing workers and local communities. Indigenous data sovereignty protocols protect traditional knowledge in product development and marketing. Most importantly, their technology serves their environmental mission rather than undermining it through surveillance or exploitation.
-
-**Their Justice-Centered AI Applications:**
-
-**Supply Chain Partnership AI:** Rather than using algorithms to squeeze suppliers for lower costs, Patagonia's systems prioritize suppliers with strong labor standards and environmental practices, even when they cost more. The AI helps identify opportunities for supplier development and community benefit rather than just efficiency optimization.
-
-**Worker-Centered Safety Monitoring:** Instead of surveillance systems that monitor workers for productivity, they use technology to identify potential safety hazards in manufacturing facilities. Crucially, workers control data about themselves and can opt out of monitoring systems, with union oversight ensuring technology serves worker wellbeing.
-
-**Community-Responsive Customer Service:** Their customer service AI escalates complex issues to humans who can provide the care and creativity that algorithms cannot. The system includes multi-language support and accessibility accommodations, ensuring technology serves all customers rather than just the most profitable ones.
-
-**Their Remarkable Results:**
-
-40% improvement in supplier diversity through algorithmic bias detection and correction, with technology helping identify community-rooted suppliers rather than just global efficiency. 85% of workers report feeling comfortable with AI safety monitoring due to privacy protections and democratic oversight.
-
-92% customer satisfaction with AI-human hybrid support system that prioritizes care over speed. Most importantly, regular public reporting on AI performance builds stakeholder confidence and accountability, proving that conscious technology serves rather than threatens authentic mission.
+In this exercise, complaints fall after a new service opens. Did problems fall, or is it harder to reach a human? Ask an independent reviewer to test access, waits, privacy and correction. Compare what happens when nobody answers a survey. Do not reward either direction of reporting. Name who will investigate an unknown result and set a date before the next renewal.
 
 **Questions for Reflection:**
 - How might your technology serve your mission rather than undermining it through extractive practices?
 - What would it mean to include community voices in technology design rather than just technical teams?
 - How could AI systems strengthen rather than weaken relationships with workers, suppliers, and communities?
 
-**Cooperative Jackson's Community-Controlled Technology**
+**A cooperative opens a new reporting channel**
 
-Cooperative Jackson, a network of worker cooperatives in Jackson, Mississippi, demonstrates what becomes possible when communities control technology rather than being controlled by it.
+A group of neighbourhood cooperatives shares dispatch and purchasing tools. Workers can now speak to an independent reviewer outside their team. Someone who could never use an online form can reach the same person offline. The cooperative must still test the route for language barriers, late shifts and small teams where a published detail might reveal a name.
 
-**Their Vision of Technology Sovereignty:**
-
-Rather than adopting corporate technology that extracts data and concentrates power, Cooperative Jackson has developed what they call "community-controlled technology"—digital systems owned and governed by the communities they serve.
-
-Neighborhood assemblies have final authority over technology implementation affecting community members. Worker cooperative governance ensures AI systems serve worker-owners rather than external shareholders. Youth technology councils provide oversight of systems affecting educational and economic opportunities, ensuring technology serves next-generation wellbeing.
-
-**Their Regenerative Technology Applications:**
-
-**Urban Agriculture Partnership:** AI systems help optimize community farming for nutrition, soil health, and economic benefit rather than just yield maximization. The technology considers community food preferences, soil restoration goals, and local economic circulation.
-
-**Cooperative Network Coordination:** Algorithms strengthen connections between worker cooperatives and maximize community wealth circulation rather than individual profit optimization. The technology helps identify opportunities for mutual aid, shared resources, and collective purchasing.
-
-**Community Resilience Planning:** Predictive systems help neighborhoods prepare for climate impacts and economic disruption through collective intelligence rather than individual preparedness. The technology supports democratic planning processes and community-controlled resources.
-
-**Their Democratic Technology Governance:**
-
-All major technology decisions require approval from affected cooperative members and community assemblies. Racial equity monitoring ensures AI systems reduce rather than perpetuate racial disparities. Economic justice optimization means AI systems explicitly prioritize community wealth building and worker ownership expansion.
-
-**Their Transformative Results:**
-
-60% increase in local economic circulation through AI optimization that keeps wealth within the cooperative network rather than extracting it to distant corporations. 45% improvement in food security through AI-optimized urban agriculture and community food distribution.
-
-80% community approval rating for AI systems due to democratic governance and community control, proving that people trust technology when they control it. Zero discrimination complaints due to comprehensive community oversight and racial equity monitoring.
+Suppose complaints rise after workers gain an independent way to report harm. Check access, recurrence, resolution and retaliation separately. Where evidence conflicts, say what remains uncertain. Never reward a quiet inbox or penalize people for reporting. These examples do not establish a causal effect of oversight.
 
 **Questions for Reflection:**
 - What would community-controlled technology look like in your context?
 - How might democratic governance change the design and impact of AI systems?
 - What becomes possible when technology serves community wealth building rather than wealth extraction?
 
-**Interface Inc.'s Regenerative Manufacturing Partnership**
+**A factory changes its production schedule**
 
-Interface Inc. demonstrates how technology can become a partner in healing rather than a tool of extraction when designed to serve ecosystem health alongside operational efficiency.
+A planning tool suggests moving noisy work to the night shift to use less energy. The figures omit a childcare gap and the effect on nearby homes. A worker objects, a neighbour declines to identify their household and the manager needs an answer by tomorrow.
 
-**Their Approach to Symbiotic Technology:**
-
-Interface has moved beyond using technology just for operational optimization to creating what they call "regenerative digital partnerships"—AI systems designed to help them discover the sweet spots where business success and ecological healing reinforce each other.
-
-Their multi-stakeholder technology oversight includes manufacturing workers, environmental scientists, community representatives, and Indigenous knowledge keepers alongside technical teams. Quarterly bias audits ensure AI systems don't discriminate against communities of color, women, or disabled workers. Environmental justice review examines all AI decisions affecting air quality, water resources, or ecosystem health.
-
-**Their Breakthrough AI Applications:**
-
-**Carbon-Negative Manufacturing Partnership:** Interface has developed AI systems that optimize production processes to sequester more carbon than they emit. Rather than just minimizing emissions, their algorithms actively seek opportunities for carbon capture and ecosystem restoration. The technology considers not just operational efficiency but how manufacturing decisions can contribute to healing the atmosphere.
-
-**Worker-Ecosystem Harmony Optimization:** Their most innovative breakthrough comes from AI systems that improve both employee wellbeing and environmental impact simultaneously. Natural lighting optimization maximizes daylight for worker health while reducing energy consumption. Air quality management maintains excellent indoor environments while minimizing environmental impact. Ergonomic-efficiency balance ensures worker comfort and productivity grow together.
-
-**Community Economic Integration:** Perhaps most remarkably, Interface's AI systems actively strengthen local supplier relationships and community economic health. Rather than optimizing purely for cost, their algorithms identify opportunities to help local suppliers meet Interface's regenerative standards, creating community wealth while building supply chain resilience.
-
-**Sacred Override in Daily Practice:**
-
-**Worker Safety Authority:** Employees can override AI production recommendations that might compromise safety or wellbeing, with their wisdom taking precedence over algorithmic efficiency.
-
-**Community Environmental Veto:** Local communities can require human review of AI decisions affecting local environmental conditions, ensuring community sovereignty over their living environments.
-
-**Indigenous Sovereignty Protection:** AI systems cannot override Indigenous community authority over traditional territories or knowledge, recognizing that some decisions require traditional wisdom that algorithms cannot access.
-
-**Their Extraordinary Results:**
-
-Carbon negative operations achieved through AI optimization that prioritizes ecosystem restoration alongside production efficiency, proving that healing the planet can be profitable. 50% improvement in worker engagement through AI systems designed to enhance rather than replace human creativity and decision-making.
-
-30% increase in local supplier relationships through AI optimization that values community economic health alongside cost and quality. Most significantly, Interface has become an industry leader in regenerative AI implementation, sharing their framework through open-source commons to accelerate transformation across manufacturing.
+Examine the changes to exposure, hours, income and care obligations before proceeding. Can affected people challenge the assumptions privately? Who has authority to prevent the next unsafe shift? Test whether the employer can pay for a safer plan even if a projected saving disappears.
 
 **Questions for Reflection:**
 - How might manufacturing technology serve ecological healing rather than just minimizing harm?
 - What becomes possible when AI systems are designed to enhance rather than replace human creativity?
 - How could your industry discover the sweet spots where efficiency and regeneration reinforce each other?
 
-These stories demonstrate that conscious technology creates competitive advantages while serving justice, community flourishing, and ecological restoration. Technology becomes a tool for regeneration rather than extraction when it operates under democratic oversight with genuine commitment to human dignity and planetary wellbeing.
+These exercises leave open whether the change helped. Check what happened to the person who could least afford a delay, including anyone who never appeared in the reporting system.
 
 ### 🛠️ **Tools for Exploration:**
 
@@ -631,7 +565,7 @@ Enterprises that have sustained conscious technology practices often find themse
 
 **Integration with Regenerative Economy:**
 
-Advanced practitioners often integrate their technology with broader regenerative economic systems, including participating in Hearts and Leaves currency generation through community care and ecological restoration, supporting Regenerative Trade Zone development through transparent supply chain technology, contributing to bioregional governance through democratic technology platforms, and using technology to support Indigenous sovereignty and traditional knowledge protection.
+Technology can help a service follow an invoice to actual receipt and document ecological change. Provide equivalent offline access. Keep personal recognition separate from economic decisions at every step.
 
 **Questions for Deep Reflection:**
 - What would it mean to approach technological change as a spiritual and ethical practice rather than just a technical project?
@@ -689,13 +623,11 @@ How might **Work in Liberation** guide conscious technology toward supporting ra
 
 How might conscious technology support **Hearts and Leaves** economies that recognize care work and ecological restoration as forms of wealth creation?
 
-**Care Work Recognition:** AI systems that identify and reward community care activities with Hearts currency, valuing relationship and healing alongside productivity and efficiency.
+**Care work.** Help workers submit and correct the minimum evidence needed to receive agreed pay. Never infer care, deservingness or fraud from a social network. Only an independently authorized provider can make a separate Layer 2 claim.
 
-**Ecological Restoration Optimization:** Algorithms that identify opportunities for Leaves generation through ecosystem restoration, making healing the planet profitable rather than just minimizing harm.
+**Ecological restoration.** Check actual changes against agreed evidence. A model can suggest questions. It cannot issue an award.
 
-**Community Wealth Building:** AI recommendations that strengthen local economies and Hearts circulation rather than extracting wealth to distant shareholders, using technology to support rather than undermine community resilience.
-
-**Regenerative Supply Chain Optimization:** Systems that prioritize suppliers generating Hearts and Leaves through ethical practices and community benefit, creating incentives for businesses to serve life rather than just profit.
+**Suppliers.** Compare delivery, safety and fair terms. No preference follows from an account, shared endorsements, currency volume or a high position in a network. Keep independent review accessible.
 
 **Gaian Trade: Technology for Bioregional Healing**
 
@@ -719,7 +651,7 @@ How might conscious technology enable participation in **Regenerative Trade Zone
 **GGF System Integration:**
 - **Aurora Accord Technology Alignment**: Framework for ensuring AI development serves community sovereignty rather than corporate surveillance
 - **Work in Liberation Through Technology**: Methods for using conscious technology to enhance rather than undermine human dignity and meaningful work
-- **Hearts and Leaves Technology Integration**: Approaches for creating technology that generates regenerative currencies through community care and ecological restoration
+- **Payment systems.** Disconnect recognition systems and cached scores. A legitimate claim must still reach a decision and settlement on the same terms.
 
 **Regenerative Economy Technology:**
 - **Digital Product Passport Consciousness**: Tools for creating transparent supply chain tracking that serves justice rather than just efficiency

@@ -126,11 +126,11 @@ export const humanFlourishingEntities: GgfEntity[] = [
       slug: 'cognitive-sovereignty-accord',
       group: 'humanSocialSystems',
       outline: {
-        version: 'v2.1',
-        updated: '2026-08-02',
-        maturity: 'adversarial',
+        version: 'v2.1.1',
+        updated: '2026-12-20',
+        maturity: 'internal',
         standfirst:
-          'Governance for technologies that operate on consciousness itself — psychedelics, neuro-technology, engineered digital environments — where the thing being altered is the same faculty that would notice the alteration. The Accord\'s answer is procedural: an Earth Council red line that can put a technology off-limits outright, plus consent rules that do not assume a person can meaningfully consent while already inside the experience.'
+          'A community can collect payment for authorized uses of its knowledge without exposing its members. Version 2.1.1 separates consent from payment and requires confirmation that funds actually arrived.'
       }
     }
   },
@@ -222,11 +222,11 @@ export const humanFlourishingEntities: GgfEntity[] = [
       slug: 'prometheus-protocol',
       group: 'planetaryHealthResilience',
       outline: {
-        version: 'v8.1',
-        updated: '2026-08-03',
-        maturity: 'adversarial',
+        version: 'v8.1.1',
+        updated: '2026-12-20',
+        maturity: 'internal',
         standfirst:
-          'Medicine as a commons: patents, data and manufacturing know-how held in a stewardship trust, with a Global South-first network of community-owned production facilities. The argument is that pharmaceutical scarcity is largely manufactured, and that the institutions which manufacture it are not going to be reformed by asking. Still carries an Implementation-Ready label its evidence does not support.'
+          'A purchasing coalition can negotiate wider access to medicines only if it can protect the next delivery. Version 8.1.1 asks who verifies a replacement, authorizes a temporary purchase and remains responsible for shortages.'
       }
     }
   },
@@ -249,11 +249,11 @@ export const humanFlourishingEntities: GgfEntity[] = [
       emoji: '🔬',
       slug: 'discovery-commons',
       outline: {
-        version: 'v1.1.1',
-        updated: '2026-08-08',
-        maturity: 'adversarial',
+        version: 'v1.2',
+        updated: '2026-12-20',
+        maturity: 'internal',
         standfirst:
-          'Science governed as a public good rather than as a competitive market for prestige: open by default, directed by publicly-set priorities, and decolonized in structure rather than in language. Version 1.1.1 stops scoring epistemic diversity and starts sampling the researchers who never applied, on the understanding that a commons measuring only the variety it can already see will keep exactly that variety.'
+          'Could a lab organize against the Commons and still win a grant? Version 1.2 protects organized dissent, keeps remedies for demonstrated breaches and separates confidential evidence custody from the decision to publish.'
       },
       group: 'humanSocialSystems'
     }
@@ -325,11 +325,11 @@ export const humanFlourishingEntities: GgfEntity[] = [
       slug: 'hearthlight-protocol',
       group: 'humanSocialSystems',
       outline: {
-        version: 'v2.1.2',
-        updated: '2026-12-04',
-        maturity: 'adversarial',
+        version: 'v2.1.3',
+        updated: '2026-12-20',
+        maturity: 'internal',
         standfirst:
-          'The proposition that institutions behave the way the people inside them are able to think, and that this capacity can be developed. It is also the framework with perhaps the most obvious failure mode: any programme that develops consciousness can become a programme that ranks it. Revision 2.5.2 removes developmental gatekeeping and aligns with MOS §6.2: no institutional assignment or storage of developmental stages, with voluntary inquiry and legitimate safety and competence requirements kept distinct.'
+          'Can a neighbour say yes just once? Version 2.1.3 protects a family’s future access to care when someone helps today. If a grandmother needs to stop, the local team must check who is with the child and listen to what the child is trying to say.'
       }
     }
   },
@@ -671,11 +671,11 @@ export const humanFlourishingEntities: GgfEntity[] = [
     type: 'EconomicMechanism',
     name: 'Sacred Reciprocity License',
     shortName: 'Reciprocity License',
-    description: 'Legally binding license ensuring revenue flows back to Indigenous communities from consciousness technology commercialization',
+    description: 'Proposed license for community-authorized use with protected settlement and separate authority for enforcement',
     tier: 2,
     status: 'Proposed',
     primaryDomain: 'Economic',
-    dependencies: ['framework_cognitive_sovereignty_accord', 'platform_love_ledger']
+    dependencies: ['framework_cognitive_sovereignty_accord']
   },
   {
     id: 'mechanism_attention_reparations_fund',
@@ -1298,8 +1298,8 @@ export const humanFlourishingRelationships: GgfRelationship[] = [
   {
     from: 'framework_cognitive_sovereignty_accord',
     to: 'mechanism_sacred_reciprocity_license',
-    type: 'ESTABLISHES',
-    description: 'Framework establishes reciprocity licensing system'
+    type: 'INFORMS',
+    description: 'Proposes licensing terms subject to rights-holder agreement and independent authority'
   },
 
   // Integration with existing frameworks
@@ -1323,25 +1323,20 @@ export const humanFlourishingRelationships: GgfRelationship[] = [
   },
 
   // Economic integration
-  {
-    from: 'mechanism_sacred_reciprocity_license',
-    to: 'platform_love_ledger',
-    type: 'USES_DATA_FROM',
-    description: 'Reciprocity payments tracked transparently on Love Ledger'
-  },
+
   {
     from: 'mechanism_hearts',
     to: 'mechanism_sacred_reciprocity_license',
-    type: 'IMPLEMENTS',
-    description: 'Reciprocity payments often distributed in Hearts currency'
+    type: 'INTEGRATES_WITH',
+    description: 'Only where separately authorized and chosen by the recipients. Equivalent offline settlement must be available.'
   },
 
   // Justice system integration
   {
     from: 'institution_dj_tribunal',
     to: 'mechanism_sacred_reciprocity_license',
-    type: 'ENFORCES',
-    description: 'Digital Justice Tribunal adjudicates license violations'
+    type: 'INTEGRATES_WITH',
+    description: 'A tribunal may act only under a distinct mandate with review. This link supplies no jurisdiction.'
   },
 
   // BAZ implementation

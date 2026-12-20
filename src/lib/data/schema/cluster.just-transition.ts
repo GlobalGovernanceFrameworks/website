@@ -155,11 +155,11 @@ export const justTransitionEntities: GgfEntity[] = [
       emoji: '🌇',
       slug: 'sundown-protocol',
       outline: {
-        version: 'v2.2',
-        updated: '2026-08-08',
-        maturity: 'adversarial',
+        version: 'v2.3',
+        updated: '2026-12-20',
+        maturity: 'internal',
         standfirst:
-          'Retiring an industry without abandoning the people inside it: binding sunset timelines paired with a Legacy Transition Fund, worker protections written as a covenant rather than a promise, and a Legacy Council that treats industrial heritage as something to preserve rather than erase. Indigenous Monitoring Teams can halt remediation on traditional lands where consent has been breached — the enforcement teeth sit with the communities affected rather than with the transition authority.'
+          'What happens on the payday after a new job lasts one shift? Version 2.3 separates wage replacement from basic income, protects the choice to decline or try again and follows the costs a closure can shift onto families, workers and other communities.'
       }
     }
   },
@@ -417,7 +417,7 @@ export const justTransitionRelationships: GgfRelationship[] = [
   { from: 'institution_indigenous_monitoring_teams', to: 'framework_indigenous', type: 'IMPLEMENTS', description: 'These teams are the on-the-ground enforcers of the Indigenous Frameworkâ€™s FPIC 2.0 protocols.' },
 
   // === SECURITY & RESILIENCE ===
-  { from: 'framework_shield', to: 'framework_sundown_protocol', type: 'INTEGRATES_WITH', description: 'The Shield Protocol can impose sanctions (e.g., export bans) on non-compliant entities and protect early adopters.' },
+  { from: 'framework_shield', to: 'framework_sundown_protocol', type: 'INTEGRATES_WITH', description: 'Refer evidenced harm for protection within separate mandates. No sanctions follow from refusal to sign the compact.' },
   { from: 'framework_sundown_protocol', to: 'framework_migration', type: 'INTEGRATES_WITH', description: 'Offers BAZ Sanctuary Pathways for workers and families displaced during chaotic, unmanaged transitions in non-GGF regions.' },
   { from: 'process_crisis_command', to: 'framework_sundown_protocol', type: 'ACTIVATES', description: 'Can be activated to manage systemic shocks or geopolitical instability arising from a transition.' },
 

@@ -1,6 +1,13 @@
 {
   "title": "Nedladdningar",
   "metaDescription": "Ladda ner PDF-resurser från Global Governance Frameworks",
+  "editions": {
+    "notice": "Äldre PDF-filer och handledningar kan uppmana dig att registrera omsorg i Love Ledger. I de reviderade utkasten är det frivilligt att visa uppskattning. Du ska kunna få betalt, få omsorg och överklaga ett beslut utan att redovisa dina sociala kontakter.",
+    "draft": "Läs det reviderade utkastet på engelska",
+    "payment": "Läs förslaget till nya betalningsregler på engelska",
+    "en": "Äldre PDF på engelska",
+    "sv": "Äldre PDF på svenska"
+  },
   "hero": {
     "title": "Nedladdningar & Resurser",
     "subtitle": "Ramverksdokumentation och resurser i nedladdningsbara format"

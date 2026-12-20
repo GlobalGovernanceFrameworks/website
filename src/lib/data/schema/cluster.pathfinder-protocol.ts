@@ -18,14 +18,14 @@ export const pathfinderProtocolEntities: GgfEntity[] = [
     name: 'The Regenerative Enterprise Framework',
     shortName: 'Pathfinder Protocol',
     description:
-      'A voluntary pathway for enterprises transitioning from extractive to regenerative models across six modules: governance, operations, finance, culture and advocacy. Certification is a three-tier maturity model rather than a pass mark.',
+      'Six modules help a business change its digital systems, governance, operations, finance, culture and public advocacy. An enterprise can use the workbook without seeking an award. Certification would need a separate mandate and an independent appeal.',
     tier: 2,
     status: 'Stable',
     primaryDomain: 'Economic',
     geographicScope: 'Global',
     implementationPriority: 'Critical',
     dependencies: ['framework_aubi', 'framework_gaian_trade', 'framework_aurora_accord', 'framework_work_liberation'],
-    enables: ['process_pathfinder_program', 'institution_regeneration_audit_council', 'mechanism_pathfinder_certification'],
+    enables: ['process_pathfinder_program'],
     ui: {
       path: '/frameworks/pathfinder-protocol',
       titleKey: 'framework.docs.nav.frameworkTitles.pathfinderProtocol',
@@ -33,20 +33,20 @@ export const pathfinderProtocolEntities: GgfEntity[] = [
       slug: 'pathfinder-protocol',
  
       outline: {
-        version: 'v0.9.1',
-        updated: '2026-08-08',
-        maturity: 'adversarial',
+        version: 'v0.9.2',
+        updated: '2026-12-20',
+        maturity: 'internal',
         standfirst:
-          'A voluntary route for a company that wants to stop being extractive and does not know how — six modules covering governance, operations, finance, culture and advocacy, with three-tier certification so that progress is legible before it is complete. The framework leads with a $4.5 trillion opportunity figure, which is either the honest pitch to the audience it needs or a hostage to fortune depending on where the number came from. Its own annual review weights community, ecological and Indigenous votes at 70% against enterprises\' 30%.'
+          'How can workers tell whether a company has changed? Follow an objection through the next schedule, pay decision and appeal. The proposed enterprise award is separate from a voluntary workplace review.',
       },
  
       prose: {
         dir: 'pathfinder-protocol',
-        version: '1.0',
-        updated: '2026-08-03',
-        maturity: 'adversarial',
+        version: '1.0.1',
+        updated: '2026-12-20',
+        maturity: 'internal',
         standfirst:
-          'A workbook rather than a specification: eighteen sections of questions, practices, and stories for people inside a business considering whether it could work differently. Nothing here has been tried by a company we can name.',
+          'A voluntary workbook for changing how a business operates. Prose version 1.0.1 asks how workers can challenge digital decisions and how to review a workplace when everyone chooses to keep their sense of purpose private.',
         sections: [
           { id: 'a-compass-for-changemakers', title: 'A Compass for Changemakers', group: 'Getting started' },
           { id: 'ways-to-begin-the-journey', title: 'Ways to Begin the Journey', group: 'Getting started' },
@@ -110,7 +110,7 @@ export const pathfinderProtocolEntities: GgfEntity[] = [
     type: 'Institution',
     name: 'Regeneration Audit Council',
     shortName: 'Regeneration Audit Council',
-    description: 'GGF body overseeing Pathfinder Protocol certification and maturity model validation with equitable stakeholder representation',
+    description: 'Proposed review body requiring an independent mandate, resources, representation and appeal before exercising any credential function',
     tier: 1,
     status: 'Proposed',
     primaryDomain: 'Governance',
@@ -182,7 +182,7 @@ export const pathfinderProtocolEntities: GgfEntity[] = [
     type: 'DataMetric',
     name: 'Pathfinder Certification System',
     shortName: 'Pathfinder Certification',
-    description: 'Three-tier maturity model: Exploring, Integrating, Leading with comprehensive impact metrics',
+    description: 'Proposed voluntary enterprise milestones with a separate mandate required for certification. No worker belief, survey or participation condition.',
     tier: 1,
     status: 'Draft',
     primaryDomain: 'Economic',
@@ -285,8 +285,8 @@ export const pathfinderProtocolRelationships: GgfRelationship[] = [
   {
     from: 'framework_work_liberation',
     to: 'framework_pathfinder_protocol',
-    type: 'CERTIFIES',
-    description: 'Work in Liberation provides human flourishing certification and Green Job Score metrics for Pathfinder enterprises',
+    type: 'INFORMS',
+    description: 'Work in Liberation informs a voluntary workplace review. It grants no workplace credential or authority to grade employees.',
     strength: 'Strong',
     frequency: 'Regular',
     sequenceType: 'Parallel'
@@ -306,8 +306,8 @@ export const pathfinderProtocolRelationships: GgfRelationship[] = [
   {
     from: 'framework_pathfinder_protocol',
     to: 'institution_regeneration_audit_council',
-    type: 'ESTABLISHES',
-    description: 'Pathfinder Protocol establishes Regeneration Audit Council for certification oversight',
+    type: 'INFORMS',
+    description: 'Pathfinder proposes a possible enterprise review body without constituting it',
     strength: 'Strong',
     frequency: 'Continuous',
     sequenceType: 'Sequential'
@@ -337,8 +337,8 @@ export const pathfinderProtocolRelationships: GgfRelationship[] = [
   {
     from: 'institution_regeneration_audit_council',
     to: 'mechanism_pathfinder_certification',
-    type: 'OVERSEES',
-    description: 'Regeneration Audit Council manages Pathfinder certification system and maturity model validation',
+    type: 'INTEGRATES_WITH',
+    description: 'A separate mandate and independent appeal would be required for any certification decision',
     strength: 'Strong',
     frequency: 'Regular',
     sequenceType: 'Parallel'
@@ -401,8 +401,8 @@ export const pathfinderProtocolRelationships: GgfRelationship[] = [
   {
     from: 'mechanism_hearts',
     to: 'framework_pathfinder_protocol',
-    type: 'REWARDS',
-    description: 'Pathfinder enterprises create conditions for employees and communities to earn Hearts currency through care work',
+    type: 'INTEGRATES_WITH',
+    description: 'Only separately authorized provider claims with independent evidence. No personal award for workplace participation.',
     strength: 'Strong',
     frequency: 'Regular',
     sequenceType: 'Parallel'
@@ -411,8 +411,8 @@ export const pathfinderProtocolRelationships: GgfRelationship[] = [
   {
     from: 'mechanism_leaves',
     to: 'framework_pathfinder_protocol',
-    type: 'REWARDS',
-    description: 'Pathfinder enterprises generate Leaves currency through ecological restoration and stewardship activities',
+    type: 'INTEGRATES_WITH',
+    description: 'Ecological change requires independent evidence and separate authority for any payment',
     strength: 'Strong',
     frequency: 'Regular',
     sequenceType: 'Parallel'
@@ -422,8 +422,8 @@ export const pathfinderProtocolRelationships: GgfRelationship[] = [
   {
     from: 'metric_lmci',
     to: 'framework_pathfinder_protocol',
-    type: 'MEASURES',
-    description: 'LMCI provides primary well-being metric for Pathfinder enterprise transformation tracking',
+    type: 'INFORMS',
+    description: 'Optional collective inquiry into working conditions. No individual evaluation or certification input.',
     strength: 'Strong',
     frequency: 'Regular',
     sequenceType: 'Parallel'

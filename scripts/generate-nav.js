@@ -284,8 +284,12 @@ async function main() {
     // Determine the output path
     const outputPath = path.join(__dirname, '../src/lib/stores/frameworkNav.js');
     
-    // Write the file
-    fs.writeFileSync(outputPath, fileContent, 'utf8');
+    // A repeat build of the same navigation should leave the tracked file intact.
+    const withoutDate = text => text.replace(/^\/\/ Generated on: .*$/m, '');
+    const existing = fs.existsSync(outputPath) ? fs.readFileSync(outputPath, 'utf8') : '';
+    if (withoutDate(existing) !== withoutDate(fileContent)) {
+      fs.writeFileSync(outputPath, fileContent, 'utf8');
+    }
     
     console.log('✅ frameworkNav.js has been successfully generated!');
     console.log(`📍 Output: ${outputPath}`);

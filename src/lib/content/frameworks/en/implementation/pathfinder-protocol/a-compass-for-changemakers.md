@@ -69,7 +69,7 @@ If you are an employee or worker advocate, you may be asking:
 
 **Module 4: Thriving Cultures** explores creating workplaces designed for human flourishing, including trauma-informed practices and approaches to work-life integration that honor natural rhythms and psychological safety.
 
-The **Work in Liberation** certification process described throughout the framework offers concrete pathways for advocating for workplace transformation.
+The voluntary workplace review in this workbook can help colleagues ask for change. Start with one actual decision about pay, time, access or safety. No one needs to disclose a purpose or earn a workplace badge to be heard.
 
 **Module 3: Equitable Finance** includes explorations of how the **Hearts** currency system could recognize and reward care work that is currently invisible in traditional economic systems.
 

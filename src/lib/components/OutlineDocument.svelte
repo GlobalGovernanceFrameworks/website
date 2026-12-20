@@ -12,6 +12,8 @@
   export let versions = [];
   export let lineage = { documentCount: 0, rounds: [], reviewers: [] };
   export let mode = 'outline';
+  /** @typedef {{id: string, title: string}} SectionLink */
+  /** @type {{id: string, index: number, total: number, previous: SectionLink | null, next: SectionLink | null} | null} */
   export let section = null; // prose mode only
   export let githubBase =
     'https://github.com/GlobalGovernanceFrameworks/website/blob/main/src/lib/content';
@@ -58,8 +60,8 @@
   $: outlineRoot = entry.kind === 'specification' ? 'specifications' : 'framework-outlines';
 
   $: sourceUrl =
-    mode === 'prose'
-      ? `${githubBase}/frameworks/en/implementation/${entry.proseDir}/`
+    mode === 'prose' && section
+      ? `${githubBase}/frameworks/en/implementation/${entry.proseDir}/${section.id}.md`
       : `${githubBase}/${outlineRoot}/en/${entry.outlineDir}/versions/${entry.version}.md`;
 
   $: firstVersion = versions[0];
@@ -149,6 +151,7 @@
       <div class="eyebrow">
         <span class="tier">Tier {entry.tier}</span>
         <span class="dot">·</span>
+        {#if mode === 'prose'}<span>Prose</span>{/if}
         <span class="version">{entry.version}</span>
         <span class="dot">·</span>
         <span class="updated">Updated {entry.updated}</span>
@@ -213,7 +216,12 @@
           <p class="rail-caption">
             {firstVersion} → {versions[versions.length - 1]}{#if lineage.reviewers.length}, reviewed
               across {lineage.reviewers.map((r) => reviewerNames[r] ?? r).join(', ')}{/if}.
-            <a href={sourceUrl} target="_blank" rel="noopener">{ui.sourceOnGitHub} ↗</a>
+            {#if mode === 'prose' && entry.outlineVersion}
+              <a href="{githubBase}/{outlineRoot}/en/{entry.outlineDir}/versions/{entry.outlineVersion}.md" target="_blank" rel="noopener">Outline {entry.outlineVersion} ↗</a>
+              · <a href={sourceUrl} target="_blank" rel="noopener">This section of the prose edition ↗</a>
+            {:else}
+              <a href={sourceUrl} target="_blank" rel="noopener">{ui.sourceOnGitHub} ↗</a>
+            {/if}
           </p>
         {/if}
       </div>

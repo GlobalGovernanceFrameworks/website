@@ -115,11 +115,11 @@ export const ecologicalEntities: GgfEntity[] = [
       slug: 'climate-and-energy-governance',
       group: 'planetaryHealthResilience',
       outline: {
-        version: 'v2.2.2',
-        updated: '2026-12-08',
-        maturity: 'adversarial',
+        version: 'v2.2.3',
+        updated: '2026-12-20',
+        maturity: 'internal',
         standfirst:
-          'A climate and energy framework built around the pull of regenerative trade, community energy sovereignty and a just transition that protects workers and households. Its central test is not only whether energy becomes cleaner, but whether people retain warmth, light and essential power through the transition and through market shocks. Version 2.2.2 distinguishes community ownership as a preferred pathway from the outcomes it is meant to achieve, recognizing effective existing and alternative arrangements without changing trade-zone membership conditions.'
+          'Would countries still choose cleaner trade if they could afford to stay outside the coalition? Version 2.2.3 tests that question while keeping household energy security and community ownership as aims in their own right.'
       }
     }
   },
@@ -255,11 +255,11 @@ export const ecologicalEntities: GgfEntity[] = [
       slug: 'kinship-garden',
       group: 'planetaryHealthResilience',
       outline: {
-        version: 'v4.1.1',
-        updated: '2026-09-04',
-        maturity: 'adversarial',
+        version: 'v4.1.2',
+        updated: '2026-12-20',
+        maturity: 'internal',
         standfirst:
-          'Food systems built on relationship rather than yield: farmworker justice, local food hubs and regenerative practice compensated through Hearts and Leaves, so that growing food well is paid work rather than a sacrifice made by the grower. Indigenous-guided throughout, and explicit that Right Relationship with land is a governing constraint rather than a framing device.'
+          'A community can be paid for its time and still decide to keep knowledge private. Version 4.1.2 separates wages, farm support and ecological evidence from voluntary gratitude and protects consent at each stage of sharing.'
       }
     }
   },
@@ -310,11 +310,11 @@ export const ecologicalEntities: GgfEntity[] = [
       slug: 'phoenix-protocol',
       group: 'planetaryHealthResilience',
       outline: {
-        version: 'v3.1.1',
-        updated: '2026-08-03',
-        maturity: 'adversarial',
+        version: 'v3.2',
+        updated: '2026-12-20',
+        maturity: 'internal',
         standfirst:
-          'Waste reframed as material held in the wrong place, with the governance question being who is responsible for moving it. Version 3.1 rebalanced the standards board specifically to reduce capture risk — circular-economy standards are unusually valuable to the industries they regulate — and added worker transition provisions, since the people currently handling waste are the ones a circular transition displaces first. Its status line still reads Implementation-Ready Draft.'
+          'Public buyers can require repairable products and real recovery plans. Version 3.2 lets a small supplier prove equivalent performance and asks when losing a single contract would amount to losing the entire market.'
       }
     }
   },
@@ -716,16 +716,7 @@ export const ecologicalRelationships: GgfRelationship[] = [
     frequency: 'Regular',
     sequenceType: 'Parallel'
   },
-  {
-    from: 'framework_food',
-    to: 'platform_love_ledger',
-    type: 'USES_DATA_FROM',
-    description:
-      'Regenerative farming, food hubs and farmworker justice are recognised through the Love Ledger and rewarded in Hearts and Leaves.',
-    strength: 'Strong',
-    frequency: 'Continuous',
-    sequenceType: 'Parallel'
-  },
+
   {
     from: 'framework_soil_health',
     to: 'framework_biodiversity',
