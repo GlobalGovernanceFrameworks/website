@@ -1,8 +1,10 @@
-# **Att hålla koll på din tid**
+# Att hålla reda på din tid
 
-För att kunna logga dina bidrag i vår Love Ledger behöver du ett enkelt sätt att hålla koll på den tid du lägger ner. Att spåra sin tid handlar inte om kontroll, utan om **medvetenhet** – både för din egen skull och för att kunna logga dina `Hearts` på ett rättvist sätt.
+**Förslag till vägledning för medverkande · 20 december 2026**
 
-Du är helt fri att använda den metod som fungerar bäst för dig.
+När du bidrar ideellt väljer du själv om du vill anteckna tiden. En anteckning kan hjälpa dig att märka när du behöver vila. Du kan också låta bli helt.
+
+Vid betalda uppdrag, kom i förväg överens om det är tiden, leveransen eller något annat som räknas. Bestäm vilket underlag som räcker, vem du kan kontakta i förtroende och vad som fungerar om du inte kan använda en timer. Om uppdraget redan är utfört behöver ni hjälpas åt att reda ut vad ni kom överens om. En saknad tidslogg gör inte betalt arbete till en gåva.
 
 ## **Alternativ 1: Penna och papper**
 
@@ -20,6 +22,6 @@ Jag (Björn K. Holmström) har utvecklat ett eget verktyg, **TiTo Time Tracker**
     1.  Öppna TiTo i din webbläsare (antingen lokalt (ladda ner från [min hemsida](https://bjornkennethholmstrom.wordpress.com/tito/)) eller direkt via [GitHub-sidan](https://bjornkennethholmstrom.github.io/TiTo/)).
     2.  Skapa ett nytt projekt som du döper till "GGF Catalyst".
     3.  Varje gång du börjar arbeta med GGF, välj "GGF Catalyst"-projektet och starta timern.
-    4.  När du är klar för dagen kan du se den totala tiden du lagt ner. Du kan sedan föra över den summan till vår gemensamma Love Ledger.
+    4. Titta på summan om du har nytta av den. Behåll dina anteckningar för dig själv. För avtalad ersättning lämnar du bara de uppgifter som behövs till den ni kommit överens om. Utelämna namn på dem du hjälpt och sådant de berättat i förtroende.
 
 Att använda TiTo är ett bra sätt för oss att "äta vår egen hundmat" och se om de verktyg vi bygger faktiskt fyller de behov vi har. Om du använder det och har feedback på hur det kan förbättras, är den feedbacken i sig ett värdefullt bidrag!

@@ -1,24 +1,26 @@
 <!-- This file is automatically copied from documentation/onboarding/en/welcome-kit/work-system-guide.md -->
 
-# **Our Way of Working (A Guide to Our Operating System)**
+# Our way of working
 
-This document describes our unique culture and how we value contributions. Our culture is a direct application of the principles we advocate in our frameworks.
+**Proposed guidance · 20 December 2026.** This guide cannot set a rate, guarantee a payment or change an existing agreement.
 
-## **❤️ Value and Compensation: A `Hearts`-Based System**
+## Can I help quietly and still be paid?
 
-We are a `Hearts`-based organization, which is a system built on trust, autonomy, and a commitment to valuing care work and other meaningful contributions.
+Yes, privacy should be compatible with paid work. Nobody should have to post hours, receive thanks or build a reputation to have a claim heard. You may also say no to a task, leave a meeting or decline recognition without having to earn your way back in.
 
-* **Our unit of account is `Heart`:** A `Heart` is a measure of a recognized contribution to our shared mission. It can be anything from research and writing to giving feedback, supporting a colleague, or other work that moves us forward.
-* **The mechanism is `Love Ledger`:** Each member is responsible for logging their contributions in our internal **Love Ledger**. This is an expression of our principle of **radical autonomy**.
-* **Transparency is our security:** All logged contributions are visible to all other members. This mutual visibility, in a culture of high trust, replaces hierarchical control and ensures fairness.
-* **The bridge to today's economy:** The association has a budget in regular currency (SEK/EUR) from grants and contributions. Each month, the available budget is divided by the total number of `Hearts` logged by all members. This creates a temporary exchange rate that enables members to invoice the association for their contributions.
-* **Completely voluntary:** The system is voluntary and without coercion. You contribute as much or as little as you want and can. The `Hearts` system is a tool for fair distribution, not an obligation.
+**Before asking for help**, say whether the invitation is voluntary, paid or still unfunded. Make it easy to decline. Learning, preparation, expenses and time spent waiting all deserve an explicit discussion. Never rely on a volunteer to cover a necessary shift without a dependable alternative.
+
+**For a paid task**, confirm the responsible payer, funding, amount or calculation, due date, evidence, private contact and independent review route. Provide an accessible alternative, including a conversation or paper if needed. If those arrangements are missing, pause new requests that depend on a promise of pay.
+
+**If something goes wrong**, acknowledge the claim privately and give a time for the next answer. Preserve prior balances and supporting records. Pay what is undisputed when due. Arrange an independent review of the remainder and check that the money actually arrived. Ask for urgent help from the person responsible for the budget if delay puts someone at risk.
+
+Earlier guides described two different formulas for sharing limited funds. Neither a shared time sheet nor an entry in the Love Ledger determines what is owed here. The association must resolve the terms with contributors. Ask to see the applicable agreement before relying on any example.
 
 ## **🧠 Autonomy and Coordination**
 
 Our organization is a network built on high trust and great freedom.
 
 * **Freedom to contribute:** You have complete freedom over your working hours, your workplace, and your equipment. We measure contributions in results and progress, not in hours worked.
-* **Coordination through documentation:** In exchange for this freedom, our most important habit is making our work and our thoughts visible through careful documentation. Our shared digital workspace is our collective brain.
+* **Coordination through documentation.** Share the decision, the work still needed and a safe handover. Keep private reflections, hours, payment records and personal circumstances out of the shared workspace.
 * **Meetings are a resource, not a requirement:** All meetings are optional. They are used only when we need to co-create or make decisions that are difficult to handle asynchronously.
 * **The right to disconnect:** We trust you to manage your own energy and well-being. Disconnecting from work is not just a right, but a responsibility to be able to contribute sustainably over time.

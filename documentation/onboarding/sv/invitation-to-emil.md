@@ -29,7 +29,7 @@ Det här är inte ett vanligt "jobb". Det är en inbjudan till att hitta en **me
 * **Translations Lab:** Här gör vi allt material tillgängligt för fler genom att översätta det, till att börja med till svenska.
 * **Tech Lab:** Här kommer de tekniska verktygen, som appen för `Hearts`, att byggas i framtiden.
 
-* **Alla bidrag har ett värde (`Hearts`-systemet):** Vi har ett internt system för att värdesätta allt arbete, även sådant som vanligtvis är osynligt. Vi kallar vår interna valuta för **`Hearts`**. Ett `Heart` kan representera en timmes skrivande, men också en timmes lärande, att ge feedback på ett dokument, eller att stötta en kollega. Varje medlem loggar själv sina `Hearts` i vår "Love Ledger", och detta ligger sedan till grund för eventuell ekonomisk ersättning från föreningens kassa. Detta garanterar att även den tid du lägger på att sätta dig in i projektet ses som ett värdefullt bidrag.
+* **Alla bidrag har ett värde.** Det gäller också att läsa in sig, ge återkoppling och stötta en kollega. Du får gärna bidra i det tysta. Vi kan tacka varandra utan att föra en gemensam lista över timmar. Innan du lägger tid på något behöver vi vara tydliga med om det är ideellt eller om det finns pengar avsatta och vilka villkor som gäller. Du får förstås också tacka nej.
 
 **Vårt första steg tillsammans**
 

@@ -1,216 +1,48 @@
-# Financial Systems Framework: Medium Guide
+# A community guide to financial systems
 
-**Estimated Reading Time**: 15 minutes
+**Review draft · 20 December 2026 · FI-05A**
 
-## Framework Vision
+Community organizers · Financial Systems
 
-The Financial Systems Framework reimagines financial systems as the nervous system of global value flows, prioritizing human and ecological flourishing over extraction. Beyond merely facilitating transactions, financial systems encode what we collectively value. This framework integrates diverse expressions of value—from traditional finance to care economies, ecological stewardship, and relational wealth—through the introduction of *Hearts* as a voluntary global coordinating currency.
+Use fictional cases for rehearsal. This guide creates no entitlement, award, service or payment commitment.
 
-## Core Components
+## Five decisions to keep separate
 
-### 1. The Love Ledger
+Start with a local service people already know. Draw its actual path from request to delivery. Give each decision below a named person, a limit to their authority and a way to challenge a mistake.
 
-A symbolic subsystem that recognizes non-monetary contributions:
+### Who decides?
+**Basic security.** The proposed AUBI Layer 1 floor continues regardless of work or participation. Do not query care history or community approval.
 
-- **Layered Engagement**: Personal, community, and global participation options
-- **Validation System**: Community-based verification of care contributions
-- **Reward Mechanism**: Conversion of care activities to Hearts currency
-- **Implementation Pathways**: Digital, hybrid, and offline participation options
+**Ordinary pay.** Employers and contracting parties pay under the agreement. A worker need not qualify as a Community Provider. A volunteer can stop. Check safety and arrange relief if care must continue.
 
-**Case Study (Real)**: A community health network in rural Kenya implemented a Love Ledger system that recognized previously unpaid care work, documenting 12,000+ hours of community health activities and improving provider retention by 40%.
+**Provider award.** A separately authorized AUBI payer may award Hearts under Layer 2 to a qualified chartered Community Provider. Proof of Care supplies independent evidence. LMCI-Allocation applies the published contribution criteria. An independent reviewer hears disputes.
 
-### 2. Hearts Currency
+**Restoration.** A proposed Leaves award requires ecological evidence and the designated authority. Hours alone cannot establish recovery. An approved award and any conversion are separate decisions.
 
-A voluntary global currency for coordination and equity:
+**Appreciation.** Someone may offer a private or public thank-you with permission. The Love Ledger can support voluntary reflection. It supplies no payment evidence or eligibility score.
 
-- **Design Principles**: Plural-aware, programmable, decentralized, equitable
-- **Leaves Subunit**: Micro-recognition of small care acts (1 Heart = 100 Leaves)
-- **Governance**: Transparent oversight through Global Commons Council
-- **Technical Implementation**: Secure, scalable infrastructure for global adoption
-
-**Case Study (Fictive)**: In a Netherlands pilot, Hearts currency circulated alongside the euro in a cooperative housing network, resulting in a 35% increase in community care activities and a 25% reduction in external service costs as neighbors supported each other more effectively.
-
-### 3. Inter-Currency Translation Layer
-
-Framework enabling value exchange between diverse systems:
-
-- **Translation Algorithms**: Mathematical formulas for fair conversion
-- **Currency Bridges**: Connections to time banks, care economies, carbon credits, and fiat
-- **Governance Controls**: Community oversight of conversion parameters
-- **Technical Implementation**: APIs for seamless system integration
-
-**Case Study (Real)**: Barcelona's time banking system integrated with Hearts through the Translation Layer, enabling 5,000+ participants to convert time-based contributions into Hearts that could be exchanged for services across the broader Hearts network.
-
-### 4. Proof of Care Protocol
-
-Verification system for care contributions:
-
-- **Multi-Modal Validation**: Digital, SMS, paper-based, and voice verification options
-- **Cryptographic Security**: Tamper-evident documentation with privacy protection
-- **Validator Governance**: Community selection and oversight of validators
-- **Context-Specific Protocols**: Specialized approaches for different contribution types
-
-**Case Study (Fictive)**: Following flooding in Bangladesh, the rapid deployment of the Crisis Response protocol allowed for accelerated validation of emergency care contributions, enabling Hearts distribution to 5,000+ affected families based on mutual aid during the crisis.
-
-## Principles and Philosophy
-
-### 1. Reimagining Value & Trust
-
-The framework redefines wealth beyond monetary metrics:
-
-- **From Profit to Purpose**: Prioritizing human and planetary wellbeing
-- **Alternative Trust Systems**: Mutual credit, time banks, reputation-based finance
-- **Indigenous Knowledge**: Integration of traditional reciprocity systems
-- **Success Metrics**: Wellbeing, inequality reduction, community resilience
-
-### 2. Sacred Economics
-
-Based on Charles Eisenstein's work, this guiding philosophy:
-
-- **Reframes money** as a shared story of value rather than a scarce commodity
-- **Embraces gift economies** as foundations for trust and thriving communities
-- **Recognizes commons-based wealth** creation alongside individual prosperity
-- **Integrates with traditional systems** through practical transition pathways
-
-### 3. Aesthetic and Poetic Framing
-
-The framework employs evocative language and visuals:
-
-> "What if the highest interest we could earn... was someone else's flourishing?"
-
-This aesthetic dimension isn't merely decorative—it helps stakeholders internalize the conceptual shifts required to implement truly transformative financial systems.
-
-## Implementation Approaches
-
-### Phased Transition Model
-
-| Phase | Timeline | Activities | Resources |
-|-------|----------|------------|-----------|
-| Pilot | Year 1-2 | 5 city implementations, bank API integration | $500K, 10-person team |
-| Scale | Year 3-5 | 50 regional deployments, regulatory approvals | $2M, 20-person team |
-| Mainstream | Year 6-10 | Global adoption, SDG integration | $10M, consortium |
-
-### Regional Implementation Contexts
-
-The framework provides tailored approaches for diverse contexts:
-
-- **European Union**: High digital literacy, strong cooperative tradition
-- **Sub-Saharan Africa**: Mobile money prevalence, informal economies
-- **Southeast Asia**: Diverse cultural norms, Islamic finance prominence
-- **Arctic Circle**: Indigenous communities, oral storytelling traditions
-- **Small Island States**: Climate vulnerability, tourism-based economies
-
-### Implementation Success Factors
-
-1. **Strong Community Engagement**: Inclusive design process with diverse stakeholders
-2. **Appropriate Technology**: Context-suitable tools from digital to paper-based systems
-3. **Clear Governance**: Transparent, accountable oversight structures
-4. **Cultural Adaptation**: Localization of concepts and practices
-5. **Integration Strategy**: Connections to existing financial and social systems
-
-## Governance Structure
-
-### Stewardship Models
-
-- **Local Steward Councils**: Community-based validation and governance
-- **Regional Mediators**: Cross-community coordination and conflict resolution
-- **Global Commons Council**: System-wide governance with 50% gender balance
-- **AI Ethics Panels**: Technical oversight of algorithmic systems
-
-### Conflict Resolution
-
-- **Escalation Path**: Local councils → Regional mediators → Value Courts
-- **Value Courts**: Using blockchain-verified precedents for consistent rulings
-- **Cross-Cultural Mediation**: Trained facilitators for intercultural disputes
-
-## Economic Impact
-
-Implementation is projected to yield significant benefits:
-
-- **GDP**: 1-3% boost in local economies via care recognition
-- **Employment**: New jobs in care validation, technical support, and implementation
-- **Inequality**: 5-8% Gini coefficient reduction through more equitable distribution
-- **Wellbeing**: 15-30% improvement in community wellbeing indicators
-
-## Integration with Traditional Finance
-
-### Pathways for Financial Institutions
-
-- **Banks**: Offer Hearts accounts, integrate via APIs
-- **Investment Firms**: Create Hearts-linked ESG products
-- **Central Banks**: Explore complementary currency relationships
-- **Insurance**: Develop care-based risk models
-
-### Regulatory Considerations
-
-- **Compliance Frameworks**: Alignment with existing financial regulations
-- **Sandbox Approaches**: Experimental implementations with regulatory oversight
-- **Policy Advocacy**: Engagement with financial authorities for enabling regulation
-
-## Tools for Implementation
-
-### Hearts Implementation Toolkit
-
-Comprehensive resources for local adoption, including:
-- Localized conversion calculators
-- Love Ledger templates
-- Validator training materials
-- Cultural adaptation guides
-
-### Financial Systems Transition Guide
-
-Support for traditional financial institutions:
-- Regulatory compliance checklists
-- API integration specifications
-- Risk assessment templates
-- Employee training modules
-
-### Validator Training Manual
-
-Resources for preparation of community validators:
-- Validation principles and ethics
-- Technical validation tools
-- Scenario-based training
-- Governance frameworks
-
-### Love Ledger User Guide
-
-End-user instructions for participation:
-- Account setup guidance
-- Contribution logging instructions
-- Hearts management tools
-- Community feature explanations
-
-## Getting Started Guide
-
-### For Communities
-
-1. **Form a Core Team**: Gather diverse stakeholders (5-10 people)
-2. **Context Assessment**: Evaluate community needs and assets
-3. **Choose Implementation Path**: Select appropriate technology level
-4. **Train Validators**: Prepare community members for validation roles
-5. **Launch Pilot**: Begin with limited scope, then expand
-
-### For Organizations
-
-1. **Leadership Alignment**: Secure stakeholder support
-2. **System Integration**: Connect with existing processes
-3. **Staff Training**: Build internal capacity
-4. **Pilot Department**: Test in receptive area
-5. **Expansion Strategy**: Scale based on lessons learned
-
-### For Individuals
-
-1. **Personal Account**: Create Love Ledger profile
-2. **Initial Contributions**: Begin logging care activities
-3. **Network Connection**: Join local validator network
-4. **Expand Participation**: Increase contribution diversity
-5. **Become Advocate**: Share experience with others
-
-## Connect 
-
-For more information, contact [globalgovernanceframeworks@gmail.com](mailto:globalgovernanceframeworks@gmail.com)
+> If the person with the fewest contacts has to do extra work to be heard, change the route.
 
 ---
 
-**Next**: [Complete Framework Documentation](/frameworks/docs/financial-systems)
+## Bring the plan to a meeting
+
+Give people time to read, speak privately or reply later. Invite service users and staff separately. Arrange support for attendance. A person may pass without explaining why.
+
+### Before the meeting
+Choose an ordinary case, such as a driver delivering three meals. List the wage agreement, service funding, accessible channels, payment dates and backup. Give each case a fictional reference. Keep names and relationships out of the exercise.
+
+### During the meeting
+1. Rehearse a normal claim and one with no device, bank access or connection to the community. Use equivalent evidence. Compare effort and delay.
+2. Remove the regular reviewer. Make a disputed item urgent. Can a qualified alternate protect the next meal and release the undisputed amount?
+3. Have two teams draw on the same reserve at once. Count each available unit once. Test a weekend closure and a failed transfer.
+4. Ask how a contributor or recipient could report harm privately without risking services, wages or future invitations.
+
+### After the meeting
+Publish the budget, remaining shortfall, decision dates and unresolved objections in a form that protects small groups. Report actual receipt, missed service, time lost and reversals. Exclude gratitude counts, public participation targets and personal rankings.
+
+Do not expand an arrangement while a missed payment or unsafe handover depends on someone quietly absorbing the loss. Keep existing obligations visible and protect urgent needs.
+
+## Related drafts
+
+[Financial Systems](https://globalgovernanceframeworks.org/frameworks/financial-systems) · [AUBI](https://globalgovernanceframeworks.org/frameworks/adaptive-universal-basic-income) · [Work in Liberation](https://globalgovernanceframeworks.org/frameworks/work-in-liberation)

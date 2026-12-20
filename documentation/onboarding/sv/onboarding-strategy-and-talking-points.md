@@ -1,20 +1,25 @@
-## Onboarding Strategy & Talking Points
+## Onboarding strategy and talking points
 
-Your weekly meeting at the "daglig sysselsättning" is the perfect venue for a gradual, human-centered onboarding.
+A regular meeting can be a comfortable place to meet someone. It can also make declining an invitation awkward if you will see each other next week. Keep the ordinary meeting open to everyone, whether or not they join GGF.
 
-* **Session 1: The Vision.**
-    * Give them the printed "Part 1: The Why" documents.
-    * Don't lecture. Frame it as a conversation: "I'm working on this project that I'm passionate about, and I wanted to share it with you. It’s about creating systems that value things like care and community. The core idea is our '`Hearts`-based' system, which is designed to recognize all kinds of work."
-    * **Your 'ask':** "Would you be willing to read these and just tell me what you think next week? Your feedback and time are a valuable contribution, and the first one we can log in our system."
+### 1. Share the idea if they are interested
 
-* **Session 2: Finding a Role.**
-    * Start by asking for their thoughts. Listen more than you talk.
-    * If they are interested, introduce the "Part 2: The How" documents.
-    * Present the draft "Simple Role Description" and say: "This is just an idea I had based on our talks, but we can shape this together. What part of this sounds interesting to you? What would you want to change?"
-    * This co-creation process is key. It makes them a partner from the beginning.
+Ask whether they would like to look at the printed “Part 1. The Why” documents. Offer to go through them together. Make clear whether you are inviting a conversation or asking for work. If you need a review by a deadline, discuss the terms first.
 
-* **Session 3 and Beyond: The First Contribution.**
-    * Once a starting "quest" is agreed upon (e.g., translating a page), set up their access to the shared digital workspace.
-    * Walk them through logging their first `Hearts` on the Love Ledger for the time they've already spent learning about the project. This is a powerful, tangible moment that demonstrates the system works and that their time is valued, regardless of their background.
+> “If you’d enjoy reading this, I’d love to hear what you think. There’s no need to prepare anything for next week. We can just have a coffee.”
 
-This approach is low-risk, respects their autonomy, and is a direct expression of the GGF's operating principles. You're not just offering them a task; you're inviting them to be a co-architect of a more meaningful system, starting with your own small team.
+Leave it there unless they want to continue. No record of someone’s response or time is needed for an informal chat.
+
+### 2. Explore a role together
+
+Start with their questions. If they want to explore further, offer “Part 2. The How” and the draft “Simple Role Description”.
+
+> “What part of this sounds interesting to you? What would you want to change or leave out?”
+
+Give them room to take the material home, suggest something else or decline.
+
+### 3. Agree on a first task
+
+Before asking for time, clarify whether learning, expenses and the first task are voluntary or covered by a funded agreement. For paid work, agree on the payer, terms, evidence, due date, backup and independent review route. Offer a private way to confirm any claim and a way to ask for help.
+
+If someone chooses to translate a page, ask which tools they prefer. Supply access to the shared workspace if useful. Keep recognition optional. A person can stop here without losing future invitations.

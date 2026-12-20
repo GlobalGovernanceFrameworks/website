@@ -1,27 +1,21 @@
-# **Vår första Love Ledger (En enkel start)**
+# Vår första Love Ledger
 
-Inom GGF är en av våra kärnprinciper att allt meningsfullt bidrag har ett värde. För att göra detta konkret använder vi en **"Love Ledger"** där vi loggar våra bidrag, som vi mäter i **`Hearts`**.
+**Förslag till vägledning för medverkande · 20 december 2026**
 
-Innan vi har ett färdigt tekniskt system för detta, börjar vi på enklast möjliga sätt: med ett delat dokument.
+Tänk dig att någon i det tysta rättar en översättning så att en sida blir lättare att förstå. Du kan tacka nästa gång ni hörs. Det går också bra att låta det stanna där.
 
-## **Varför har vi en Love Ledger?**
+Love Ledger är ett sätt att dela uppskattning när alla berörda vill det. Du får gärna bidra till GGF utan att någonsin göra en anteckning där. Du behöver inte förklara varför du vill vara anonym. Ett ja i dag lämnar dig fri att säga nej nästa gång.
 
-* **För att värdesätta allt arbete:** Den säkerställer att alla typer av bidrag – skrivande, research, översättning, feedback, eller att stötta en kollega – blir synliga och värderade.
-* **För transparens:** Den skapar en öppen och ärlig grund för hur vi fördelar eventuella ekonomiska medel i framtiden.
-* **För motivation:** Den ger oss en konkret bild av det gemensamma momentum vi bygger tillsammans.
+## Prova utan att öppna ett kalkylblad
 
-## **Hur fungerar den? (Vårt enkla system)**
+1. Fråga enskilt om personen skulle uppskatta ett tack. Fråga separat innan något delas med en grupp. Uteblivet svar innebär att du låter bli att dela.
+2. Kom överens om ordval, vem som får läsa, hur länge texten ska finnas kvar och hur den kan ändras eller tas bort. Utelämna timmar, ersättning, uppgifter om den som fått hjälp och detaljer som kan röja någons identitet. Om det inte går att begränsa spridningen, säg det och avstå från att publicera.
+3. Det kan räcka med ”Den nya formuleringen gjorde att jag förstod beslutet.” Du behöver inte nämna namn. Några ord i enrum eller ingen anteckning alls går lika bra.
 
-1.  **Verktyget:** Vi använder ett delat onlinedokument (t.ex. Google Docs eller en textfil i vårt gemensamma GitHub-projekt) som vår första Love Ledger.
-2.  **Strukturen:** Dokumentet är en enkel tabell med fyra kolumner:
-    | Datum | Vem | Vad (Kort beskrivning av bidraget) | Hearts (timmar) |
-    | :--- | :--- | :--- | :--- |
-    | 2025-07-15 | Björn | Skrev utkast till guide för Love Ledger | 1.5 |
-    | 2025-07-16 | Emil | Läste välkomstpaketet och gav feedback | 2.0 |
-3.  **Processen:**
-    * När du har gjort ett bidrag, öppna det delade dokumentet.
-    * Lägg till en ny rad med dagens datum, ditt namn, en kort beskrivning av vad du gjort, och en uppskattning av tiden det tog.
-    * **En timmes bidrag är lika med ett `Heart`**. Det är en enkel startpunkt.
+## När det gäller pengar
 
-Detta system är ett direkt uttryck för våra värderingar: **radikal autonomi** (du loggar själv ditt bidrag) och **radikal transparens** (alla kan se allas bidrag).
+Hantera avtalad ersättning och utlägg enskilt, i en separat kanal. Ett tack kan inte växlas in. Varken uppskattning, popularitet eller avsaknad av tack får påverka betalning, tillgång till stöd, nästa inbjudan eller en omprövning. Den som prövar ett anspråk ska inte läsa i Love Ledger.
 
+Äldre listor kan innehålla underlag för arbete som någon redan åtagit sig att ersätta. Bevara tillgången till underlaget i förtroende. Är det allt du har, be om hjälp att reda ut vad ni kom överens om utan att visa upp listan eller andras uppgifter. Radera inte underlaget och räkna inte heller om det till ett nytt valutasaldo.
+
+Läs även **Att hålla reda på din tid** och **Vårt sätt att arbeta** om skillnaden mellan en egen anteckning, avtalad ersättning och ett frivilligt tack.

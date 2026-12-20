@@ -1,180 +1,60 @@
-# Validator Training Manual
+# Validator training manual
 
-**Tool Type**: Interactive PDF with Training Videos
+**Review draft · 20 December 2026 · FI-05A**
 
-**Primary Users**: Community validators, financial institution staff, governance council members
+Facilitators and reviewers · Financial Systems
 
-**When to Use**: When training personnel to validate care contributions and Hearts transactions
+Use fictional cases for rehearsal. This guide creates no entitlement, award, service or payment commitment.
 
-**Estimated Usage Time**: 2-day intensive training or 2-week self-paced learning
+## A claim without a profile
 
-## Overview
+Practice with fictional records only. One person plays a provider, one reviews the claim and one observes. Rotate roles. Let participants decline a role or respond privately.
 
-The Validator Training Manual provides comprehensive guidance for individuals responsible for validating care contributions and Hearts transactions. Validators serve as the human component of the Proof of Care Protocol, ensuring that care acts are accurately recognized and valued. This manual covers the ethical, technical, and practical aspects of validation across diverse contexts and contribution types.
+### Exercise 1 · Two equivalent claims
+Two chartered teams completed the same service under equal terms. Each has an independent dispatch record and evidence of delivery. One team received a hundred public thank-yous. The other has no public profile.
 
-## Key Features
+**Intake.** Start with the service claim. Confirm the agreement, evidence, received time and due date in an accessible form. Supply a case reference. Keep profiles and public praise out of the file.
 
-### 1. Validation Principles and Ethics
+**Review.** State your mandate and disclose conflicts. A conflicted reviewer must hand over privately to an authorized alternate without restarting the clock. Ask only for a material missing fact. Offer an equivalent way to supply it.
 
-Foundational concepts for all validators:
+**Decision.** Apply the same published criteria and explain any uncertainty. Refer the result to the authorized payer. Give the claimant a copy, a correction route and an independent reviewer.
 
-- **Core Validation Principles**: Objectivity, consistency, cultural sensitivity, and inclusivity
-- **Ethical Framework**: Guidelines for handling conflicts of interest and bias
-- **Cross-Cultural Considerations**: Adapting validation to diverse cultural contexts
-- **Edge Case Decision Tree**: Structured approach to ambiguous validation scenarios
-
-**Example Usage**: A validator network in Indonesia used the ethical framework to develop culturally-specific guidelines for validating religious care practices during Ramadan, increasing community trust in the validation process by 40%.
-
-### 2. Contribution Type Guidelines
-
-Specialized guidance for validating different types of care:
-
-- **Direct Care Validation**: Standards for interpersonal care acts (eldercare, childcare, emotional support)
-- **Environmental Care**: Guidelines for ecological stewardship validation
-- **Knowledge Transfer**: Standards for educational and wisdom-sharing contributions
-- **Community Building**: Frameworks for validating social cohesion activities
-- **Crisis Response**: Special protocols for emergency and disaster situations
-
-**Example Usage**: Following an earthquake in Nepal, trained validators used the crisis response protocols to quickly validate community support actions, enabling rapid Hearts distribution to affected areas and accelerating recovery efforts.
-
-### 3. Technical Validation Tools
-
-Practical tools for implementing validation processes:
-
-- **Mobile App Guide**: Instructions for using the Validator App
-- **Offline Validation Forms**: Printable templates for areas with limited connectivity
-- **Multi-Signature Protocols**: Procedures for contribution verification requiring multiple validators
-- **Fraud Detection**: Red flags and investigation protocols
-- **Documentation Standards**: Requirements for validation record-keeping
-
-**Example Usage**: A rural validation network in Kenya implemented the offline validation forms with weekly digital synchronization, successfully validating 5,000+ care acts in areas with limited internet access.
-
-### 4. Scenario-Based Training
-
-Interactive learning through realistic situations:
-
-- **Validation Simulations**: Step-by-step walkthroughs of common scenarios
-- **Cultural Context Challenges**: Adaptation exercises for different settings
-- **Difficult Decision Scenarios**: Practice with ambiguous cases
-- **Role-Playing Exercises**: Interactive training for validator-contributor interactions
-- **Self-Assessment Tools**: Knowledge checks and skill evaluation
-
-**Example Usage**: A municipal validation team in Amsterdam completed the scenario-based training program, improving validation consistency by 35% and reducing disputed validations by half.
-
-### 5. Validator Governance
-
-Structure and systems for validator coordination:
-
-- **Validator Selection Criteria**: Standards for choosing community validators
-- **Governance Structures**: Models for validator networks and oversight
-- **Dispute Resolution**: Processes for handling contested validations
-- **Performance Metrics**: Standards for evaluating validator effectiveness
-- **Continuous Improvement**: Frameworks for refining validation processes
-
-**Example Usage**: A regional validator council in Brazil implemented the governance model to coordinate 50+ community validators across five municipalities, standardizing practices while honoring local cultural contexts.
-
-### 6. Special Considerations
-
-Guidance for specific validation contexts:
-
-- **Accessibility Accommodations**: Ensuring validation processes are accessible to all
-- **Indigenous Knowledge Systems**: Special protocols for traditional practices
-- **Trauma-Informed Validation**: Sensitive approaches for vulnerable communities
-- **Intergenerational Contributions**: Guidelines for age-appropriate validation
-- **Cross-Border Validation**: Standards for international care recognition
-
-**Example Usage**: Validators working with refugee communities implemented the trauma-informed protocols, creating safe and dignified validation processes that increased participation among vulnerable groups by 60%.
-
-## Validation Process Overview
-
-The manual outlines the standard validation workflow:
-
-1. **Contribution Submission**: Care provider logs contribution through Love Ledger
-2. **Initial Screening**: Automated system checks for completeness and basic eligibility
-3. **Validator Assignment**: Contribution routed to appropriate validator(s)
-4. **Evidence Review**: Validator assesses submission evidence and context
-5. **Verification (if needed)**: Additional confirmation for higher-value or complex contributions
-6. **Validation Decision**: Approval, rejection, or modification of contribution claim
-7. **Hearts Issuance**: Approved contributions trigger Hearts allocation
-8. **Documentation**: Complete record maintained in blockchain
-9. **Feedback**: Contributor notified of outcome with explanation if needed
-
-## Validator Certification Levels
-
-The manual defines a progressive certification pathway:
-
-| Level | Requirements | Validation Scope | Oversight |
-|-------|--------------|------------------|-----------|
-| Trainee | Complete basic training | Simple contributions under supervision | Full review of all validations |
-| Community Validator | 50+ successful validations, peer recommendation | Standard community contributions | Spot checks and sampling |
-| Senior Validator | 500+ validations, advanced training | Complex and high-value contributions | Minimal oversight |
-| Validator Trainer | 1,000+ validations, train 10+ validators | All contribution types, training delivery | Peer review only |
-| Validator Council | Senior validators elected by peers | Governance, dispute resolution, standards | Community accountability |
-
-## Implementation Guidelines
-
-Practical advice for different implementation contexts:
-
-### Urban Communities
-
-- Emphasize digital tools and real-time validation
-- Develop specialized validators for diverse urban subcultures
-- Address anonymity concerns in densely populated areas
-
-### Rural and Remote Areas
-
-- Implement offline validation with periodic synchronization
-- Train validators in broader contribution categories
-- Develop travel plans for validator coverage
-
-### Institutional Settings
-
-- Integrate validation with existing organizational processes
-- Balance peer validation with hierarchical oversight
-- Address potential conflicts with traditional performance metrics
-
-### Crisis Contexts
-
-- Streamline validation for rapid response
-- Implement temporary validation adaptations
-- Transition plan to standard protocols post-crisis
-
-## Training Implementation
-
-The manual includes a complete training curriculum:
-
-- **Day 1**: Foundations, Ethics, and Basic Validation
-- **Day 2**: Technical Tools and Simple Scenarios
-- **Day 3**: Complex Validations and Cultural Adaptation
-- **Day 4**: Governance and Community Implementation
-- **Day 5**: Practical Assessment and Certification
-
-Alternatively:
-- **Self-Paced Module 1**: Validation Principles (3 hours)
-- **Self-Paced Module 2**: Technical Tools (4 hours)
-- **Self-Paced Module 3**: Scenarios and Practice (5 hours)
-- **Self-Paced Module 4**: Governance and Implementation (3 hours)
-- **Virtual Assessment**: Live evaluation and certification (2 hours)
-
-## Integration with Other Framework Tools
-
-The Validator Training Manual works in conjunction with:
-
-- **Hearts Implementation Toolkit**: For broader community implementation
-- **Proof of Care Protocol**: For technical validation infrastructure
-- **Love Ledger Applications**: For contribution submission and tracking
-
-## Adaptation Resources
-
-The manual includes resources for contextual adaptation:
-
-- **Cultural Adaptation Templates**: Frameworks for localizing validation standards
-- **Community Workshop Guide**: Materials for engaging stakeholders in validation design
-- **Validator Selection Toolkit**: Resources for recruiting and screening validators
-- **Training Adaptation Guide**: Instructions for customizing training to local needs
-
-**Access**: [Validator Training Manual](/frameworks/tools/financial-systems/validator-training)
+> Observer check. Could the reviewer or an automated filter see even the absence of a Love Ledger account? If yes, stop that connection and restore an independent route.
 
 ---
 
-**Next Tool**: [Love Ledger User Guide](/frameworks/tools/financial-systems/love-ledger-guide)
+## Test the hard cases
+
+## Exercise 2 · An interrupted connection
+A team submitted on paper during an outage. When the connection returned, one receipt was entered twice. Keep the paper date, compare private case references and isolate the possible duplicate. Do not freeze the batch or require anyone to rebuild a social history.
+
+### Exercise 3 · A difficult witness
+A relative is the only person who could confirm an evening visit. Contact would expose a household to danger. Use an independent alternative such as a duty roster plus a dispatch record. Record remaining uncertainty. Preserve urgent help. Refusal to participate cannot by itself support an adverse finding.
+
+### Exercise 4 · Payment fails
+A valid award reaches a closed account. The provider cannot meet payroll tomorrow. Identify who has authority to release backup funds in time. Keep the employer’s wage obligation independent. Confirm actual receipt and offer a separate appeal.
+
+### Observer’s record
+For each run, record the case code, evidence requested, rule used, time to answer, amount released, contested amount, next deadline, appeal access and who still bears a loss. Repeat with recognition offline and old social summaries present.
+
+A pass requires equivalent treatment and successful isolation of the duplicate. A successful rehearsal cannot certify a validator, establish a mandate or fund a payment.
+
+---
+
+## Give the claimant an answer
+
+## Exercise 5 · The only record left
+A carer privately offers an old thank-you as the only surviving trace of a visit made under an earlier arrangement. A second carer has nothing left. Neither should have to seek an endorsement or involve a household again.
+
+**Intake worker.** With permission, use the date or task reference to look for an old agreement or rota. Keep the personal message out of the decision file. Offer both carers the same help to reconstruct the facts. Preserve any claim for wages separately.
+
+**Reviewers.** Decide what the remaining facts can establish under the applicable terms. Record any disagreement and what would change your minds. Do not promise a provider award on the strength of the visit alone.
+
+### Practise a private reply
+> We received your request on ___. We can confirm ___. We still need to check ___ because ___. The person responsible is ___. The amount due now is ___ and the payment date is ___. We will contact you by ___. For independent review or urgent help, you can reach ___.
+
+Ask a partner to explain what happens next in their own words. Repeat with an interpreter or a paper reply. A training exercise grants no authority to handle real cases.
+
+## Related drafts
+
+[Financial Systems](https://globalgovernanceframeworks.org/frameworks/financial-systems) · [AUBI](https://globalgovernanceframeworks.org/frameworks/adaptive-universal-basic-income) · [Work in Liberation](https://globalgovernanceframeworks.org/frameworks/work-in-liberation)

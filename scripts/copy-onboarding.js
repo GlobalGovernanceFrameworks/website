@@ -60,6 +60,10 @@ const fileMappings = [
     dest: 'src/lib/content/get-involved/onboarding/sv/welcome-kit/work-system-guide.md'
   },
   {
+    source: 'documentation/ggf-operating-system/ggf-catalyst/operating-system.md',
+    dest: 'src/lib/content/get-involved/onboarding/sv/welcome-kit/operating-system.md'
+  },
+  {
     source: 'documentation/ggf-operating-system/ggf-catalyst/strategic-goals-sv.md',
     dest: 'src/lib/content/get-involved/onboarding/sv/welcome-kit/strategic-goals.md'
   },

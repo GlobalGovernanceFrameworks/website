@@ -1,5 +1,4 @@
-
-# Climate & Energy Governance Framework
+# Climate action guide · framework background
 
 > *"We, the stewards of Earth, commit to a sacred covenant to restore and sustain planetary stability. Guided by justice, equity, and the wisdom of Indigenous and traditional knowledge, we pledge to recalibrate humanity's relationship with energy—from an extractive paradigm to one of symbiotic stewardship."*  
 > — Preamble: A Charter for Planetary Stewardship
@@ -20,8 +19,8 @@
 - [Appendices](#appendices)
 
 **Tier**: 2 (Foundational Application Layer)  
-**Status**: First Release (v1.0)  
-**Estimated Reading Time**: 38 minutes
+**Status** · Earlier framework overview (v1.0) with a proposed FI-05A clarification · 20 December 2026
+Read the targets and institutional roles in this overview as proposals. Confirm local authority and resources before relying on them.
 
 **Framework Development**: The Climate & Energy Governance Framework operationalizes humanity's response to the climate crisis—transforming our global energy systems from extractive, centralized fossil fuel dependence into regenerative, community-owned clean energy abundance that serves both planetary healing and human flourishing.
 
@@ -88,9 +87,11 @@ Multi-level coordination ensuring democratic accountability and rapid response:
 
 **Targets**: Net-zero emissions by 2050 with 55% reduction by 2035
 
-**Strategies**: Carbon pricing, nature-based solutions funded via AUBI Framework's Leaves currency, industrial decarbonization through circular economy practices
+**Strategies.** Carbon pricing, independently financed restoration and industrial decarbonization through circular production. A future ecological award is not a source of funds for wages already due.
 
-**Integration**: Restoration incentives tracked through Love Ledger, Community Work Teams implementing projects
+**Restoration incentives.** Check the agreement, baseline, ecological change, uncertainty and rights to use the evidence. The Love Ledger is optional. Gratitude, its absence and social trust have no role in verification, payment, review or appeal. A separate award of Leaves requires ecological evidence and authority. Community Work Teams may participate without posting a record.
+
+**Fictional exercise.** A team agrees to plant 40 saplings for a fixed payment. Record the work privately under that agreement. At an agreed date, check survival, water use and local effects with the land stewards. Keep the promised labour payment separate from an assessment of ecological recovery. Repeat the review with no public thank-yous. The questions, queue and decision must be the same.
 
 ### Pillar II: The Just & Sovereign Energy Transition
 *The Community Empowerment System*
@@ -163,7 +164,7 @@ Scaled funding architecture ensuring justice and effectiveness:
 
 **Scale**: $2 trillion annually by 2030 leveraging blended finance and derisking tools for private capital mobilization
 
-**Innovation**: Hearts/Leaves currencies incentivizing climate action, Global Commons Fund coordination, Financial Transaction Tax integration
+**Financing options.** Distinguish contracted work, any authorized Hearts payment and any independent ecological award of Leaves. Confirm funding and settlement terms before promising an incentive. Proposals for the Global Commons Fund and financial transaction levies require their own mandates.
 
 [Learn more about Framework Financing](/frameworks/climate-and-energy-governance#financing-framework)
 

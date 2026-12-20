@@ -26,11 +26,11 @@ This starter kit includes four essential guides in multiple formats to meet diff
 - **What it covers**: Step-by-step facilitation, timing, activities, and troubleshooting
 - **Who should use**: The person facilitating your first official team meeting
 
-### 📊 **4. Interim Contribution Tracking & Love Ledger Preparation Guide**
-*Document your work while waiting for the digital system*
+### 4. A private way to confirm work
+
 - **Files**: `4-interim-contribution-tracking-and-love-ledger-preparation-guide.md`, `4-interim-contribution-tracking-and-love-ledger-preparation-guide.odt`, `4-interim-contribution-tracking-and-love-ledger-preparation-guide.pdf`
-- **What it covers**: Simple tracking methods, Hearts/Leaves categories, validation process
-- **Why it matters**: Ensures you receive recognition when the Love Ledger launches
+- **Purpose.** Separate a team handover, a private payment claim and a voluntary thank-you. The filenames keep older links working.
+- **Practice.** Try a cancelled care shift, two equivalent claims and a restoration project. Recognition has no cash value. Do not promise future awards for entries made today.
 
 ## File Format Guide
 
@@ -61,25 +61,25 @@ This starter kit includes four essential guides in multiple formats to meet diff
 1. **Schedule**: Your first Circle Meeting with interested neighbors
 2. **Prepare**: Charter template and facilitation guide
 3. **Meet**: Use the step-by-step meeting guide
-4. **Track**: Start logging contributions immediately
+4. **Agree** on scope, costs, privacy, who can stop the task and who will cover any essential work.
 
 ### 🤝 **Already Have a Group?**
 1. **Adapt**: Use the Charter template to formalize your existing work
-2. **Integrate**: Add the contribution tracking system
+2. **Check** that people can participate without public records and submit any agreed claim privately.
 3. **Connect**: Link up with the broader Work in Liberation movement
 
 ## Important Notes
 
-### 🚧 **Love Ledger Development**
-The **Love Ledger** digital system for Hearts and Leaves currencies is currently in development. You can:
-- **Track contributions now** using the interim guide
-- **Follow development** at: [github.com/GlobalGovernanceFrameworks/love-ledger](https://github.com/GlobalGovernanceFrameworks/love-ledger)
-- **Receive retroactive recognition** when the system launches
+### Recognition and payment · FI-05A review draft · 20 December 2026
+
+Thank someone only in a way they welcome. The Love Ledger is optional. Its entries and their absence cannot affect payment, care, scrutiny or future invitations. No app, hours list or profile creates a later currency claim. Keep independent evidence for existing agreements safe. Do not erase work done under earlier terms.
+
+Talk through the charter before signing. Leave time to decline, revise or speak privately. Obtain permission for the activity itself. A volunteer who helped once has no standing duty to return.
 
 ### 🌍 **Community Sovereignty**
 - **You have complete autonomy** over how you organize your team
 - **Adapt these tools** to fit your community's needs and culture
-- **No permission required** - you can start immediately
+- **Before starting a task**, check the authority, safety arrangements, resources and permissions it needs.
 - **Connect when ready** with broader networks and support
 
 ### 🛡️ **Cultural Sensitivity**
@@ -100,7 +100,7 @@ The **Love Ledger** digital system for Hearts and Leaves currencies is currently
 
 ### 🤝 **Connect**
 - **Find other teams** forming in your area
-- **Share your story** and inspire others
+- **Share only by choice**, after getting permission from everyone who could be identified.
 - **Join the movement** toward Work in Liberation
 
 ## License and Usage

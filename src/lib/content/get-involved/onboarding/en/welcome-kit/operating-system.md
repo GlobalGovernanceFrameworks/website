@@ -1,7 +1,7 @@
 <!-- This file is automatically copied from documentation/ggf-operating-system/ggf-catalyst/operating-system.md -->
 
 ### **Minimum Viable Operating System (MVOS) for The Global Governance Frameworks Catalyst**
-**Version 1.1 (2025-07-14)**
+**Version 1.1 (2025-07-14) · FI-05A review draft / granskningsutkast 2026-12-20**
 
 ---
 
@@ -27,71 +27,41 @@ Detta dokument är ett Minimum Viable Operating System (MVOS) för grundarna av 
 
 ---
 
-### **2. Protocol for Value & Compensation (Protokoll för Värde och Ersättning) (Version 2.0)**
+### 2. Value and compensation · Värde och ersättning
 
-**English:**
-We are a `Hearts`-based organization. Our compensation system is a direct application of the principles in our frameworks and is built on trust, autonomy, and a commitment to valuing all meaningful work equally.
+> **FI-05A · 20 December 2026 · Editorial proposal for sections 2, 4 and 5.** The association must decide any change to its terms through its own authorized process. This document neither settles a claim nor changes an existing agreement.
+>
+> **FI-05A · 20 december 2026 · Redaktionellt förslag för avsnitt 2, 4 och 5.** Föreningen behöver själv fatta beslut om ändrade villkor i behörig ordning. Texten avgör inga anspråk och ändrar inga befintliga avtal.
 
-The system works in three steps:
+#### Equal consideration without compulsory visibility
 
-##### **Step 1: Two Separate Budgets**
-The association's finances are divided into two clear pools to ensure transparency and stability:
-* **Operational Budget:** This pool covers all the association's fixed costs, such as legal fees, software licenses, web hosting, and other administrative expenses.
-* **Compensation Pool:** This pool contains the funds specifically set aside to compensate members' contributions. The size of this pool is determined by the board based on received grants and donations, after operational costs are covered.
+Translation, administration, care, learning and quiet support all have value. A person may pass on a task or decline public thanks. Neither choice should jeopardize membership, future invitations or the review of work already done.
 
-##### **Step 2: A Fixed or Adaptive Exchange Rate**
-To create predictability, we set a **fixed exchange rate** between `Hearts` and fiat currency (SEK/EUR).
-* **The Exchange Rate:** The board, in consultation with members, sets a rate, for example: **1 Heart (one hour of contribution) = 150 SEK**.
-* **Adaptive:** This rate is not static forever. It is **adaptive** and can be adjusted (e.g., quarterly or annually) by the board depending on the association's financial health and incoming funds. All changes to the rate are communicated transparently.
+**Before a task.** Separate operating costs from funds actually available to pay contributors. Say whether the task is voluntary, paid or unfunded. For paid work, agree on who pays, what is covered, how much, when, the available funds, a backup and who can review a dispute independently. Include preparation, learning, waiting and expenses in the conversation. If a commitment cannot be covered, stop making new promises. Do not silently transfer that risk to a volunteer.
 
-##### **Step 3: The Principle of Equal Compensation**
-This is our core principle: **equal pay for equal contribution.**
-* **Value lies in the contribution, not in the role:** We make no distinction between what *type* of work is performed. An hour spent translating a document, programming a function, or supporting a colleague is worth exactly the same – one `Heart`. Your role, title, or experience level does not affect the value of your contribution.
-* **Invoicing:** Each member logs their `Hearts` in our Love Ledger. At the end of each month, the member can, if they wish, send an invoice to the association based on the number of logged `Hearts` and the current exchange rate.
+**For a claim.** Give the contributor a private contact and a choice of accessible evidence. A task reference, an agreed time record or a confidential account of delivery can be enough. Keep identity and settlement details with those who need them. Give a receipt and the next decision date. A person who cannot use a form needs an assisted or oral alternative with the same priority. Check the actual receipt of payment. Preserve the original deadline and pay the undisputed part if another item needs investigation.
 
-#### **What happens if the compensation pool runs out?**
-Our model depends on external funding, and there may be periods when the compensation pool is empty.
-* **`Hearts` can be "banked":** Your logged `Hearts` never expire. If the pool is empty one month, your `Hearts` remain in the Love Ledger. You can invoice for them at a later time when the pool has been replenished. This makes the system resilient against financial fluctuations and ensures that all contributions remain recognized.
+**For appreciation.** The Love Ledger is optional and carries no monetary value under this proposal. Its entries, missing entries, contacts, scores and summaries cannot set a rate or enter selection, validation, payment, audit or appeal. Confirm a volunteered fact through a separate private channel. Never require a new public entry or proof from somebody who received care.
 
-#### **Voluntary and Non-Coercive:** 
-This system is entirely voluntary. Members are free to contribute as much or as little as they wish. The `Hearts`-based system is a tool for equitable value distribution, not an obligation. Any member can choose to disengage from this system at any time without penalty, embodying the principle of **Liberatory Impermanence**.
+**Earlier work and limited funds.** A historic record may be the only trace of work under earlier arrangements. Preserve it securely and let the contributor use it privately to locate an agreement or reconstruct the hours. Recover the work facts without assessing praise. Provide the same reconstruction help without a record. Do not erase an accrued claim, assume a new entitlement or convert an unpaid obligation into a donation. Name who must resolve any shortfall, the interim protection and the next review date. Record the person’s objection privately and offer review outside the initial decision.
 
-**Svenska:**
-#### **2. Protokoll för värde och ersättning (Version 2.0)**
+**Choice still open.** Earlier onboarding described dividing a monthly pool by total recorded hours. The earlier operating proposal described a rate set in advance, equal value per hour across roles, periodic revision and carry-forward when funds ran out. They allocate risk differently. Before relying on either, resolve which agreements applied to past work, responsibility for past balances, the funding limit and the prospective rate or formula with those affected. Set any change date explicitly. Nothing here authorizes a deduction or a delay.
 
-Vi är en `Hearts`-baserad organisation. Vårt ersättningssystem är en direkt tillämpning av principerna i våra ramverk och bygger på förtroende, autonomi och ett åtagande att värdera allt meningsfullt arbete lika.
+#### Likvärdig bedömning utan krav på att synas
 
-Systemet fungerar i tre steg:
+Översättning, administration, omsorg, lärande och stöd i det tysta har alla ett värde. Den som avstår från ett uppdrag eller från ett offentligt tack ska få behålla sitt medlemskap, få nya inbjudningar på samma villkor och kunna få tidigare arbete prövat.
 
-##### **Steg 1: Två separata budgetar**
+**Före ett uppdrag.** Håll driftskostnader och tillgängliga medel för ersättning åtskilda. Säg om insatsen är ideell, betald eller ännu saknar finansiering. Vid betalda uppdrag, kom överens om vem som betalar, vad som ingår, belopp, betalningsdag, finansiering, reservlösning och vem som kan göra en oberoende omprövning. Prata även om förberedelser, introduktion, väntetid och utlägg. Om pengarna saknas, vänta med nya löften. Låt inte risken i tysthet gå över på en frivillig.
 
-Föreningens ekonomi är uppdelad i två tydliga potter för att säkerställa transparens och stabilitet:
+**När någon begär ersättning.** Erbjud en enskild kontakt och flera tillgängliga sätt att styrka arbetet. Det kan räcka med en uppdragsreferens, en överenskommen tidsredovisning eller en muntlig redogörelse i förtroende. Begränsa tillgången till identitets- och betalningsuppgifter. Bekräfta mottagandet och ange när nästa besked kommer. Den som behöver hjälp eller föredrar att tala ska behålla sin plats i kön. Kontrollera att pengarna kommit fram. Behåll betalningsdagen och betala det ostridiga beloppet även om en annan post behöver utredas.
 
-* **Driftbudget (Operational Budget):** Denna pott täcker alla föreningens fasta kostnader, såsom juridiska avgifter, mjukvarulicenser, webbhotell och andra administrativa utgifter.
-* **Ersättningspott (Compensation Pool):** Denna pott innehåller de medel som är specifikt avsatta för att kompensera medlemmarnas bidrag. Storleken på denna pott bestäms av styrelsen baserat på inkomna anslag och donationer, efter att driftkostnaderna är täckta.
+**För uppskattning.** Love Ledger är frivillig och saknar penningvärde i det här förslaget. Inlägg, uteblivna inlägg, kontakter, poäng och sammanställningar får inte påverka urval, belopp, granskning, utbetalning eller omprövning. Bekräfta sakuppgifter i en separat, enskild kontakt. Kräv aldrig en ny offentlig anteckning eller ett intyg från den som fått omsorg.
 
-##### **Steg 2: En fast eller adaptiv växelkurs**
+**Tidigare arbete och brist på pengar.** En äldre notering kan vara det enda spåret av ett uppdrag. Skydda underlaget och låt den berörda använda det i enrum för att hitta en överenskommelse eller rekonstruera arbetstiden. Utred arbetet utan att värdera beröm. Ge samma hjälp när underlag saknas. Stryk inte intjänad ersättning, förutsätt inte att nya rättigheter uppstått och gör inte en obetald skuld till en gåva. Ange vem som ansvarar för underskottet, hur den berörda skyddas under tiden och datum för nästa besked. Ta emot invändningar i förtroende och erbjud en oberoende omprövning.
 
-För att skapa förutsägbarhet sätter vi en **fast växelkurs** mellan `Hearts` och fiatvaluta (SEK/EUR).
+**Frågan är fortfarande öppen.** Den tidigare introduktionen beskrev en månadspott delad med antalet redovisade timmar. Det äldre organisationsförslaget beskrev ett i förväg bestämt belopp, lika ersättning per timme oavsett roll, återkommande översyn och sparade tillgodohavanden om pengarna tog slut. Modellerna fördelar risken olika. Red ut med de berörda vilka villkor som gällde för tidigare arbete, vem som ansvarar för gamla saldon, vilken täckning som finns och hur framtida ersättning ska räknas ut. Ange när en eventuell ändring ska börja gälla. Texten ger inget stöd för avdrag eller dröjsmål.
 
-* **Växelkursen:** Styrelsen, i samråd med medlemmarna, sätter en kurs, till exempel: **1 Heart (en timmes bidrag) = 150 SEK**.
-* **Adaptiv:** Denna kurs är inte statisk för evigt. Den är **adaptiv** och kan justeras (t.ex. kvartalsvis eller årsvis) av styrelsen beroende på föreningens finansiella hälsa och inkomna medel. Alla ändringar av kursen kommuniceras transparent.
-
-##### **Steg 3: Principen om lika ersättning**
-
-Detta är vår kärnprincip: **lika lön för lika bidrag.**
-
-* **Värdet ligger i bidraget, inte i rollen:** Vi gör ingen skillnad på vilken *typ* av arbete som utförs. En timme lagd på att översätta ett dokument, programmera en funktion, eller stötta en kollega är värd exakt lika mycket – ett `Heart`. Din roll, titel eller erfarenhetsnivå påverkar inte värdet på ditt bidrag.
-* **Fakturering:** Varje medlem loggar sina `Hearts` i vår Love Ledger. I slutet av varje månad kan medlemmen, om de så önskar, skicka en faktura till föreningen baserat på antalet loggade `Hearts` och den gällande växelkursen.
-
-#### **Vad händer om ersättningspotten tar slut?**
-
-Vår modell är beroende av extern finansiering, och det kan finnas perioder då ersättningspotten är tom.
-
-* **`Hearts` kan "bankas":** Dina loggade `Hearts` förfaller aldrig. Om potten är tom en månad, finns dina `Hearts` kvar i Love Ledger. Du kan fakturera för dem vid ett senare tillfälle när potten har fyllts på igen. Detta gör systemet resilient mot finansiella fluktuationer och säkerställer att alla bidrag förblir erkända.
-
-#### **Frivilligt och utan tvång:** 
-Detta system är helt frivilligt. Medlemmar är fria att bidra så mycket eller så lite de önskar. Det `Hearts`-baserade systemet är ett verktyg för rättvis värdefördelning, inte en skyldighet. Varje medlem kan när som helst och utan påföljd välja att lämna systemet, vilket förkroppsligar principen om **befriande förgänglighet**.
+[Earlier wording · Äldre lydelse](https://github.com/GlobalGovernanceFrameworks/website/blob/1c339a8dd9b25f46645d8509d9d3e15a5cf45543/documentation/ggf-operating-system/ggf-catalyst/operating-system.md)
 
 ---
 
@@ -116,10 +86,10 @@ Vi använder en **konsentbaserad** beslutsmodell för alla betydande operativa b
 #### **4. Financial Transparency Protocol (Protokoll för Finansiell Transparens)**
 
 **English:**
-In accordance with the principle of Radical Transparency, all association finances (income and expenses) will be managed on a public platform such as **OpenCollective**. This ensures full transparency to our members, partners, and the public from day one.
+Publish income, spending, available funds, outstanding amounts, the agreed allocation rule and how to challenge it. Use grouped or delayed figures where a small group could identify someone. A budget platform such as OpenCollective is suitable only if it can keep individual claims private. Designated independent reviewers should be able to reconcile totals confidentially.
 
 **Svenska:**
-I enlighet med principen om radikal transparens ska föreningens hela ekonomi (intäkter och utgifter) hanteras på en offentlig plattform som **OpenCollective**. Detta säkerställer full insyn för våra medlemmar, partners och allmänheten från första dagen.
+Redovisa intäkter, utgifter, tillgängliga medel, utestående belopp, beslutad fördelningsprincip och hur den kan ifrågasättas. Slå ihop poster eller vänta med detaljer om en liten grupp gör det lätt att identifiera någon. En plattform som OpenCollective förutsätter att enskilda anspråk kan hållas privata. Utsedda oberoende granskare bör kunna stämma av summorna i förtroende.
 
 ---
 
@@ -129,7 +99,7 @@ I enlighet med principen om radikal transparens ska föreningens hela ekonomi (i
 Our organization is a high-trust, high-freedom network built on the principle of **Radical Autonomy**.
 
 * **Freedom of Contribution:** Members have complete freedom over their working hours, location, and choice of equipment. Contribution is measured by impact and progress toward our shared mission, not by hours logged.
-* **Coordination through Documentation:** In exchange for this freedom, our primary responsibility is to make our work and thinking visible and accessible through meticulous asynchronous documentation. Our shared digital workspace is our collective brain; keeping it updated is our core discipline.
+* **Coordination through documentation.** Record decisions and enough practical detail for a safe handover. Ask before identifying someone. Keep personal reflections, help received, hours, payment records and objections out of shared notes.
 * **Optional Synchronicity:** Meetings are not compulsory. They are treated as a valuable resource: always optional, with clear agendas, and for the express purpose of co-creation or strategic alignment that cannot be achieved asynchronously. Their value must be self-evident.
 * **Intentional Connection:** While we are remote-first, we actively foster relational integrity through optional, funded opportunities for connection, such as regional co-working days or strategic annual gatherings.
 * **Right to Unplug:** Members are trusted to manage their own energy and well-being. Disconnecting is not just a right but a responsibility for sustainable contribution.
@@ -138,7 +108,7 @@ Our organization is a high-trust, high-freedom network built on the principle of
 Vår organisation är ett nätverk byggt på högt förtroende och stor frihet, grundat i principen om **radikal autonomi**.
 
 * **Frihet i bidrag:** Medlemmar har fullständig frihet över sina arbetstider, sin arbetsplats och sitt val av utrustning. Bidrag mäts i resultat och framsteg mot vårt gemensamma uppdrag, inte i loggade timmar.
-* **Koordination genom dokumentation:** I utbyte mot denna frihet är vår främsta skyldighet att göra vårt arbete och våra tankeprocesser synliga och tillgängliga genom noggrann asynkron dokumentation. Vår gemensamma digitala arbetsyta är vår kollektiva hjärna; att hålla den uppdaterad är vår kärndisciplin.
+* **Samordning genom dokumentation.** Dokumentera beslut och det som behövs för en trygg överlämning. Fråga innan du namnger någon. Håll privata reflektioner, mottagen hjälp, timmar, betalningsunderlag och invändningar utanför gemensamma anteckningar.
 * **Valfri synkronicitet:** Möten är inte obligatoriska. De behandlas som en värdefull resurs: alltid valfria, med tydliga agendor, och med det uttryckliga syftet att samskapa eller strategiskt synkronisera på ett sätt som inte kan uppnås asynkront. Deras värde måste vara självklart.
 * **Avsiktlig samhörighet:** Även om vi primärt arbetar på distans, främjar vi aktivt relationell integritet genom valfria, finansierade möjligheter till samhörighet, såsom regionala co-workingdagar eller strategiska årliga sammankomster.
 * **Rätt att koppla ned:** Medlemmar förväntas hantera sin egen energi och sitt välbefinnande. Att koppla ned är inte bara en rättighet utan ett ansvar för ett hållbart engagemang.
