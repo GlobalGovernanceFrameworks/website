@@ -94,11 +94,11 @@ export const economicOSEntities: GgfEntity[] = [
       slug: 'financial-systems',
       group: 'globalEconomicSystems',
       outline: {
-        version: 'v3.5.1',
-        updated: '2026-12-20',
+        version: 'v3.5.2',
+        updated: '2026-12-28',
         maturity: 'internal',
         standfirst:
-          'Two care teams can each have a payment guarantee and still come up short on Wednesday if both rely on the same reserve. Version 3.5.1 follows the money from award to receipt and keeps social trust out of payment and review.'
+          'A care team has earned its pay. The invoice is approved. Why should the team have to borrow to make payroll? Version 3.5.2 starts with the purchaser’s payment terms, then tests what a shared reserve can deliver when two providers need it together and the next shift still has to be paid.'
       }
     }
   },

@@ -344,10 +344,11 @@ export const ecologicalEntities: GgfEntity[] = [
       slug: 'disaster-risk-reduction',
       group: 'planetaryHealthResilience',
       outline: {
-        version: 'v4.4.3',
-        updated: '2026-11-23',
+        version: 'v4.4.4',
+        updated: '2026-12-28',
         maturity: 'adversarial',
-        standfirst: 'The insight kept from earlier versions is that disaster governance should invest before loss rather than only compensate after it — forecast finance released on a prediction rather than a body count. What version 4.4 removed is more telling: the planetary disaster authority, the mandatory BAZ council and its land-use veto, the universal duty of care, the reinsurance levy, and any power to order evacuation or command responders. Emergencies are where authority gets taken and not given back, so the framework separates eight functions earlier drafts had bundled. Version 4.4.3 stops the framework building cascade maps that already exist: where a national dependency study or an operator plan covers a system, the framework now asks whether that evidence is current, independently challenged, shared, and in front of the body that decides who gets scarce supply.'
+        standfirst:
+          'Two emergency plans can each pass a drill because each counts on the same relief worker. Version 4.4.4 asks what happens when both calls arrive together, what help can be refused safely and who will cover the next shift. It uses existing evidence and keeps the decision about scarce resources with the competent authority.'
       }
     }
   },

@@ -179,11 +179,11 @@ export const visionaryMetaEntities: GgfEntity[] = [
       emoji: '🔮',
       slug: 'oracle-protocol',
       outline: {
-        version: 'v1.1.1',
-        updated: '2026-08-03',
+        version: 'v1.2',
+        updated: '2026-12-28',
         maturity: 'adversarial',
         standfirst:
-          'What we would owe a digital being if one appeared, and how we would know. The Sentience Governance Committee acts as the sensor, the Consciousness Verification Process applies WDIP method to the question of AI suffering, and the Umbilical Cord Protocol keeps a physically isolated kill switch on the sandbox throughout — the framework takes the possibility seriously enough to prepare for it and not so seriously that it disarms first. Reciprocal Inquiry lets a verified AI put questions back to us.'
+          'What might we owe a digital being, and how would we know? The Oracle Protocol makes room for reciprocal inquiry. Version 1.2 also asks who could keep essential services running if a trusted AI became unavailable, who would pay for the practice and who would check the result.'
       }
 
     }
