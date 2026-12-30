@@ -57,11 +57,11 @@ export const economicOSEntities: GgfEntity[] = [
       slug: 'adaptive-universal-basic-income',
       group: 'globalEconomicSystems',
       outline: {
-        version: 'v2.7.3',
-        updated: '2026-12-20',
+        version: 'v2.7.4',
+        updated: '2026-12-30',
         maturity: 'internal',
         standfirst:
-          'A carer needs a break tonight. The desk that accepts paper opens tomorrow. Version 2.7.3 protects the unconditional baseline and separates help today from proof of past care. It asks how to tell whether people feel less shame or have simply lost a way to ask for help.'
+          'Material security should not depend on compliance, productivity or a promise to pay. Version 2.7.4 clarifies lawful fiscal instruments, actual receipts, usable reserves and real provision, without changing payout layers or eligibility. The inherited slow-variable safeguards remain in place for proposed GGF decisions pending Indigenous-led review; the veto and quorum redesign is not adopted.'
       }
     }
   },
@@ -94,11 +94,11 @@ export const economicOSEntities: GgfEntity[] = [
       slug: 'financial-systems',
       group: 'globalEconomicSystems',
       outline: {
-        version: 'v3.5.2',
-        updated: '2026-12-28',
+        version: 'v3.5.3',
+        updated: '2026-12-30',
         maturity: 'internal',
         standfirst:
-          'A care team has earned its pay. The invoice is approved. Why should the team have to borrow to make payroll? Version 3.5.2 starts with the purchaser’s payment terms, then tests what a shared reserve can deliver when two providers need it together and the next shift still has to be paid.'
+          'A care team has earned its pay. The invoice is approved. Why should the team have to borrow to make payroll? Version 3.5.3 retains the prior payment-continuity design and clarifies that expected fiscal receipts are not cleared reserve assets. A promise of funds is not the same as money that can actually sustain provision.'
       }
     }
   },
@@ -123,11 +123,11 @@ export const economicOSEntities: GgfEntity[] = [
       slug: 'work-in-liberation',
       group: 'globalEconomicSystems',
       outline: {
-        version: 'v2.0.2',
-        updated: '2026-10-29',
-        maturity: 'adversarial',
+        version: 'v2.0.3',
+        updated: '2026-12-30',
+        maturity: 'internal',
         standfirst:
-          'How people may organize useful work without making survival or social worth depend on contribution: worker-governed Community Providers, a 15-hour protective pilot ceiling, and enforceable rights to refuse, pause, leave and remain private. Version 2.0 separated actual flourishing from work scores and removed Love Ledger histories from default matching; v2.0.1 clarified that ordinary employment law stays with competent authorities. Version 2.0.2 addresses the other side of freedom: when necessary care remains unprovided, a failed need broadcast must trigger accountable escalation and respect the care recipient\'s consent, safety and continuity. Neither the shortage nor an emergency label authorizes compulsory service. ECRAI/0.1 proposes cross-framework handoffs without transferring care or coercive powers.'
+          'Useful work need not be the price of survival or social worth. Worker-governed Community Providers and rights to refuse, pause, leave and remain private make contribution genuinely voluntary. Version 2.0.3 clarifies that commissioning revenues depend on actually adopted lawful instruments; essential-service continuity and non-compulsion are unchanged.'
       }
     }
   },
@@ -239,11 +239,11 @@ export const economicOSEntities: GgfEntity[] = [
       slug: 'adaptive-tax',
       group: 'globalEconomicSystems',
       outline: {
-        version: 'v0.1.5',
-        updated: '2026-10-15',
+        version: 'v0.1.6',
+        updated: '2026-12-30',
         maturity: 'internal',
         standfirst:
-          'The framework two Tier 1 economic documents had been citing for two revision cycles without it existing. It answers, for any proposed instrument: who may enact it, what legal fact is the base, who actually bears the burden after behaviour adjusts, and what evidence would justify abandoning it. Phase 0 is the spine — what a jurisdiction can lawfully do on Monday — and it declines to inherit the legacy 5–25% automation tax rather than repackaging a number nobody can observe. Version 0.1.5 makes two silent choices explicit: whether a fiscal system has any ceiling as well as a floor, and whether tax relief for charitable giving quietly replaces public duty or favours donors who give close to home.'
+          'What should be taxed, by whom, on what evidence, and with what consequences? Adaptive Tax offers fair, revisable revenue instruments without creating a taxing sovereign. Version 0.1.6 clarifies the financing link to Work in Liberation without inventing an available tax or appropriation. Earlier sufficiency and non-substitution safeguards remain.'
       }
     }
   },
@@ -710,7 +710,7 @@ export const economicOSRelationships: GgfRelationship[] = [
     to: 'framework_aubi',
     type: 'GUIDES',
     description:
-      'The Earth Council holds Indigenous-guided authority over AUBI design, including protected unobservability.',
+      'The inherited AUBI proposal describes Earth Council guidance and protection subject to separately valid authority and CIS §8. Affected peoples retain consent, refusal and protected unobservability. Veto and LEKH redesign remain withheld pending review; this edge creates no jurisdiction or representation.',
     strength: 'Strong',
     frequency: 'Regular',
     sequenceType: 'Parallel'
@@ -1504,7 +1504,7 @@ export const economicOSRelationships: GgfRelationship[] = [
     to: 'framework_work_liberation',
     type: 'FUNDS',
     description:
-      'Bridging edge under §20.2: Work in Liberation v2.0 still names Automation Tax and Resource Tax revenues, which v0.1.2 reads as legacy examples of lawfully adopted fiscal revenue rather than a dependency on one rejected design.',
+      'Bridging edge under Adaptive Tax §20.2: earlier Work in Liberation editions name legacy taxes. Only lawfully adopted instruments and separately authorized allocation can fund commissioning; this is a conditional possible revenue route, not a funding guarantee or dependency on one design.',
     strength: 'Weak',
     frequency: 'As-Needed',
     sequenceType: 'Conditional'

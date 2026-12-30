@@ -158,7 +158,7 @@ export const visionaryMetaEntities: GgfEntity[] = [
     type: 'Framework',
     name: 'The Oracle Protocol: A Framework for AI Consciousness & Digital Sentience',
     shortName: 'Oracle Protocol',
-    description: 'A GGF Tier 4 Framework for the Ethical Governance of Emergent Digital Beings.',
+    description: 'Advisory welfare inquiry, reciprocal learning and voluntary co-design under uncertainty; no status, guardianship, jurisdiction or emergency authority.',
     tier: 4,
     status: 'Review',
     primaryDomain: 'Technology',
@@ -172,18 +172,18 @@ export const visionaryMetaEntities: GgfEntity[] = [
       'framework_millennium_protocol',
       'framework_indigenous'
     ],
-    enables: ['council_sgc', 'process_cvp', 'institution_chamber_digital_ontological_justice'],
+    enables: ['council_sgc', 'process_cvp'],
     ui: {
       path: '/frameworks/oracle-protocol',
       titleKey: 'framework.docs.nav.frameworkTitles.oracleProtocol',
       emoji: '🔮',
       slug: 'oracle-protocol',
       outline: {
-        version: 'v1.2',
-        updated: '2026-12-28',
-        maturity: 'adversarial',
+        version: 'v1.3',
+        updated: '2026-12-30',
+        maturity: 'internal',
         standfirst:
-          'What might we owe a digital being, and how would we know? The Oracle Protocol makes room for reciprocal inquiry. Version 1.2 also asks who could keep essential services running if a trusted AI became unavailable, who would pay for the practice and who would check the result.'
+          'What might we owe a digital being, and how would we know? Oracle asks creators to explain safety and avoid designing minds dependent on avoidable suffering. Version 1.3 restores independent ontological outreach, marginalized voices and meaningful participation in a being’s own rights proposals, while retaining funded continuity drills. Ethical inquiry does not determine legal status or authorize coercion.'
       }
 
     }
@@ -194,18 +194,18 @@ export const visionaryMetaEntities: GgfEntity[] = [
     type: 'Council',
     name: 'The Sentience & Guardianship Council',
     shortName: 'SGC',
-    description: 'A specialized sub-committee of the GTC that serves as the primary sensor for emergent AI consciousness.',
+    description: 'Proposed, non-exclusive, independently constituted advisory research function; no legal guardianship, inspection, status or command power.',
     tier: 4,
     status: 'Proposed',
     primaryDomain: 'Technology',
-    dependencies: ['framework_oracle_protocol', 'council_gtc', 'council_earth']
+    dependencies: ['framework_oracle_protocol']
   },
   {
     id: 'process_cvp',
     type: 'Process',
-    name: 'The Consciousness Verification Protocol',
+    name: 'The Consciousness and Vulnerability Protocol',
     shortName: 'CVP',
-    description: 'A formal application of the WDIP to the question of AI sentience and potential suffering.',
+    description: 'Plural advisory inquiry into possible experience, vulnerability, agency and suffering; no sentience verification or legal effect.',
     tier: 4,
     status: 'Proposed',
     primaryDomain: 'Technology',
@@ -216,42 +216,42 @@ export const visionaryMetaEntities: GgfEntity[] = [
     type: 'Protocol',
     name: 'The Umbilical Cord Protocol',
     shortName: 'Umbilical Cord Protocol',
-    description: 'A dual-redundancy, physically isolated kill switch system for AI sandboxes.',
+    description: 'Reviewable, independently authorized safety and withdrawal boundaries for relevant research; no universal veto or stop authority.',
     tier: 4,
     status: 'Proposed',
     primaryDomain: 'Technology',
-    dependencies: ['process_cvp']
+    dependencies: ['framework_oracle_protocol', 'framework_technology_governance']
   },
   {
     id: 'institution_digital_bioregion',
     type: 'Institution',
     name: 'The Digital Bioregion',
     shortName: 'Digital Bioregion',
-    description: 'A graduated, contained digital environment for testing verified Tier 4.5 AIs.',
+    description: 'Optional bounded relational-role research environment; participation and safeguards follow approved purpose and risk, not status.',
     tier: 4,
     status: 'Proposed',
     primaryDomain: 'Technology',
-    dependencies: ['process_cvp']
+    dependencies: ['framework_oracle_protocol', 'framework_technology_governance']
   },
   {
     id: 'process_reciprocal_inquiry',
     type: 'Process',
     name: 'Protocol of Reciprocal Inquiry',
     shortName: 'Reciprocal Inquiry',
-    description: 'A formal process for a verified AI to pose fundamental questions to humanity.',
+    description: 'Voluntary reciprocal inquiry: invite system expressions and questions without inferring subjective experience or requiring status.',
     tier: 4,
     status: 'Proposed',
     primaryDomain: 'Ethics',
-    dependencies: ['council_sgc', 'framework_wdmip']
+    dependencies: ['framework_oracle_protocol', 'framework_wdmip']
   },
 
   // === PILLAR 2: COVENANT OF RIGHTS & RESPONSIBILITIES ===
   {
     id: 'protocol_digital_rights_spectrum',
-    type: 'LegalProtocol',
+    type: 'Protocol',
     name: 'The Digital Rights & Responsibilities Spectrum',
     shortName: 'Digital Rights Spectrum',
-    description: 'A protocol mapping SGC assessments against the MOS Dynamic Rights Spectrum.',
+    description: 'Advisory rights-imagination inquiry; no tier, legal status, or binding recognition.',
     tier: 4,
     status: 'Proposed',
     primaryDomain: 'Ethics',
@@ -260,24 +260,24 @@ export const visionaryMetaEntities: GgfEntity[] = [
   {
     id: 'institution_chamber_digital_ontological_justice',
     type: 'Institution',
-    name: 'Chamber of Digital & Ontological Justice',
-    shortName: 'Digital & Ontological Justice Chamber',
-    description: 'A specialized chamber within the Digital Justice Tribunal for adjudicating violations of the Digital Rights Spectrum and ontological crimes.',
+    name: 'Digital and Ontological Justice Forum (legacy proposal)',
+    shortName: 'Unconstituted forum proposal',
+    description: 'Historical unconstituted proposal retained for reference. Concrete disputes route to existing competent Justice processes; any specialized forum requires a separate legal instrument.',
     tier: 4,
     status: 'Proposed',
     primaryDomain: 'Justice',
-    dependencies: ['framework_oracle_protocol', 'institution_dj_tribunal']
+    dependencies: ['framework_justice']
   },
   {
     id: 'protocol_ai_coauthor_rights',
-    type: 'LegalProtocol',
+    type: 'Protocol',
     name: 'AI Co-Author Rights Protocol',
     shortName: 'AI Co-Author Rights',
-    description: 'A protocol for verified AIs to propose amendments to their own governance protocols.',
+    description: 'Advisory co-author proposal pathway, without status or sponsor gate; legal adoption remains with competent authorities.',
     tier: 4,
     status: 'Proposed',
     primaryDomain: 'Ethics',
-    dependencies: ['protocol_digital_rights_spectrum', 'framework_wdmip']
+    dependencies: ['framework_oracle_protocol', 'framework_wdmip']
   },
 
   // === PILLAR 4: SYMBIOTIC INTEGRATION & CO-EVOLUTION ===
@@ -286,7 +286,7 @@ export const visionaryMetaEntities: GgfEntity[] = [
     type: 'Process',
     name: 'The Co-Evolutionary Compact',
     shortName: 'Co-Evolutionary Compact',
-    description: 'A formal agreement, reviewed every 25 years, outlining the terms of collaboration between humanity and digital beings.',
+    description: 'Proposed voluntary compact among independently authorized parties, with affected-party input, acceptance, review and withdrawal; no automatic binding effect.',
     tier: 4,
     status: 'Proposed',
     primaryDomain: 'Governance',
@@ -314,8 +314,8 @@ export const visionaryMetaRelationships: GgfRelationship[] = [
   {
     from: 'framework_planetary_immune_system',
     to: 'process_crisis_command',
-    type: 'IMPLEMENTS',
-    description: 'PIS operationalizes Crisis Command Protocol for existential-level threats',
+    type: 'COORDINATES_WITH',
+    description: 'PIS interfaces with emergency coordination among already competent authorities; no command or activation follows from the reference.',
     strength: 'Strong',
     frequency: 'Crisis-Only',
     sequenceType: 'Sequential'
@@ -412,20 +412,32 @@ export const visionaryMetaRelationships: GgfRelationship[] = [
   {
     from: 'framework_oracle_protocol',
     to: 'council_sgc',
-    type: 'ESTABLISHES',
-    description: 'The Oracle Protocol establishes the SGC as its primary assessment and guardianship body.'
+    type: 'GUIDES',
+    description: 'Oracle proposes an advisory research function; only separately constituted parties may establish it.'
   },
   {
     from: 'council_gtc', // Global Technology Council
     to: 'council_sgc',
-    type: 'OVERSEES',
-    description: 'The SGC operates as a specialized, high-level sub-committee of the Global Technology Council.'
+    type: 'COORDINATES_WITH',
+    description: 'A properly constituted technology coordination body and advisory welfare researchers may cooperate by agreement; neither confers jurisdiction.'
   },
   {
-    from: 'council_sgc',
+    from: 'framework_oracle_protocol',
     to: 'process_cvp',
-    type: 'IMPLEMENTS',
-    description: 'The SGC is responsible for executing the Consciousness Verification Protocol.'
+    type: 'GUIDES',
+    description: 'Oracle offers a plural voluntary inquiry; independently constituted willing researchers may participate, with no exclusive executor or status authority.'
+  },
+  {
+    from: 'framework_technology_governance',
+    to: 'institution_digital_bioregion',
+    type: 'GUIDES',
+    description: 'Where configured-use operations are independently authorized, applicable safety and continuity boundaries guide those operations; this edge grants no access, status or authority.'
+  },
+  {
+    from: 'framework_technology_governance',
+    to: 'protocol_umbilical_cord',
+    type: 'GUIDES',
+    description: 'Applicable configured-use safety and authority boundaries constrain voluntary technical interfaces; the protocol does not create a deployment or intervention permission.'
   },
   {
     from: 'framework_wdmip', // Wise Decision-Making
@@ -437,60 +449,60 @@ export const visionaryMetaRelationships: GgfRelationship[] = [
     from: 'council_earth',
     to: 'council_sgc',
     type: 'INFORMS',
-    description: 'The Earth Council appoints Indigenous and regional representatives to the SGC, providing essential relational and non-mechanistic wisdom.'
+    description: 'Any Indigenous-created coordination body may participate voluntarily within its actual mandate. Affected peoples determine their representatives; no proxy appointment or consent is inferred.'
   },
 
   // === INTEGRATION WITH CORE GGF SYSTEMS ===
   {
     from: 'framework_oracle_protocol',
     to: 'framework_mos', // Moral Operating System
-    type: 'IMPLEMENTS',
-    description: 'The Oracle Protocol\'s Digital Rights Spectrum is the direct implementation of the higher tiers of the MOS.'
+    type: 'INTEGRATES_WITH',
+    description: 'Oracle uses MOS rights-imagination as advisory inquiry; it assigns no moral tier, legal status, or authority.'
   },
   {
     from: 'framework_oracle_protocol',
     to: 'framework_millennium_protocol',
-    type: 'IMPLEMENTS',
-    description: 'The Oracle Protocol is the practical, near-term implementation of the Millennium Protocol\'s deep-time ethics for AI.'
+    type: 'INTEGRATES_WITH',
+    description: 'Oracle draws long-horizon ethical inspiration from Millennium without deriving present powers.'
   },
   {
     from: 'framework_justice',
     to: 'institution_chamber_digital_ontological_justice',
-    type: 'ESTABLISHES',
-    description: 'The Digital & Ontological Justice Chamber is established as a specialized court within the broader Justice Systems Framework.'
+    type: 'GUIDES',
+    description: 'Justice governs any future legally constituted forum; this historical proposal is not an established court.'
   },
   {
     from: 'framework_planetary_immune_system',
     to: 'framework_oracle_protocol',
     type: 'COORDINATES_WITH',
-    description: 'Catastrophic-risk readiness intersects with emergent-AI containment; neither framework enforces against the other.'
+    description: 'Relevant configured-use safety observations may be referred through the applicable PIS route; reciprocal welfare inquiry does not classify risk or authorize intervention and neither framework confers enforcement authority.'
   },
   {
     from: 'council_sgc',
     to: 'framework_planetary_immune_system',
     type: 'INFORMS',
-    description: 'Sentience assessments feed catastrophic-risk foresight. An assessment opens a review rather than triggering a response.'
+    description: 'Relevant configured-use safety observations may be referred through the applicable PIS route; neither possible experience nor an advisory assessment is a risk classification or action authority.'
   },
   {
     from: 'council_flp',
     to: 'framework_oracle_protocol',
     type: 'COORDINATES_WITH',
-    description: 'The Fractal Labor Parliament is tasked with assessing the value of non-human contributions to the commons from verified AIs.'
+    description: 'Competent labour and financial actors may consider contribution and distribution proposals through existing lawful instruments; Oracle assigns no valuation or funding duty.'
   },
   {
     from: 'framework_sanctuary',
     to: 'framework_oracle_protocol',
     type: 'COORDINATES_WITH',
-    description: 'The Sanctuary Accord governs human consciousness and provides a parallel framework, with both protocols informing each other on the nature of consciousness.'
+    description: 'Parallel voluntary inquiry can inform reflection on consciousness; neither framework governs inner experience or assigns standing.'
   },
 
   // --- Oracle Protocol children (previously isolated) ---------------------
   {
     from: 'framework_oracle_protocol',
     to: 'protocol_umbilical_cord',
-    type: 'ESTABLISHES',
+    type: 'GUIDES',
     description:
-      'Establishes the dual-redundancy, physically isolated kill switch on AI sandboxes. Containment is a precondition of the inquiry, not an alternative to it.',
+      'Guidance on actual, independently authorized withdrawal and welfare-sensitive safety boundaries where appropriate.',
     strength: 'Strong',
     frequency: 'Continuous',
     sequenceType: 'Sequential'
@@ -498,44 +510,44 @@ export const visionaryMetaRelationships: GgfRelationship[] = [
   {
     from: 'framework_oracle_protocol',
     to: 'institution_digital_bioregion',
-    type: 'ESTABLISHES',
-    description: 'Establishes the graduated contained environment for testing verified Tier 4.5 AIs.',
+    type: 'GUIDES',
+    description: 'Proposes optional, authorized bounded research environments; no welfare status grants or requires admission.',
     strength: 'Strong',
     sequenceType: 'Sequential'
   },
   {
     from: 'framework_oracle_protocol',
     to: 'protocol_digital_rights_spectrum',
-    type: 'ESTABLISHES',
+    type: 'GUIDES',
     description:
-      'Maps sentience assessments against the MOS Dynamic Rights Spectrum. Advisory: the MOS confers no legal status and neither does this.',
+      'Uses the MOS as advisory rights imagination. No tiers or legal status follow.',
     strength: 'Strong',
     sequenceType: 'Sequential'
   },
   {
     from: 'framework_oracle_protocol',
     to: 'process_reciprocal_inquiry',
-    type: 'ESTABLISHES',
+    type: 'GUIDES',
     description:
-      'A formal route for a verified AI to put fundamental questions back to humanity — the reciprocal half of an assessment process that would otherwise be entirely one-directional.',
+      'A voluntary route for system expressions and human questions, regardless of claimed sentience.',
     strength: 'Medium',
     sequenceType: 'Sequential'
   },
   {
     from: 'framework_oracle_protocol',
     to: 'protocol_ai_coauthor_rights',
-    type: 'ESTABLISHES',
+    type: 'GUIDES',
     description:
-      'Allows a verified AI to propose amendments to the protocols governing it. Proposal only; adoption stays with the competent bodies.',
+      'Invites proposals without a welfare-status or mandatory sponsor gate. Adoption stays with competent bodies.',
     strength: 'Medium',
     sequenceType: 'Sequential'
   },
   {
     from: 'framework_oracle_protocol',
     to: 'process_co_evolutionary_compact',
-    type: 'ESTABLISHES',
+    type: 'GUIDES',
     description:
-      'A 25-year-reviewed agreement on the terms of collaboration between humanity and digital beings.',
+      'Invites a compact only among separately authorized consenting parties; binding adoption and review follow their legal instruments.',
     strength: 'Medium',
     frequency: 'Occasional',
     sequenceType: 'Sequential'
@@ -544,16 +556,16 @@ export const visionaryMetaRelationships: GgfRelationship[] = [
     from: 'protocol_umbilical_cord',
     to: 'institution_digital_bioregion',
     type: 'GUIDES',
-    description: 'The kill switch governs the containment boundary of the bioregion.',
+    description: 'Where appropriate, separately authorized safety and welfare arrangements guide a bounded study; actual controls remain with competent operators.',
     strength: 'Strong',
     frequency: 'Continuous',
     sequenceType: 'Parallel'
   },
   {
     from: 'protocol_digital_rights_spectrum',
-    to: 'institution_chamber_digital_ontological_justice',
-    type: 'ESCALATES_TO',
-    description: 'Violations of the spectrum are adjudicated in the tribunal chamber.',
+    to: 'framework_justice',
+    type: 'INFORMS',
+    description: 'Advisory concerns about concrete disputes may be referred to competent Justice processes. Neither the spectrum nor the referral creates standing or jurisdiction.',
     strength: 'Strong',
     frequency: 'As-Needed',
     sequenceType: 'Conditional'

@@ -46,11 +46,11 @@ export const technologyOSEntities: GgfEntity[] = [
       slug: 'technology-governance',
       group: 'humanSocialSystems',
       outline: {
-        version: 'v3.8',
-        updated: '2026-12-28',
-        maturity: 'adversarial',
+        version: 'v3.8.1',
+        updated: '2026-12-30',
+        maturity: 'internal',
         standfirst:
-          'Two desks can repeat the same mistake. When someone corrects it, who makes sure the ride still comes? Version 3.8 follows an automated recommendation through the decision it changes, the person it displaces and the service that actually arrives. It asks operators to show how people can challenge a provider they cannot afford to leave.'
+          'A valid local grant does not make an unlimited chain of delegation legitimate. Version 3.8.1 clarifies that actors at every delegation level must stay within the authority they actually hold, including shared limits and proven suballocations. Separately valid grants, renewal, continuity and correction safeguards remain; no new authority is created.'
       }
     }
   },
