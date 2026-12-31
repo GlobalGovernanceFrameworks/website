@@ -101,10 +101,10 @@
         </div>
 
         <div class="project-cta">
-          <a href="https://communize.org" target="_blank" class="btn btn-primary">
+          <a href="https://globalgovernanceframeworks.github.io/Communize/" target="_blank" class="btn btn-primary">
             {$t('activeProjects.communize.cta')} →
           </a>
-          <a href="https://github.com/BjornKennethHolmstrom/Communize" target="_blank" class="btn btn-secondary">
+          <a href="https://github.com/GlobalGovernanceFrameworks/Communize" target="_blank" class="btn btn-secondary">
             {$t('activeProjects.communize.github')} →
           </a>
         </div>
