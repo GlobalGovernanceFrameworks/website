@@ -49,6 +49,12 @@
           <p>{question.response}</p>
         </section>
 
+        <section class="q-vision">
+          <h2>{question.status === 'open' ? copy.openVision : copy.vision}</h2>
+          <p>{question.vision}</p>
+          <p class="q-muted">{copy.visionNote}</p>
+        </section>
+
         <section class="q-evidence">
           <h2>{copy.evidence}</h2>
           <p class="q-muted">{copy.evidenceNote}</p>

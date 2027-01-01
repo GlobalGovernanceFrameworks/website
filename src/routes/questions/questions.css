@@ -50,6 +50,8 @@
 .q-response h2 { margin: .65rem 0 .7rem; }
 .q-response p { margin: 0; font-size: clamp(1.12rem, 2vw, 1.3rem); color: #203d31; }
 .q-response-open p { color: #63471e; }
+.q-vision { margin: 2.3rem 0 0; }
+.q-vision p { margin: 0 0 .5rem; }
 .q-evidence { margin: 2.3rem 0 2rem; }
 .q-muted { color: var(--q-muted); font-size: .92rem; }
 .q-evidence-list { list-style: none; padding: 0; margin: 1rem 0 0; border: 1px solid var(--q-rule); border-radius: .6rem; background: #fff; }

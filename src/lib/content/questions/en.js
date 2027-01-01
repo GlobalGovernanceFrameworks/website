@@ -6,13 +6,15 @@ export default [
     summary: 'How do we make reliable access to food a condition of society rather than a reward for purchasing power?',
     status: 'proposal',
     response: 'Ensure people can afford food where it is available, and ensure food actually reaches people where it is not. Neither money nor a full warehouse is enough on its own.',
+    vision: 'Everyone in the neighbourhood could fill the fridge in an ordinary week, whatever had happened to their job. When a harvest failed or a road closed, food would still arrive because someone had noticed the gap in time. Nobody would have to prove that they deserve to eat.',
     evidence: [
-      { kind: 'analogy', source: 'wfp', claim: 'The World Food Programme already combines cash, direct food aid and nutritional support according to local availability, prices and access. This establishes a practical precedent for separating affordability from availability, not evidence that AUBI works.' },
-      { kind: 'design', source: 'aubi', claim: 'AUBI proposes an unconditional material baseline and explicit real-resource adequacy safeguards. The integrated entitlement, supply, funding and delivery arrangements have not been demonstrated at scale.' }
+      { kind: 'analogy', source: 'wfp', claim: 'The World Food Programme already combines cash, direct food aid and nutritional support according to local availability, prices and access. This establishes a practical precedent for separating affordability from availability, not evidence that the GGF’s proposed basic income (AUBI) works.' },
+      { kind: 'design', source: 'aubi', claim: 'Adaptive Universal Basic Income (AUBI) proposes an unconditional material baseline and explicit real-resource adequacy safeguards. The integrated entitlement, supply, funding and delivery arrangements have not been demonstrated at scale.' }
     ],
     problem: 'Consider a family that cannot buy enough food despite a stocked grocery shop, and another family whose local shops have no food. Their immediate experience is similar, but their constraints differ. Conflict, displacement, income loss, monopolistic distribution, transport problems and unsafe food can also interact. Any response must distinguish the causes rather than assume that one lever solves hunger.',
     difference: [
-      'The proposed AUBI baseline is not conditional on employment, community contribution or gratitude. Its §5.1.4 distinguishes a monetary entitlement from the availability of actual essentials. The baseline must not be used to replace indispensable care or services.',
+      'The proposed AUBI baseline is not conditional on employment, community contribution or gratitude. It distinguishes having money from being able to obtain actual essentials. The baseline must not be used to replace indispensable care or services.',
+      'By default, 70% of the baseline would be paid in ordinary money and 30% in Hearts, a proposed community currency. If shops and landlords don’t accept Hearts, that part buys nothing. The framework therefore requires checking what people can actually buy with Hearts before the mix is set, but neither the currency nor the check has been proven in practice.',
       'The supply-chain framework proposes diversified local and regional sources for essentials while retaining trade where it is useful. Together these proposals aim to connect purchasing power, stock, transport and actual receipt, not simply increase a benefit or maximize local production.',
       'This is an attempted integration, not something GGF invented alone. WFP and many public and community programmes already make similar distinctions. The test is whether the GGF arrangement makes access more reliable without adding barriers.'
     ],
@@ -32,19 +34,21 @@ export default [
     summary: 'How might technological progress increase freedom rather than dependence on employers or platforms?',
     status: 'proposal',
     response: 'Protect the ability to meet basic needs through a transition, protect workers’ existing rights, and make meaningful activities possible without requiring everyone to find another wage job.',
+    vision: 'Losing your occupation would be a change in your life, not a threat to your home. You could take a year to learn something new, care for a parent or start something with others, and say no to work that harms you. People would have more time of their own as machines did more of the work.',
     evidence: [
       { kind: 'analogy', source: 'ilo', claim: 'The ILO’s 2025 task-exposure study suggests that many occupations will change; it is a model of exposure, not a forecast of lost jobs or evidence for a particular response.' },
-      { kind: 'tested', source: 'kela', claim: 'Finland’s 2017–2018 experiment with 2,000 unemployed people reported better perceived economic security and wellbeing and small employment effects. It did not test a universal system, AUBI, mass AI displacement or the financing of a nationwide transition.' },
+      { kind: 'tested', source: 'kela', claim: 'Finland’s 2017–2018 experiment with 2,000 unemployed people reported better perceived economic security and wellbeing and small employment effects. A benefit reform introduced in 2018 also makes the employment results hard to interpret. The experiment did not test a universal system, the GGF’s proposed basic income (AUBI), mass AI displacement or the financing of a nationwide transition.' },
       { kind: 'design', source: 'work', claim: 'The GGF combination of a protected baseline, voluntary contribution and governed technology deployment is a design proposal, not a tested labour-market transition.' }
     ],
     problem: 'Someone whose work is automated may lose income, status, colleagues, routine and bargaining power together. Other workers may instead be relieved of difficult tasks or gain skills. The question is who receives the benefits of productivity, what happens to indispensable work, and whether a person can refuse harmful work without becoming destitute.',
     difference: [
-      'AUBI proposes a baseline independent of proof of usefulness. Work in Liberation v2.0.3 offers voluntary, worker-governed Community Provider pathways alongside ordinary employment, with refusal, privacy, exit and return. It does not replace existing labour law.',
-      'Technology Governance v3.8.1 attaches oversight to concrete uses and dependencies, including labour effects and continuity of essentials. Assessments do not grant regulatory authority. Deployment and remedy must have an independently valid basis.',
+      'Adaptive Universal Basic Income (AUBI) proposes a baseline independent of proof of usefulness. By default, 30% of it would be paid in Hearts, a proposed community currency. If shops and landlords don’t accept it, that part buys nothing.',
+      'The work framework offers voluntary, worker-governed community services alongside ordinary employment, with the right to refuse, keep information private, leave and return. It does not replace existing labour law.',
+      'The technology framework attaches oversight to concrete uses and dependencies, including labour effects and continuity of essentials. An assessment does not by itself give anyone power to regulate. Deployment and remedy need their own valid basis.',
       'A distinctive ambition is to share gains in the form of time and autonomy, not merely retrain everyone for another job. How this can be funded and organized across an entire economy remains open.'
     ],
     resistance: 'Employers may worry about staffing and transition cost; unions may worry about weaker contracts or replacement of paid positions; workers may reasonably prefer secure conventional jobs; finance ministries may question aggregate affordability. The transition must preserve credible options for all.',
-    failure: 'A baseline could be inadequate or unreliable, essential care may go unfilled, or voluntary roles could become unpaid compulsory substitutes for employment. The latest Work in Liberation candidate flags persistent essential needs but does not confer power to compel workers.',
+    failure: 'A baseline could be inadequate or unreliable, essential care may go unfilled, or voluntary roles could become unpaid compulsory substitutes for employment. The work framework flags essential needs that remain unmet but gives no one the power to compel workers.',
     existing: 'The ILO studies changes in occupations and supports labour policy. Kela evaluated an actual income experiment. Unions, social insurance agencies and employers already work on employment transitions; they may be better placed to resolve a particular workplace problem than a new institution.',
     today: 'Begin with worker-led transition planning, income protection and retraining under existing labour and social-protection arrangements. Test voluntary contribution separately, without making existing benefits depend on it. Include workers and care recipients in defining success.',
     test: 'Compare income and service continuity, worker autonomy, pay, staffing and meaningful participation with conventional transition support. Record who cannot refuse, not just how many join. Do not scale if deprivation, unpaid substitution or staffing gaps increase.',
@@ -59,14 +63,15 @@ export default [
     summary: 'Can we support dialogue and repair without imposing a settlement or confusing mediation with enforcement?',
     status: 'proposal',
     response: 'Offer plural, locally requested peace support: space for negotiation, consent-based mediation, repair and reconstruction. Keep protection and justice available through separate, accountable pathways.',
+    vision: 'People could get help with a conflict early, from someone they trust. Those who had been harmed would be heard and protected without having to forgive or take part. Former enemies might never become friends, but their children could go to school without fear.',
     evidence: [
       { kind: 'analogy', source: 'un-mediation', claim: 'UN mediation guidance emphasizes consent, impartiality, inclusion, local ownership and preparedness. This is a practical and normative precedent, not a trial of the GGF Peace Support Commons.' },
-      { kind: 'design', source: 'peace', claim: 'Peace v1.9 is a controlled successor candidate. Its support federation and continuity arrangements are proposed; it does not demonstrate that they prevent war or sustain peace.' }
+      { kind: 'design', source: 'peace', claim: 'The GGF peace framework is a draft under review. Its support network and continuity arrangements are proposals; nothing yet shows that they prevent war or sustain peace.' }
     ],
     problem: 'A community may need physical safety, acknowledgement of past harm, a way to resolve disputes and confidence that concessions will not be exploited. Different people may fear different outcomes. A negotiated agreement can help, but silence or absence of fighting is not sufficient evidence of justice or a durable peace.',
     difference: [
-      'Peace v1.9 proposes a non-sovereign Peace Support Commons: a federation of support nodes that can offer mediators, training, request routing, protected learning and practical coordination when invited.',
-      'The earlier v1.8 revision removed automatic escalation, compulsory developmental classification and enforcement from peacebuilding. The v1.9 candidate adds safe refusal and exit and continuity when handoffs fail. Mediation failure does not authorize coercion.',
+      'The GGF proposes a Peace Support Commons: a network of support groups, without governing power, that can offer mediators, training, referrals, protected learning and practical coordination when invited.',
+      'Automatic escalation, compulsory classification of people’s “development” and enforcement were part of earlier thinking and have been removed from peacebuilding. People should be able to refuse or leave safely, and support should continue when a handover between organizations fails. Failed mediation does not authorize coercion.',
       'This is a way of organizing support across levels while keeping affected people free to choose. It does not create a global peace authority or replace local peacebuilders, lawful protection or justice.'
     ],
     resistance: 'Parties may distrust neutrality, fear strategic disadvantage or face constituencies that reject compromise. Survivors may reasonably refuse contact or reconciliation. Authorities may dispute mandates. These concerns must not be treated as evidence of dangerousness.',
@@ -85,14 +90,15 @@ export default [
     summary: 'A river crosses political borders. How can its governance reflect that without taking power away from the people who live there?',
     status: 'proposal',
     response: 'Govern shared water according to the whole watershed, while keeping decision rights, local responsibilities, Indigenous authority and appeal routes distinct.',
+    vision: 'People upstream and downstream would know each other’s needs before the drought came. Every household would have safe water, the river would keep enough to stay alive, and no one would find out afterwards that others had decided for them.',
     evidence: [
       { kind: 'analogy', source: 'unece', claim: 'The UNECE Water Convention requires cooperating parties sharing waters to make agreements and establish joint bodies. This is an existing legal model for cross-border coordination; it does not establish that the GGF’s architecture is superior.' },
-      { kind: 'design', source: 'water', claim: 'Water v5.2.3 proposes watershed democracy and a protected essential minimum while separating planning, utility control, allocation and adjudication. This combined architecture is a successor candidate, not an operating basin authority.' }
+      { kind: 'design', source: 'water', claim: 'The GGF proposes democratic planning across the whole watershed and a protected essential minimum, while separating planning, utility control, allocation and adjudication. This combined architecture is a draft, not an operating basin authority.' }
     ],
     problem: 'Imagine an upstream community facing drought and a downstream community depending on river water. Both have real needs, but decisions made in one place change the options available in another. Water quality, ecological flows, farming, Indigenous relationships to water, drinking needs and jobs may create conflicts even with accurate measurements.',
     difference: [
       'The Water framework proposes watershed-scale participatory planning, an essential water and sanitation minimum, ecological protection and clear decision rights. A Water Assembly can discuss and plan; it does not automatically control utilities, set tariffs or adjudicate disputes.',
-      'Polycentric Governance v0.6.3 distinguishes territorial institutions from cross-boundary commons institutions and respects Indigenous authority rather than treating a larger territorial council as everyone else’s superior. Hydrological facts inform coordination but do not grant jurisdiction.',
+      'The GGF’s governance architecture distinguishes territorial institutions from cross-boundary commons institutions and respects Indigenous authority rather than treating a larger territorial council as everyone else’s superior. Hydrological facts inform coordination but do not grant jurisdiction.',
       'The aim is to make the level and function of authority fit the problem: cooperate across the basin where necessary and leave other decisions where they belong.'
     ],
     resistance: 'Upstream users may fear losing reliable access; downstream users may fear that upstream power dominates; elected authorities and Indigenous nations may contest the proposed body’s legitimacy; smaller communities may lack money or capacity for participation.',
@@ -111,14 +117,16 @@ export default [
     summary: 'A planetary problem cannot always be resolved by willing participants alone.',
     status: 'open',
     response: 'We do not yet have a satisfactory answer that ensures sufficient global action when powerful non-participants can continue causing harm. Voluntary cooperation is worth pursuing, but its limits must be tested rather than wished away.',
+    vision: 'Countries would cut emissions together because it serves their people, and those facing the heaviest costs would not carry them alone. A country could say no without being punished, but also without passing the damage on to everyone else. We don’t yet know how to make all of that true at once.',
     evidence: [
       { kind: 'analogy', source: 'paris', claim: 'The Paris Agreement already provides a framework for national climate contributions and successive commitments. Its existence is not evidence that additional climate-coalition mechanisms will produce sufficient participation or emissions reductions.' },
-      { kind: 'design', source: 'climate', claim: 'Climate v2.2.3 proposes regenerative trade cooperation and distinguishes genuine attraction from pressure. Whether this works without imposing unacceptable costs on non-participants is an open hypothesis.' }
+      { kind: 'design', source: 'climate', claim: 'The climate framework proposes a trade zone meant to draw countries into cooperation. Whether it can do so without putting pressure on those who stay outside is an open hypothesis.' }
     ],
     problem: 'Climate impacts cross borders, but governments differ in energy resources, histories, security concerns and ability to finance a transition. A state may decline a coalition for reasons ranging from material constraints to protection of incumbent interests. Even strong domestic action by willing countries may leave damaging emissions abroad.',
     difference: [
-      'Climate v2.2.3 explores cooperation among willing participants around clean energy and regenerative trade, while allowing equivalent ecological outcomes outside the proposed zone. It distinguishes attraction from pressure on exporters, workers and households.',
-      'The Treaty v1.3.2 candidate offers a constitutional route through duly ratified agreements. It does not grant authority over non-parties by publication or emergency rhetoric. Existing lawful international processes remain relevant.'
+      'The climate framework proposes a trade zone in which willing countries reward clean energy and ecological restoration. Countries could also stay outside and achieve equivalent ecological results in their own way.',
+      'This contains a contradiction we have not resolved. The framework rejects tariffs imposed solely because a country stays outside, yet it also expects staying outside to become costlier as the zone grows. If staying outside costs nothing, the pull may be too weak. If it costs a lot, attraction has become pressure.',
+      'The proposed Treaty for Our Only Home would bind only countries that ratify it. It could still affect others, for example through conditions on access to funds and trade arrangements, or narrow duties concerning direct cross-border harm. Whether that would be enough is unknown. Existing lawful international processes remain relevant.'
     ],
     resistance: 'Carbon-intensive producers, workers, energy-dependent households, developing economies and governments could each face different costs. Some may already pursue effective alternatives. Refusal cannot by itself establish either wrongdoing or consent to another institution.',
     failure: 'A climate coalition might be too small to affect the outcome, displace emissions beyond its borders, or make unwilling outsiders materially worse off. Calling economic pressure voluntary would not make it so. A treaty cannot solve the refusal of actors whose actions it cannot lawfully reach.',
