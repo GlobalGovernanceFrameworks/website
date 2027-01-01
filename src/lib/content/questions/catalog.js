@@ -21,7 +21,9 @@ export const frameworks = {
   water: framework('water-and-sanitation-governance', 2, '5.2.3', 'Water and Sanitation Governance', 'Vatten- och sanitetsstyrning', '5e870b08bbb33549b16e201fd00651a5c3aacf88'),
   polycentric: framework('polycentric-governance-architecture', 1, '0.6.3', 'Polycentric Governance Architecture', 'Polycentrisk styrningsarkitektur', '31257f06ebaa91896416c55c451827a699f2e987'),
   climate: framework('climate-and-energy-governance', 2, '2.2.3', 'Climate and Energy Governance', 'Klimat- och energistyrning', '5571f559355a381945b9e7c8da5122ba60d6a947'),
-  treaty: framework('treaty-for-our-only-home', 0, '1.3.2', 'Treaty for Our Only Home', 'Fördraget för vårt enda hem', 'ba277bd9f4e0fec4aa8ca3a6e0871d38a8d081fc')
+  treaty: framework('treaty-for-our-only-home', 0, '1.3.2', 'Treaty for Our Only Home', 'Fördraget för vårt enda hem', 'ba277bd9f4e0fec4aa8ca3a6e0871d38a8d081fc'),
+  genesis: framework('genesis-protocol', 0, '0.9', 'Genesis Protocol', 'Genesisprotokollet', 'ad4db0cdc71faa84765ce856b185979ad98d88c3'),
+  'meta-governance': framework('meta-governance', 1, '1.6.3', 'Integrated Meta-Governance', 'Integrerad metastyrning', '6e533dcf59f630d7009e4de027cda0a0f1b4995c')
 };
 
 export const externalSources = {
@@ -30,7 +32,9 @@ export const externalSources = {
   kela: {title: 'Kela — Basic income experiment (2017–2018; results 2020)', url:'https://tietotarjotin.fi/en/information-package/158070/basic-income-experiment'},
   'un-mediation': {title:'UN — Guidance for Effective Mediation (2012)', url:'https://peacemaker.un.org/en/documents/united-nations-guidance-effective-mediation-0'},
   unece: {title:'UNECE — About the Water Convention', url:'https://unece.org/environment-policy/water/about-the-convention/introduction'},
-  paris: {title:'UNFCCC — Nationally Determined Contributions', url:'https://unfccc.int/process-and-meetings/the-paris-agreement/nationally-determined-contributions-ndcs'}
+  paris: {title:'UNFCCC — Nationally Determined Contributions', url:'https://unfccc.int/process-and-meetings/the-paris-agreement/nationally-determined-contributions-ndcs'},
+  'un-charter': {title:'United Nations — Charter (Articles 2, 24–25 and 27)', url:'https://www.un.org/en/about-us/un-charter/full-text'},
+  'eu-conferral': {title:'European Union — Treaty on European Union, Article 5', url:'https://eur-lex.europa.eu/eli/treaty/teu_2016/art_5/oj/eng'}
 };
 
 export const questionsByLanguage = { en, sv };

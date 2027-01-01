@@ -1,5 +1,35 @@
 export default [
   {
+    id: 'world-government',
+    category: 'About the GGF',
+    title: 'Is this a world government?',
+    summary: 'Who would have the power to make binding decisions, and how could we stop that power from being abused?',
+    status: 'proposal',
+    response: 'Not a single government ruling the world, but neither a world without shared governance. The Global Governance Frameworks (GGF) initiative is a design project with no public authority of its own. It does propose a treaty through which participating states could establish institutions with limited but real binding powers. The aim is to govern what genuinely needs to be shared without giving one centre the right to govern everything.',
+    vision: 'Decisions about everyday life would remain close to the people affected. When pollution or a pandemic crosses borders, people could rely on effective, accountable cooperation. They could challenge even powerful institutions without risking their livelihood or losing essential services.',
+    evidence: [
+      { kind: 'analogy', source: 'un-charter', claim: 'The UN Charter already combines state sovereignty with certain binding decisions by the Security Council. Its permanent-member veto also illustrates how power can be concentrated in a system of international cooperation. This is a constitutional precedent and a caution, not a demonstration of the GGF design.' },
+      { kind: 'analogy', source: 'eu-conferral', claim: 'The European Union’s founding treaty limits its powers to those conferred on it and sets out subsidiarity and proportionality. These principles provide a relevant example of legally bounded shared authority; they do not prove that the limits always work, or that extending such principles globally would succeed.' },
+      { kind: 'design', source: 'treaty', claim: 'The proposed Treaty for Our Only Home combines defined shared powers, reserved local and national responsibilities, dual legislative approval and independent review. This is a draft constitutional design, not an enacted treaty or evidence of effective limits on planetary institutions.' },
+      { kind: 'design', source: 'genesis', claim: 'The Genesis Protocol separates the GGF project and its founders from the authority of any future institutions. Its proposed independent handoff and dissolution arrangements have not been tested in an actual constitutional transition.' }
+    ],
+    problem: 'A community cannot stop pollution coming from abroad by governing itself better. But a body able to stop that pollution could also seek to control unrelated decisions. The question is how to address shared harms without creating a new centre of domination.',
+    difference: [
+      'The design starts at the lowest legitimate level capable of addressing the problem. Ordinary local services and domestic policy remain outside the proposed Treaty’s powers unless expressly delegated. A shared river may need joint water governance, not a global authority over schools or culture. Fundamental rights and serious cross-border harm may require broader action even when a local authority objects.',
+      'The proposed Treaty would not be purely voluntary once ratified. Binding measures of general application normally need both an Assembly of Parties and a Peoples’ Chamber. Compulsory global levies, criminal jurisdiction, compulsory sanctions and armed deployment require further authorization and activation under separate protocols. These would be real public powers, subject to legal challenge and independent review, not just advice.',
+      'Non-parties would not automatically be bound but could still be affected through lawful trade conditions, applicable international law or regulation in participating jurisdictions. Parties could withdraw under specified terms, with surviving obligations; individuals would not have a general right to opt out of public law. Indigenous nations retain their own authority and determine their participation and consent under the relevant rules.',
+      'Power would be separated by function as well as geography. Territorial, shared-commons and economic or professional bodies would have distinct mandates. A coordinator cannot acquire another body’s powers simply because it considers that body ineffective. The GGF’s founders would gain no public office by authorship; the proposed transition includes independent handoff.'
+    ],
+    resistance: 'People may rightly fear distant decisions, weak representation, cultural homogenization or losing democratic control over taxation. Smaller states may fear domination; larger states may resist constraints; Indigenous peoples may distrust institutions claiming to speak for them. Others may fear that weak international institutions will fail to prevent harm. All are legitimate concerns to investigate.',
+    failure: 'Imagine a coordinating body that cannot legally command others but controls their records, agendas, funding access or software. It could decide which problems are visible and which alternatives are viable. Separate chambers, courts and auditors could be captured by overlapping networks. Repeated emergency renewals and costly withdrawal could defeat formal limits. Conversely, excessive veto points could prevent action against serious harms. No constitution makes either failure impossible.',
+    existing: 'The UN, regional organizations, Indigenous nations, river-basin institutions and city networks already address shared problems. They can have legitimacy, relationships and expertise a new institution lacks. Strengthening them may be better than replacing them.',
+    today: 'Start with an actual cross-border problem within existing law, such as a shared watershed. Compare a compact with narrow published powers and independent appeal against improving the existing arrangement. Test whether participants can refuse expansion without losing essential services.',
+    test: 'Can people challenge decisions, can reviewers disagree independently, and can a member withdraw or replace a failing mechanism while preserving services? Test shared dependence on a single funder, contractor or political bloc, as well as failure to address serious cross-border harm. If a smaller or existing institution works better, prefer it. If safeguards cannot expose and remedy concentrated power, or make necessary cooperation impossible, narrow, redesign or abandon the proposal.',
+    prompt: 'What powers, if any, would you be willing to share beyond your country or community? Which powers should never be concentrated in one institution, and what would make a right to challenge it real?',
+    frameworks: ['treaty', 'genesis', 'polycentric', 'meta-governance'],
+    external: ['un-charter', 'eu-conferral']
+  },
+  {
     id: 'hunger',
     category: 'Food and basic needs',
     title: 'Why do people go hungry even when food is available?',

@@ -35,7 +35,7 @@
     <h2>{copy.questionList}</h2>
     <div class="q-grid">
       {#each questions as question (question.id)}
-        <article class="q-card" class:q-open={question.status === 'open'}>
+        <article class="q-card" class:q-open={question.status === 'open'} class:q-orientation={question.id === 'world-government'}>
           <a class="q-card-link" href={questionURL(question.id, $locale || lang)}>
             <p class="q-category">{question.category}</p>
             <h3>{question.title}</h3>
