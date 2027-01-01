@@ -1,6 +1,7 @@
 <!-- src/routes/+page.svelte -->
 <script>
   import InfoBox from '$lib/components/InfoBox.svelte';
+  import QuestionInvitation from '$lib/components/QuestionInvitation.svelte';
   import EthicalImpactDashboard from '$lib/components/EthicalImpactDashboard.svelte';
   import HeroConstellation from '$lib/components/HeroConstellation.svelte';
   import FrameworkConstellation from '$lib/components/FrameworkConstellation.svelte';
@@ -193,6 +194,9 @@
     </div>
   </div>
 </section>
+
+<!-- Problem-first pilot -->
+<QuestionInvitation />
 
 <!-- Transition Thesis: How Change Begins -->
 <section class="transition-section">
