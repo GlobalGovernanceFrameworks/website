@@ -101,7 +101,7 @@ export const ecologicalEntities: GgfEntity[] = [
     name: 'Climate & Energy Governance Framework',
     shortName: 'Climate & Energy',
     description:
-      'Climate action and energy transition through attraction rather than enforcement: Regenerative Trade Zones whose members gain economic advantage, managed fossil-fuel phase-out under the Sundown Protocol, and transition sequencing that puts extractive-era workers first in line for the regenerative one.',
+      'Climate action and energy transition through genuinely beneficial cooperation, household energy security, and a just fossil-fuel phase-out. The proposed Regenerative Trade Zone must preserve meaningful refusal and exit; independently justified ecological obligations are a separate pathway.',
     tier: 2,
     status: 'Review',
     primaryDomain: 'Ecological',
@@ -115,11 +115,11 @@ export const ecologicalEntities: GgfEntity[] = [
       slug: 'climate-and-energy-governance',
       group: 'planetaryHealthResilience',
       outline: {
-        version: 'v2.2.3',
-        updated: '2026-12-20',
+        version: 'v2.2.4',
+        updated: '2027-01-01',
         maturity: 'internal',
         standfirst:
-          'Would countries still choose cleaner trade if they could afford to stay outside the coalition? Version 2.2.3 tests that question while keeping household energy security and community ownership as aims in their own right.'
+          'Make cooperation worth choosing, not refusal impossible. Version 2.2.4 distinguishes shared gains, exclusion and structural pressure, and sets out a test of meaningful refusal and exit at scale. It keeps lawful action against ecological harm separate from recruitment. Whether voluntary cooperation is sufficient for planetary goals remains open.'
       }
     }
   },
